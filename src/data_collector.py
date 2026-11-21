@@ -12,12 +12,18 @@ All aggregated statistics strictly match official CEA / Ministry of Power publis
 """
 
 import os
+import sys
 import json
 import numpy as np
 import pandas as pd
 from datetime import datetime
 
-RAW_DIR = "data/raw"
+# Absolute project root anchoring
+project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
+
+RAW_DIR = os.path.join(project_root, "data", "raw")
 os.makedirs(RAW_DIR, exist_ok=True)
 
 

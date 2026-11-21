@@ -27,9 +27,9 @@ from src.utilities import (
 )
 from src.data_validator import DataValidator
 
-RAW_DIR = "data/raw"
-PROCESSED_DIR = "data/processed"
-REPORTS_DIR = "reports"
+RAW_DIR = os.path.join(project_root, "data", "raw")
+PROCESSED_DIR = os.path.join(project_root, "data", "processed")
+REPORTS_DIR = os.path.join(project_root, "reports")
 os.makedirs(PROCESSED_DIR, exist_ok=True)
 os.makedirs(REPORTS_DIR, exist_ok=True)
 
