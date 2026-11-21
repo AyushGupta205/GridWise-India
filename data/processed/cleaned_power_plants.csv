@@ -1,0 +1,907 @@
+plant_name,capacity_mw,latitude,longitude,primary_fuel,commissioning_year,owner,source,url,fuel_category
+ACME Solar Tower,2.5,28.1839,73.2407,Solar,2011.0,Solar Paces,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=262,Clean / Renewable
+ADITYA CEMENT WORKS,98.0,24.7663,74.609,Coal,,Ultratech Cement ltd,Ultratech Cement ltd,http://www.ultratechcement.com/,Fossil / Conventional
+AES Saurashtra Windfarms,39.2,21.9038,69.3732,Wind,,AES,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1328700673.83/view,Clean / Renewable
+AGARTALA GT,135.0,23.8712,91.3602,Gas,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+AKALTARA TPP,1800.0,21.9603,82.4091,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+AKRIMOTA LIG,250.0,23.7689,68.6447,Coal,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ALIYAR,60.0,10.4547,77.0078,Hydro,1970.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ALLAIN DUHANGAN,192.0,32.2258,77.207,Hydro,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ALMATTI DAM,290.0,16.33,75.8863,Hydro,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+AMAR KANTAK,210.0,23.1642,81.6373,Coal,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+AMARAVATI TPP,1350.0,21.0782,77.9009,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ANANDPUR SAHIB ST-I&II,134.0,31.2717,76.4938,Hydro,1985.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+"ANAPARA ""C""",1200.0,24.2007,82.8,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ANDHRA,16.95,31.2412,77.8769,Hydro,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ANOOPGARH ST I&II,9.0,,,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ANPARA,2630.0,24.201,82.7891,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ANTA GT,419.33,25.1797,76.3188,Gas,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ANUPPUR,600.0,23.0666,81.7841,Coal,,Hindustan Pvt lt,Hindustan Pvt lt,http://www.hindustanpowerprojects.com/,Fossil / Conventional
+ANUPUR TPP,1200.0,23.0655,81.7865,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ARVINDNAGAR SUGAR,10.0,18.0845,76.1851,Biomass,,Dr Ssk ltd,Dr Ssk ltd,http://www.ambedkarsugar.com/,Clean / Renewable
+ASHOKNAGAR MILL,17.0,19.5867,74.7061,Biomass,,Ashok Ssk ltd,Ashok Ssk ltd,http://www.mapsofindia.com/whitepages/foods-and-beverages/food-processors-and-manufacturers/ashokssklimited,Clean / Renewable
+ATHANI SUGAR,24.0,16.7708,74.9191,Biomass,,Shree Sugars ltd,Shree Sugars ltd,http://www.renukasugars.com/,Clean / Renewable
+AURAIYA GT,652.0,26.6282,79.5286,Gas,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+AVANTHA BHANDAR TPP,600.0,21.7438,83.2741,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+AWARPUR CEMENT PLANT,46.0,19.7881,79.1518,Coal,,Ultratech Cement ltd,Ultratech Cement ltd,http://www.ultratechcement.com/,Fossil / Conventional
+Abhijeet,50.0,,,Solar,2015.0,Ener-t International Ltd.,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=254,Clean / Renewable
+Amarsar Solar Power Plant,1.0,28.3615,74.2402,Solar,,Nav Bharat Buildcon Private Limited,Navbharat,http://www.navbharatbuildcon.com/windmill--solar-plant.html,Clean / Renewable
+Anabura Wind Farm,16.5,14.5751,76.3926,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1216117082.43/view,Clean / Renewable
+Ananthapur - Meil Solar Power Plant,50.0,14.9455,77.687,Solar,,MEIL Green Power Limited,Meil.In/P,http://www.meil.in/power-projects,Clean / Renewable
+Andrha Lake Wind Farm,113.6,18.858,73.6396,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1348755977.79/view,Clean / Renewable
+Anikkadavu Wind Farm,19.8,10.7245,77.1893,Wind,,Madras Cement Limited,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1379744232.36/viewhttps://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1278588174.29/view,Clean / Renewable
+Arasinagundi Wind Farm,13.2,14.4791,76.3482,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1216117082.43/view,Clean / Renewable
+Askandra - DREPL Solar Power Plant,5.0,27.3473,71.6917,Solar,,DDE Renewable Energy Private Limited (DREPL),Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Electromech Maritech Solar Power Plant,5.0,27.36,71.6918,Solar,,Electromech Maritech Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Finehope Solar Power Plant,5.0,27.3632,71.6918,Solar,,Finehope Allied Engineering Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Khaya Solar Power Plant,5.0,27.3661,71.6916,Solar,,Khaya Solar Projects Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Newton Solar Power Plant,5.0,27.3537,71.6917,Solar,,Newton Solar Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Saidham Solar Power Plant,5.0,27.3504,71.6918,Solar,,Saidham Overseas Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+Askandra - Vasavi Solar Power Plant,5.0,27.3566,71.6917,Solar,,Vasavi Solar Power Private Limited,Lancosola,http://www.lancosolar.com/pdfs/rajasthan-pv-project-details.pdf,Clean / Renewable
+BADARPUR,705.0,28.506,77.3066,Coal,1977.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BAGALKOT ICP,28.0,16.2804,75.225,Biomass,,Indian Power ltd,Indian Power ltd,http://www.icpluttur.com/,Clean / Renewable
+BAGLIHAR HEP,450.0,33.1815,75.3155,Hydro,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BAGLIHAR HEP-II,450.0,,,Hydro,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BAIRA SIUL,180.0,32.8063,76.1418,Hydro,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BAKRESWAR,1050.0,23.8285,87.4513,Coal,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BALCO TPP,600.0,,,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BALIMELA,510.0,18.1396,82.1221,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BALLARPUR BILT POWER,67.5,19.8601,79.3421,Coal,,Ballarpur Industries ltd,Ballarpur Industries ltd,http://bilt.com/,Fossil / Conventional
+BAMANIA CEMENT,10.0,24.6929,74.689,Coal,,Jk Cement ltd,Jk Cement ltd,http://www.jkcement.com/,Fossil / Conventional
+BANDAKHAR TPP,300.0,22.3421,82.4305,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BANDEL,335.0,22.9956,88.4042,Coal,1976.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BANER,12.0,32.1686,76.4695,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BANSAGAR (I),315.0,24.1917,81.2875,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BANSAGAR (II),30.0,24.1917,81.2875,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BANSAGAR (III),60.0,24.1917,81.2875,Hydro,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BANSAGAR (IV),20.0,24.223,81.2747,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BANSWARA CEMENT,20.0,23.6026,74.2562,Coal,,India Ltd icl),India Ltd icl),http://www.indiacements.co.in/,Fossil / Conventional
+BARADARHA TPP,1200.0,21.9114,83.1889,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BARAMURA,42.0,23.807,91.565,Gas,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BARAUNI,720.0,25.3999,86.0218,Coal,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BARGI,90.0,22.9417,79.925,Hydro,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BARH STPP II,1320.0,25.4865,85.7452,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BARKHERA TPP,90.0,28.4723,79.8066,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BARSINGAR LIGNITE,250.0,27.8453,73.2,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BASIN BRIDGE GT,120.0,13.1021,80.2682,Gas,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BASPA,300.0,31.4306,78.241,Hydro,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BASSI,66.0,31.9546,76.7986,Hydro,1973.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BCPL Wind Farm,5.0,,,Wind,,Bharat Petroleum Corporation Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1218300485.48/view,Clean / Renewable
+BEL Chikhalhol Wind Farm,20.0,17.3816,74.5345,Wind,,Bhilwara Energy Limited,CDM,https://cdm.unfccc.int/Projects/DB/RINA1416216844.8/view,Clean / Renewable
+BELA NAGPUR,270.0,20.805,79.0547,Coal,,Ideal Projects ltd,Ideal Projects ltd,http://www.idealenergysolar.com/,Fossil / Conventional
+BELGAUM UGAR,22.8,16.6505,74.8209,Biomass,,Ugar Works ltd,Ugar Works ltd,http://www.ugarsugar.com/,Clean / Renewable
+BELLAD-BAGEWADI,15.0,16.2774,74.7111,Biomass,,Vishwanath Sugars ltd,Vishwanath Sugars ltd,http://www.vssil.co.in/,Clean / Renewable
+BELLARY DG,25.2,,,Oil,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BELLARY HOTHUR,10.0,15.1831,76.7909,Coal,,Hothur Pvt ltd,Hothur Pvt ltd,http://hothurindia.com/,Fossil / Conventional
+BELLARY JANKI,18.0,15.1777,77.1036,Coal,,Janki Corp ltd,Janki Corp ltd,http://jankicorp.com/,Fossil / Conventional
+BELLARY TPS,1700.0,15.1932,76.7195,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BHADRA,26.0,13.7008,75.6373,Hydro,1968.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHADRAVATI MILL,41.0,13.8274,75.7131,Coal,,Mysore Mills ltd,Mysore Mills ltd,http://www.mpm.co.in/,Fossil / Conventional
+BHAKRA,1379.0,31.4107,76.4328,Hydro,1964.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHANDARA STEEL MILL,15.0,21.232,79.6311,Coal,,Sunflag Co ltd,Sunflag Co ltd,http://www.sunflagsteel.com/,Fossil / Conventional
+BHANDARA VARAM,10.0,21.0813,79.7708,Biomass,,Varam Pvt ltd,Varam Pvt ltd,http://www.bloomberg.com/profiles/companies/4115076Z:IN-varam-bio-energy-pvt-ltd,Clean / Renewable
+BHANDARDHARA,34.0,19.5555,73.8087,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHATGARH,16.0,18.1012,73.7252,Hydro,1977.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHATSA,15.0,19.5132,73.4173,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHAVNAGAR TPP,500.0,21.5837,72.2222,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BHAWANI KATTALAI -II,30.0,11.331,77.758,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHAWANI KATTALAI -III,30.0,11.2428,77.8659,Hydro,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHAWANI KATTALAI BARRAGE,30.0,11.3842,77.7145,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHIGWAN MILL,30.0,18.2416,74.7529,Coal,,Ballarpur Industries ltd,Ballarpur Industries ltd,http://bilt.com/,Fossil / Conventional
+BHILAI TPP,500.0,21.184,81.4237,Coal,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BHIRA,300.0,18.455,73.3907,Hydro,1962.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHIRA TAIL RACE,80.0,18.4426,73.3498,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHIVPURI,75.0,18.9368,73.4527,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BHUSAWAL,1210.0,21.0483,75.8425,Coal,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BILIYAKALAN PLANT,10.0,25.2267,74.6216,Biomass,,Sangam Spinners ltd,Sangam Spinners ltd,http://www.sangamgroup.com/,Clean / Renewable
+BINA REFINERY,99.0,24.2508,78.1606,Coal,,Bharat Refinery ltd,Bharat Refinery ltd,http://borl.in/,Fossil / Conventional
+BINA TPP,500.0,23.3172,78.1336,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BINANI CEMENT PLANT,69.6,24.8263,73.0901,Coal,,Binani Industries ltd,Binani Industries ltd,http://binaniindustries.com/,Fossil / Conventional
+BINJKOTE,600.0,22.0103,83.2058,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BINWA,6.0,32.1121,76.6537,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BIRSINGHPUR,20.0,23.3256,81.0333,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BOKARO A ''EXP'',500.0,23.6783,86.0888,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BOKARO B,210.0,23.785,85.88,Coal,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BONGAIGAON TPP,750.0,26.5145,90.5287,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BP Brahmanvel Wind Farm,40.0,21.2083,74.1543,Wind,,,CDM,https://cdm.unfccc.int/filestorage/T/0/C/T0CJ85FSL1WN9VEXID67ZOBMQRGAPH/Revised%20PDD%20-%20Clean.pdf?t=UE58b2pkZGN1fDC4di78ksdJWNuCM4aKL4xu,Clean / Renewable
+BRAMHAPURAM DG,60.0,9.9975,76.3744,Oil,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BSES Kerala CCGT,165.0,10.074,76.3188,Gas,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BUDGE BUDGE,750.0,22.4673,88.14,Coal,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+BUDHIL,70.0,32.4584,76.532,Hydro,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+BUTIBORI PLANT,81.5,20.9225,78.9535,Oil,,Indo Synthetics ltd,Indo Synthetics ltd,http://www.indoramaindia.com/,Fossil / Conventional
+BUTIBORI TPP -II,600.0,20.9286,78.9333,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Bamani Solar Power Plant,1.0,18.0791,76.1807,Solar,,Dr Babasaheb Ambedkar SSK Limited,Ambed K Sugar,http://www.ambedkarsugar.com/solar_power.php,Clean / Renewable
+Bamanwali Solar Power Plant,1.0,28.3683,73.5286,Solar,,AEW Infratech Private Limited,AES Winfra,http://www.aewinfra.com/solar.html,Clean / Renewable
+Bannari Amman Spinning Mills Wind Power Project,11.2,10.7389,77.416,Wind,,Enercon India Ltd.,CDM,https://cdm.unfccc.int/filestorage/S/7/J/S7JBL0QFRHWA1DEZ2O4NUTG5Y6VKMP/PDD%20BASML%20Version%2003.pdf?t=Mmh8b2pxZWR0fDDj8zCpobgUeh2ry3t0r5N5,Clean / Renewable
+Bap - GIS 1-2 Solar Power Plant,15.0,27.3827,72.3188,Solar,,Green Infra Solar Farms Private Limited (GIS),Sembcorp,http://www.sembcorp.com/en/media/features?Id=9179,Clean / Renewable
+Bap - GIS 3 Solar Power Plant,10.0,27.3893,72.3134,Solar,,Green Infra Solar Farms Private Limited (GIS),Sembcorp,http://www.sembcorp.com/en/media/features?Id=9179,Clean / Renewable
+Bap - OPG Solar Power Plant,5.0,27.3525,72.3554,Solar,,OPG Energy Private Limited,CDM,https://cdm.unfccc.int/filestorage/Jyh1M,Clean / Renewable
+Bap - Punj Lloyd Solar Power Plant,5.0,27.3851,72.3042,Solar,,Punj Lloyd Solar Private Limited,Punj Lloyd,http://www.punjlloyd.com/energy/renewables,Clean / Renewable
+Bapodar - Hiraco Solar Power Plant,20.0,21.5967,69.843,Solar,,Hiraco Renewable Energy Private Limited (HREPL),Hiraco India,http://www.hiracoindia.com,Clean / Renewable
+Bapodar - MBEDL Solar Power Plant,15.0,21.6024,69.8441,Solar,,Moser Baer Energy & Development Limited (MBEDL),Moserbaer Solar,http://www.moserbaersolar.com,Clean / Renewable
+Bavadi Barsingha - Giriraj Solar Power Plant,36.3,27.4387,72.3245,Solar,,Giriraj Enterprises,Lingandwi,http://sterlingandwilson.com/giriraj-enterprises-solar-rajasthan,Clean / Renewable
+Bavadi Barsingha - LEPL Solar Power Plant,10.0,27.4523,72.3388,Solar,,LEPL Projects Limited,LEPL,http://www.lepl.in,Clean / Renewable
+Belagau Wind Farm,1.0,26.7272,70.8304,Wind,,,CDM,https://cdm.unfccc.int/filestorage/7/l/SG76AFZB9EYTJ4321MOWIKQ8PCDNXR.pdf/9684%20PDD.pdf?t=emF8b2pibm5jfDCvkTnPwzrrv5OWSd79JKVI,Clean / Renewable
+Belagwi Wind Turbines,1.7,16.4961,74.5417,Wind,,,CDM,https://cdm.unfccc.int/filestorage/t/h/3ZTDL1JSY8F96X7WM05GQEOBHVCRKU.pdf/PDD_0.85%20MW%20x%202%20Wind?t=OUd8b2pibmtifDA3QWPDKTd9w1VzFuhHzr3p,Clean / Renewable
+Belgaum Gadag Wind Farm,24.8,15.4038,75.5625,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1204705646.68/view,Clean / Renewable
+Belgaum Wind farm,50.4,15.9349,74.7007,Wind,,,CDM,https://cdm.unfccc.int/filestorage/K/H/4/KH4609PBJU1SRCMD8W7FNQ2LTZGIO5/ENRE%20PDD%20version%205_0_21_12_2010%20Clean%20Mode.pdf?t=dWt8b2picnVxfDDdBloH5bI-0qA-0I--EtaE,Clean / Renewable
+Bera Wind Farm,150.0,23.0544,68.8782,Wind,,,CDM,https://cdm.unfccc.int/filestorage/z/g/GHX720LOZTBENA6IVS1PJCWF8YMKUD.pdf/2347%20Revised%20PDD.pdf?t=YUh8b2picHN3fDCY1tP_B8ik_E25vGal7UR-,Clean / Renewable
+Bhadrada Solar Power Plant,5.0,23.6688,71.5782,Solar,,Lanco Solar Energy Private Limited,Lancosola,http://www.lancosolar.com,Clean / Renewable
+Bhat Khedi Wind Farm,98.7,23.6756,75.0565,Wind,,,CDM,https://cdm.unfccc.int/filestorage/h/l/W9FUXHOTR0Y5V2KQBIS4MPN17JEZLC.pdf/PDD%20-%2098.7%20MW%20wind%20power%20project%20at%20Ratlam%20in%20Madhya%20Pradesh%20by%20DJ%20Energy%20Private%20Limited.pdf?t=R2x8b2picWpsfDACMivhrOTU62i3hfmcbopg,Clean / Renewable
+Bhatkota Solar Power Plant,3.0,23.5594,73.286,Solar,,Abellon CleanEnergy Limited,CleanEnerg teLeanenergy,http://www.abelloncleanenergy.com,Clean / Renewable
+Bitta Solar Power Plant,40.0,23.2579,69.0255,Solar,,Adani Power Limited,Adani Power Limite r Er,http://www.adanipower.com,Clean / Renewable
+Boha Solar Power Plant,4.2,29.8504,75.49,Solar,,Madhav Solar Private Limited,Madhav Group,http://www.madhavcorp.com,Clean / Renewable
+Bonada Solar Power Plant,1.0,26.5249,71.5212,Solar,,Rays Power Private Limited,Power Private edM/Pdf,http://www.rrecl.com/PDF/Details%20of%20Rajasthan.pdf,Clean / Renewable
+CHAKABURA TPP,60.0,22.3932,82.5532,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+CHAMERA II,300.0,32.4734,76.2552,Hydro,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHAMERA-I,540.0,32.5966,75.9857,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHAMERA-III,231.0,32.4733,76.44,Hydro,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHANDA CEMENT WORKS,40.0,19.9213,79.1133,Coal,,Acc Acc ltd,Acc Acc ltd,http://www.acclimited.com/,Fossil / Conventional
+CHANDERIA CEMENT WORKS,35.0,24.9293,74.6367,Coal,,Birla Corp ltd,Birla Corp ltd,http://www.birlacorporation.com/,Fossil / Conventional
+CHANDERIA SMELTER,234.0,24.9637,74.6656,Coal,,Hindustan Zinc ltd,Hindustan Zinc ltd,http://www.hzlindia.com/,Fossil / Conventional
+CHANDRAPUR GUPTA,120.0,19.93,79.1346,Coal,,Gupta Ltd gepl),Gupta Ltd gepl),http://guptacoal.com/,Fossil / Conventional
+CHANDRAPUR MANIKGHAR,10.0,19.7218,79.1757,Coal,,Manikghar Cement co,Manikghar Cement co,http://www.manikgarhcement.com/,Fossil / Conventional
+CHANDRAPURA,630.0,23.7376,86.1273,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+CHANDRAPUR_Coal,2920.0,20.0063,79.29,Coal,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+CHANJU-I,36.0,32.7369,76.2477,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHEMBUKADAVU-II,3.75,11.4645,76.0376,Hydro,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHENANI I to III,32.8,32.9578,75.1705,Hydro,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHHABRA TPS,2320.0,24.6217,77.0357,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+CHIBRO (YAMUNA),240.0,30.5559,77.7915,Hydro,1975.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHILLA,144.0,29.976,78.2203,Hydro,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHUTAK,44.0,34.4903,76.1137,Hydro,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CHUZACHEN,110.0,27.2093,88.6659,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+CORE GREEN SUGAR,24.0,16.5471,77.0825,Biomass,,Core Fuels ltd,Core Fuels ltd,http://www.coregreen.in/,Clean / Renewable
+Chandrapur Solar Power Plant,5.0,20.0209,79.2712,Solar,,Maharashtra State Power Generation Co Ltd (MAHAGENCO),Maharashtra State Power Generation Co Ltd (MAHAGENCO),http://mahagenco.in,Clean / Renewable
+Charanka Solar Power Plant,221.0,23.907,71.1881,Solar,,Charanka Solar Park,Solar for India,https://natgrp.org/charanka-gujarat-solar-park/,Clean / Renewable
+Chhadavada Wind Farm,21.0,23.2443,70.4603,Wind,,India Oil Corporation Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1304071464.49/view,Clean / Renewable
+Chingerbandh Solar Power Plant,5.0,20.6729,83.1107,Solar,,Alex Green Energy Private Limited,P3 Green,http://www.p3green.com,Clean / Renewable
+D.P.L.,660.0,23.5211,87.3023,Coal,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DADRI (NCTPP),1820.0,28.603,77.6078,Coal,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DADRI GT,829.78,28.5932,77.6101,Gas,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DAE RAJASTHAN,100.0,24.8747,75.6189,Nuclear,1972.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DAHANU FRESNEL,100.0,26.7803,72.0091,Coal,,Reliance Power ltd,Reliance Power Ltd,http://www.reliancepower.co.in/,Fossil / Conventional
+DAMODARAM SANJEEVAIAH,1600.0,14.3444,80.1264,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DANAPUR BMM,25.0,15.1707,76.377,Coal,,Bmm Pvt ltd,Bmm Pvt ltd,http://jobs.cari.co.in/jobs/bmm-ispat-ltd,Fossil / Conventional
+DAUND SUGAR,30.0,18.4271,74.6338,Biomass,,Daund Sugar ltd,Daund Sugar ltd,http://www.daundsugar.com/,Clean / Renewable
+DAVANGERE MILL,24.0,14.3277,75.8808,Biomass,,Davangere Co ltd,Davangere Co ltd,http://biomass-power.industry-focus.net/karnataka-biomass-projects/148-davangere-sugar-co-to-set-up-30-mw-biomass-power-project-davangere-sugar-co-to-set-up-30-mw-biomass-power-project.html,Clean / Renewable
+DEHAR,990.0,31.4133,76.8686,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DERANG,1200.0,21.1238,84.9843,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DGEN MEGA CCCP,1200.0,21.6923,72.6215,Gas,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DHAKRANI,33.75,30.4561,77.7368,Hydro,1967.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DHALIPUR,51.0,30.4354,77.6821,Hydro,1967.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DHANU,500.0,19.9545,72.7478,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DHARIWAL INF TPP,600.0,20.0102,79.2033,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DHAULI GANGA,280.0,29.8783,80.5727,Hydro,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DHOLPUR,330.0,26.7024,77.8492,Gas,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DHUVARAN CCPP,595.2,22.2396,72.752,Gas,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DIGHE WORKS,22.0,19.1896,73.004,Oil,,Mukand Mukand ltd,Mukand Mukand ltd,http://www.mukand.com/,Fossil / Conventional
+DIKCHU,96.0,27.4028,88.5247,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DIMBE,5.0,,,Hydro,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DLF,15.5,24.8271,92.9737,Gas,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DNYANESHWAR MILL,12.96,19.4496,75.0382,Biomass,,Shri Ssk ltd,Shri Ssk ltd,http://dssk.co.in/,Clean / Renewable
+DOLVI ISPAT,67.6,18.69,73.039,Oil,,Jsw Steel ltd,Jsw Steel ltd,http://www.jsw.in/,Fossil / Conventional
+DONKARAYI,25.0,17.8994,81.8296,Hydro,1983.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DOYANG,75.0,26.2325,94.2612,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DUDH GANGA,24.0,16.3537,74.0095,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DUGGAVATHI MILL,22.0,14.6284,75.8448,Biomass,,Shamanur Sugars ltd,Shamanur Sugars ltd,http://www.tradeindia.com/Seller-5380843-SHAMANUR-SUGARS-LIMITED/,Clean / Renewable
+DULHASTI,390.0,33.3691,75.7985,Hydro,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+DURG SPONGE IRON,12.8,21.1878,81.2099,Coal,,Jai Industries ltd,Jai Industries ltd,https://www.jaibalajigroup.com/power.html,Fossil / Conventional
+DURGAPUR,210.0,23.531,87.25,Coal,1981.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+DURGAPUR STEEL TPS,1000.0,23.58,87.2043,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Dadri Solar Power Plant,5.0,28.5787,77.6314,Solar,,Government of India,National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Dandeli Mill,20.0,15.2529,74.6283,Gas,,West Coast Paper Mills Ltd.,West Coast Paper Mills Ltd.,http://www.westcoastpaper.com/infrastructure/,Fossil / Conventional
+Davangere Wind Farm,125.0,,,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1142448670.58/view,Clean / Renewable
+Deh Solar Power Plant,2.0,27.9253,72.8899,Solar,,Sanjeev Prakashan,Solar for India,https://natgrp.files.wordpress.com/solar-power-rajasthan-upto-march-2013.pdf,Clean / Renewable
+Devgarh Wind Farm,37.5,23.964,74.6215,Wind,,,CDM,https://cdm.unfccc.int/filestorage/Y/I/R/YIR8M4NQJKLW63H1OZCGBTSA729PU5/37.5_MW_PDD_-_37.5_MW_Wind_power_project_at_Pratapgarh%2C_Rajasthan?t=WTF8b2pkZHAyfDApG31asZJ6b9TuTgaPGJDE,Clean / Renewable
+Dhabla Sondhya Solar Power Plant,28.2,23.8267,75.8988,Solar,,Ujaas Energy Limited,Ujaas Energy Limited,http://ujaas.com,Clean / Renewable
+Dhanera Solar Power Plant,25.0,24.5216,72.1999,Solar,,Sand Land Real Estates Pvt Ltd,Est vt Arind,http://www.firstsolarind.com,Clean / Renewable
+Dhank - Aravali Solar Power Plant,5.0,21.7766,70.0773,Solar,,Aravali Infrapower Private Limited (AIPL),Aravali Infrapower Private Limited (AIPL),http://www.aipl.in,Clean / Renewable
+Dhursar,125.0,26.7846,72.0083,Solar,2014.0,Reliance Power,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=272,Clean / Renewable
+Diwakar,100.0,27.7355,71.6917,Solar,2013.0,Lanco Infratech,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=258,Clean / Renewable
+Dugar Solar Power Plant,1.0,26.2776,72.651,Solar,,Sovox Renewables Private Limited,Sovox Renewables Private Limited,http://www.rrecl.com/PDF/Details%20of20Rajasthan.pdf,Clean / Renewable
+E.G. CANAL,15.0,,,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ELDARI,22.5,19.7197,76.733,Hydro,1968.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+EMCO Sonurle Wind Farm,9.0,16.8265,73.9269,Wind,,EMCO Limited,CDM,https://cdm.unfccc.int/Projects/DB/PJR%20CDM1328594375.93/view,Clean / Renewable
+ESSAR GT IMP.,515.0,21.111,72.655,Gas,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Enercon Babarzar Wind Farm,11.2,22.1421,69.8442,Wind,,Enercon India Ltd.,CDM,https://cdm.unfccc.int/Projects/DB/URSCert1371557111.17/view,Clean / Renewable
+Enercon Chitradurga Wind Farm,68.8,13.7276,76.5137,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1185356859.49/view,Clean / Renewable
+Enercon Sonoshi Wind Farm,20.0,19.6274,73.7839,Wind,,Enercon India Ltd.,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1279516994.31/view,Clean / Renewable
+Essel Mining Wind Farm,75.0,,,Wind,,,CDM,https://cdm.unfccc.int/filestorage/O/6/L/O6LOWTE60VD7BDDY8ZB8AQBVNQQZCJ/1115%20PDD%20revised.pdf?t=dWd8b2picW9kfDBLXNNinuA2EARAJAJta6Yw,Clean / Renewable
+FARAKKA STPS,2100.0,24.772,87.894,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+F_BAD CCGT,431.586,28.3452,77.3615,Gas,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Frost International Palankottai Wind Farm,4.25,9.1269,77.6458,Wind,,Frost International Limited,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1354554757.67/view,Clean / Renewable
+G.I.P.C.L. GT,310.0,22.3758,73.1017,Gas,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GACL Kutch Wind Farm,39.0,23.0272,69.9494,Wind,,Gujurat Alkalies and Chemicals Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1346053136.1/view,Clean / Renewable
+GADARWARA,800.0,22.8618,78.8648,Coal,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GADEPAN WORKS,35.0,25.1521,76.182,Gas,,Chambal & chem,Chambal & chem,http://chambalfertilisers.com/,Fossil / Conventional
+GAJ,10.5,32.2417,76.2787,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GAMA CCPP  Module - 1,225.0,29.1411,78.9632,Gas,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GANDHAR GT,648.0,21.8242,73.1136,Gas,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GANDHARBAL,15.0,34.2236,74.7781,Hydro,1959.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GANDHI NAGAR,630.0,25.2502,72.6765,Coal,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GANDHI SAGAR,115.0,24.6997,75.5529,Hydro,1961.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GANGUWAL,77.65,31.268,76.492,Hydro,1957.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GAUTAMI CCCP,468.57,17.0386,82.1286,Gas,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GEPL,120.0,19.9324,79.104,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GFL Gudhepanchgani,23.1,17.1309,73.9765,Wind,,GFL,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1202913883.06/view,Clean / Renewable
+GHANVI,22.5,31.5425,77.7786,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GHAT PRABHA,32.0,16.1424,74.6447,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GHATGHAR PSS,250.0,19.5334,73.6509,Hydro,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GHTP (LEH.MOH.),920.0,30.2666,75.1661,Coal,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GHUGUS LMEL,30.0,19.9306,79.12,Coal,,Lloyds Industries ltd,Lloyds Industries ltd,http://www.lloyds.in/,Fossil / Conventional
+GIRI BATA,60.0,30.5307,77.4968,Hydro,1978.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+GIWPP Telagi,23.1,14.6534,75.8613,Wind,,Bangalore Electricity Supply Company Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1323884772.8/view,Clean / Renewable
+GMR WARORA TPP,600.0,20.2723,78.9793,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GODAVARI GT,205.24,17.0587,82.3097,Gas,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GOINDWAL SAHIB TPP,540.0,31.3841,75.1464,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GRACE INDUSTRIES,25.0,20.0058,79.1845,Coal,,Grace Industries ltd,Grace Industries ltd,http://www.graceindustries.com/,Fossil / Conventional
+GREL CCPP (RAJAMUNDRY),768.0,16.9248,81.8111,Gas,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+GULBARGA CEMENT,55.0,17.1084,77.1325,Coal,,Orient Cement ltd,Orient Cement ltd,http://www.orientcement.com/,Fossil / Conventional
+GUMTI,15.0,23.4263,91.8223,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+Gadag Wind Farm,25.6,15.3418,75.5868,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1239021527.94/view,Clean / Renewable
+Gadna 1 Solar Power Plant,3.0,27.4269,72.3896,Solar,,SunBorne Energy Gujarat,SunBorne Energy Gujarat One Private Limited,http://sunborneenergy.com,Clean / Renewable
+Gadna 2 Solar Power Plant,5.0,27.4296,72.3969,Solar,,SunBorne Energy Gujarat,SunBorne Energy Gujarat One Private Limited,http://sunborneenergy.com,Clean / Renewable
+Gandhinagar Solar Power Plant,1.0,23.1534,72.669,Solar,,Pandit Deendayal Petrolium University (PDPU),Pandit Deendayal Petrolium University (PDPU),http://www.pdpu.ac.in,Clean / Renewable
+Garacharma Solar Power Plant,5.0,11.6117,92.7109,Solar,,National Thermal Power Corporation (NTPC) Limited,National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Godawari,50.0,27.6003,72.2241,Solar,2013.0,Godwari Green Energy Limited,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=247,Clean / Renewable
+Godelai Solar Power Plant,1.0,26.6532,72.5377,Solar,,Zamil New Delhi Infrastructure Private Limited,Ministry of New and Renewable Energy,http://mnre.gov.in/file-manager/UserFiles/State%20wise%20commissioning%20status%20of%20grid%20connected%20solar%20power%20projects/Rajasthan.pdf,Clean / Renewable
+Gondri Solar Power Plant,5.0,18.3055,76.6551,Solar,,Shree Saibaba Green Power Private Limited,Rajasthan Renewable Energy Corporation Limited (RREC),http://energy.rajasthan.gov.in/content/dam/raj/energy/common/Details%20of%20commissioned%20Solar%20Projects%20.pdf,Clean / Renewable
+Gorsar Wind Farm,7.5,21.3131,69.9187,Wind,,,CDM,https://cdm.unfccc.int/filestorage/d/d/56KO8FQND07Y3H12PBALXWG9MRC4JV.pdf/PDD_-_GMDC_V05.pdf?t=bGh8b2pkZDEwfDAxL3Mrj_s1ZpnXL5ljSdCb,Clean / Renewable
+Grewal Solar Power Plant,1.8,30.4613,74.6188,Solar,,Solaer,Solaer,https://www.google.com/maps/d/embed?mid=1bXiXRcLRnBCUfpkHM2J5EVryhG4&ll=31.06035315253383%2C35.02284616406246&z=8,Clean / Renewable
+Gujurat Solar On,28.0,,,Solar,2014.0,Cargo Solar Power,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=263,Clean / Renewable
+Gulabpura Solar Power Plant,5.0,25.86,74.6567,Solar,,Amrit Energy Private Limited,Amrit Energy Private Limited,http://www.rrecl.com/PDF/Details%0Rajasthan.pdf,Clean / Renewable
+Gwal Pahari Solar Power Plant,3.0,28.4272,77.1596,Solar,,Solar Energy Centre,Ministry of New and Renewable Energy,http://www.mnre.gov.in,Clean / Renewable
+HALDIA,600.0,22.1042,88.1764,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+HAMPI,36.0,15.2615,76.3379,Hydro,1961.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+HAPURI MILL,24.0,16.6038,74.4045,Biomass,,Jawahar Ssk ltd,Jawahar Ssk ltd,http://www.shamrajenercon.com/cer16.htm,Clean / Renewable
+HASDEOBANGO,120.0,22.604,82.5977,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+HAVALGA SUGAR,25.5,17.1202,76.4004,Biomass,,Shree Sugars ltd,Shree Sugars ltd,http://www.renukasugars.com/,Clean / Renewable
+HAZIRA CCCP,156.1,22.3256,69.7399,Gas,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+HAZIRA-GSECL,351.43,21.1652,72.6613,Gas,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+HINGOLI MILL,18.9,19.2829,77.1384,Biomass,,Purna Ssk ltd,Purna Ssk ltd,http://www.purnasakhar.com/,Clean / Renewable
+HIRAKUD I&II,347.5,21.5337,83.8754,Hydro,1963.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+HIRIYUR BIOMASS,25.0,13.9808,76.6279,Biomass,,Rk Pvt ltd,Rk Pvt ltd,http://rkmpowergen.in/,Clean / Renewable
+HZL Gadag Wind Farm,34.4,15.3654,75.5639,Wind,,Hindustan Zinc Ltd.,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1208874936.63/view,Clean / Renewable
+HZL Nandurbar Maharashtra,25.5,21.3027,74.3091,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1351776938.73/view,Clean / Renewable
+HZL Palladum Wind Farm,21.0,10.8674,77.4588,Wind,,HZL,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1352807242.64/view,Clean / Renewable
+HZL Parewar Wind Farm,27.3,27.2492,70.6722,Wind,,,CDM,https://cdm.unfccc.int/filestorage/x/_/BYO3D0NJE4W2ZULSAXTQC61IM5HV9R.pdf/7873-PDD-25%20Oct%2012.pdf?t=ZGh8b2pkZ3A5fDB5_GTLkYcWdSL2xW6rf1F3,Clean / Renewable
+HZL Samana Wind Farm,88.8,22.0335,70.2313,Wind,,Hindustan Zinc Ltd.,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1211956663.14/view,Clean / Renewable
+H_GANJ B,605.0,28.0179,78.1326,Coal,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Hirewaddatti Wind Farm,49.0,15.1997,75.762,Wind,,,CDM,https://cdm.unfccc.int/filestorage/s/x/8LZ62R4VIOK570F3AWSBNTUECYJ9XD.pdf/3_Revsied_PDD_JAL_2013_01_08_Clean_mode.pdf?t=VkZ8b2pkY2xwfDD7-5fVv-HnyeV-IOsi3cee,Clean / Renewable
+Horti Solar Power Plant,20.0,17.9054,76.3224,Solar,,Essel MP Energy Limited,Essel MP Energy Limited,http://www.esselgroup.com,Clean / Renewable
+I.B.VALLEY,420.0,21.6872,83.86,Coal,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+I.P.GT,270.0,28.6194,77.2504,Gas,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+IDAMALAYAR,75.0,10.207,76.7137,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+IDUKKI,780.0,9.8503,77.0555,Hydro,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+IEPL  BELA TPP,270.0,20.8102,79.0556,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+IL&FS Kaladeh Wind Farm,24.0,22.8396,76.1906,Wind,,IL&FS Wind Power Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1346322352.66/view,Clean / Renewable
+IND BARATH TPP,350.0,21.658,83.92,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+INDIA POWER TPP(HALDIA  HIRANMAYE ),300.0,22.0774,88.0995,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+INDIRA SAGAR,1000.0,22.2791,76.4728,Hydro,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+INDRA GANDHI STPP,1500.0,28.4849,76.3754,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ITPCL TPP,1200.0,11.5214,79.7515,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Ingaleshwar Wind Farm,100.8,16.6208,76.0223,Wind,,Fortune Five Hydel Projects Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1351166669.28/view,Clean / Renewable
+Isanpur Solar Power Plant,1.0,22.4809,72.5235,Solar,,Harsha Engineers Limited,Harsha Engineers Limited,http://harshaengineers.com,Clean / Renewable
+Itnal Solar Power Plant,3.0,16.4018,74.6641,Solar,,Karnataka Power Corporation Limited,Karnataka Power Corporation Limited,http://karnatakapower.com,Clean / Renewable
+J.SAGAR,99.0,25.0369,75.6778,Hydro,1973.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+JAISALMER GODAWARI,50.0,27.601,72.2242,Biomass,,Godawari Energy ltd,Godawari Energy ltd,http://hiragroup.com/companies/godawari-green-energy-limited/,Clean / Renewable
+JALDHAKA I&II,36.0,27.0297,88.8747,Hydro,1971.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+JALLIPPA KAPURDI TPP,1080.0,25.8888,71.3236,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+JAYKAYPURAM PLANT,66.0,24.6963,73.0017,Coal,,Jk Cement ltd,Jk Cement ltd,http://www.jklakshmicement.com/,Fossil / Conventional
+JAYPEE BELA CEMENT,63.5,24.5286,81.1698,Coal,,Jaypee Ltd jccl),Jaypee Ltd jccl),http://www.jalindia.com/subsidiaries.html,Fossil / Conventional
+JAYPEE REWA CEMENT,54.5,24.565,81.1748,Coal,,Jaypee Ltd jccl),Jaypee Ltd jccl),http://www.jalindia.com/subsidiaries.html,Fossil / Conventional
+JAYPEE SIDHI CEMENT,155.0,24.3272,81.3293,Coal,,Jaypee Ltd jccl),Jaypee Ltd jccl),http://www.jalindia.com/subsidiaries.html,Fossil / Conventional
+JEGURUPADU GT,445.674,16.9312,81.86,Gas,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+JOG,139.2,14.2273,74.7994,Hydro,1963.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+JOJBERA,427.5,22.7554,86.2491,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+JORETHANG LOOP,96.0,27.1598,88.2924,Hydro,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+JSW RATNAGIRI TPP,1200.0,17.297,73.212,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Jafrabad Solar Power Plant,15.0,20.8772,71.2801,Solar,,Sunkon Energy Private Limited,Sunkon Energy Private Limited,http://www.jinkosolar.com/press_detail_568.html?lan=en,Clean / Renewable
+Jamuria Solar Power Plant,2.0,23.7162,87.0695,Solar,,West Bengal Energy Development Corporation Limited (WBEDCL),West Bengal Energy Development Corporation Limited (WBEDCL),http://wbpdcl.co.in,Clean / Renewable
+Jangi Wind Farm,91.8,23.2409,70.509,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1342443620.03/view,Clean / Renewable
+Jangi village wind farm,10.5,23.208,70.5465,Wind,,Energy Infratech Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1279520653.8/view,Clean / Renewable
+Jeloo Wind Farm,29.6,26.5255,72.7629,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1312546277.77/view,Clean / Renewable
+Jodiya Wind Farm,33.0,22.7532,70.3961,Wind,,,CDM,https://cdm.unfccc.int/filestorage/d/d/56KO8FQND07Y3H12PBALXWG9MRC4JV.pdf/PDD_-_GMDC_V05.pdf?t=bGh8b2pkZDEwfDAxL3Mrj_s1ZpnXL5ljSdCb,Clean / Renewable
+K.N. Ram Kaltek Wind Farm,10.25,21.2261,74.2393,Wind,,K. N. Ram,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1351922842.98/view,Clean / Renewable
+KADAMPARI,400.0,10.4104,77.0435,Hydro,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KADANA,240.0,23.3045,73.8254,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KADRA,150.0,14.8901,74.3916,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KAHALGAON,2340.0,25.2349,87.2635,Coal,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KAIGA,880.0,14.865,74.4385,Nuclear,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KAKATIYA TPP,1100.0,18.3835,79.8265,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KAKKAD,50.0,9.3275,76.9717,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KAKRAPARA,440.0,21.2384,73.3489,Nuclear,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KALINADI,855.0,15.2761,74.5268,Hydro,1981.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KALINADI SUPA,100.0,15.2761,74.5268,Hydro,1985.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KALISINDH,1200.0,24.5295,76.0986,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KALLADA,15.0,8.9553,77.0697,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KALLUR GRINDING,30.0,17.3821,77.4389,Coal,,Chettinad Corp ltd,Chettinad Corp ltd,http://www.chettinad.com/,Fossil / Conventional
+KAMAL SPONGE,12.0,24.6266,80.831,Coal,,Kjs Ahluwalia group,Kjs Ahluwalia group,http://www.kjsahluwaliagroup.com/,Fossil / Conventional
+KAMALANGA,1050.0,20.87,85.2671,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KANHER,4.0,17.7384,73.917,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KARAD MILL,16.0,17.1657,74.2459,Biomass,,Ym Ssk ltd,Ym Ssk ltd,http://www.kcpsugar.com/index.html,Clean / Renewable
+KARAIKAL,32.5,10.9325,79.8216,Gas,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KARBI LANGPI,100.0,25.9552,92.5171,Hydro,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KARCHAM WANGTOO,1000.0,31.5156,78.1073,Hydro,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KARGIL,3.75,34.5605,76.1299,Hydro,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KARUPPUR GT,119.8,11.1208,79.5287,Gas,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KASAIPALLI,270.0,22.389,82.5549,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KASARGODE DG,21.84,12.4837,74.9929,Oil,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KASHANG INTEGRATED,195.0,,,Hydro,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KASHIPUR CCPP,225.0,,,Gas,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KASRAWAD FACTORY,10.0,22.1335,75.4568,Coal,,Maral Overseas ltd,Maral Overseas ltd,http://maraloverseas.com/,Fossil / Conventional
+KATGHORA TPP,35.0,,,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KATHALGURI GT,291.0,27.341,95.408,Gas,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KAWAI TPP,1320.0,24.7773,76.737,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KAWAS GT,645.0,21.175,72.6879,Gas,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KAYAM KULAM GT,350.0,9.2404,76.4283,Gas,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KCSF SANGUR,18.0,14.7753,75.3131,Biomass,,Gm Energy ltd,Gm Energy ltd,http://www.gmsugars.com/,Clean / Renewable
+KHADAVASLA I&II,16.0,18.3803,73.6116,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHAMBERKHERA IPP,90.0,28.017,80.8307,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KHANDONG,50.0,25.5177,92.6679,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHARA,72.0,30.3508,77.6017,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHATIMA,41.4,28.9232,80.0243,Hydro,1955.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHODRI,120.0,30.5085,77.8001,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHOPOLI,72.0,18.7817,73.3558,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KHOPOLI WORKS,60.0,18.7712,73.259,Coal,,Uttam Steels ltd,Uttam Steels ltd,http://www.uttamgalva.com/,Fossil / Conventional
+KISHENGANGA,330.0,34.649,74.7514,Hydro,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KM DODDI SUGAR,26.0,12.4806,77.0411,Biomass,,Sri Sugars ltd,Sri Sugars ltd,http://www.chamundeswarisugars.in/,Clean / Renewable
+KODASALI,120.0,14.955,74.5904,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KODAYAR-I&II,100.0,8.5319,77.3125,Hydro,1970.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KODERMA,1000.0,24.3858,85.5517,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOJIKODE DG,96.0,11.2054,75.8067,Oil,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOLAGHAT,1260.0,22.4157,87.8713,Coal,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOLDAM,800.0,31.382,76.8761,Hydro,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KOLHAPUR HEMARUS,20.0,16.0327,74.4583,Biomass,,Hemarus Technologies ltd,Hemarus Technologies ltd,http://www.hemarus.co.in/facilities.html,Clean / Renewable
+KOLHAPUR KAGAL,20.0,16.589,74.2993,Biomass,,Shri Vedganga ssk,Shri Vedganga ssk,http://www.tradeindia.com/Seller-6835496-Shri-Dudhganga-Vedganga-SSK-Ltd-/,Clean / Renewable
+KOLHAPUR KUMBHI,17.5,16.689,74.1201,Biomass,,Kumbhi Ssk ltd,Kumbhi Ssk ltd,http://www.kumbhisugar.com/,Clean / Renewable
+KOLLEGAL SUGAR,16.0,12.1056,76.7606,Biomass,,Bannari Sugars ltd,Bannari Sugars ltd,http://www.bannari.com/sugar.html,Clean / Renewable
+KONASEEMA CCCP,445.0,16.7346,81.8622,Gas,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KONDAPALLI GT,1458.0,16.64,80.5504,Gas,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOPILI,200.0,25.5177,92.6679,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KOPPA SUGAR,26.0,12.702,76.9787,Biomass,,Nsl Sugars ltd,Nsl Sugars ltd,http://www.nslsugars.com/,Clean / Renewable
+KOPPAL HKMP,12.0,15.316,76.2507,Coal,,Hare Pvt ltd,Hare Pvt ltd,http://www.tradeindia.com/Seller-2020295-HARE-KRISHNA-METALLICS-PVT-LTD-/,Fossil / Conventional
+KORADI,2400.0,21.2414,79.096,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KORBA STPS,2600.0,22.3881,82.6858,Coal,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KORBA-EAST,890.0,22.3828,82.7188,Coal,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KORBA-WEST,1340.0,22.4118,82.6888,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOSI,20.0,26.497,86.9549,Hydro,1973.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KOTA,1240.0,25.1712,75.8171,Coal,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOTA COMPLEX,125.0,25.1386,75.8883,Coal,,Dcm & chem,Dcm & chem,http://www.dcmshriram.com/,Fossil / Conventional
+KOTESHWAR,400.0,30.2594,78.4971,Hydro,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KOTLA,77.65,31.268,76.492,Hydro,1957.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KOVILKALAPPAL,107.88,10.5415,79.4507,Gas,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KOYNA COMPLEX,1956.0,17.4599,73.684,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KS Oils Chinnakuyili Wind Farm,12.0,10.9328,77.0912,Wind,,KS Oils,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1300103078.33/view,Clean / Renewable
+KUDGI,2400.0,16.4994,75.8349,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KULHAL,30.0,30.4289,77.6296,Hydro,1975.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KUNDAH I-V,555.0,11.2861,76.6511,Hydro,1966.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KUNDANKULAM,2000.0,8.1691,77.1327,Nuclear,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KUNDARGI MILL,16.5,16.2651,75.5302,Biomass,,Gem Sugars ltd,Gem Sugars ltd,http://www.gemgroup.in/gem-sugar.html,Clean / Renewable
+KUNDARKI TPP,90.0,27.0786,82.0841,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KUTCH LIG.,290.0,23.6626,68.7843,Coal,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KUTHUNGAL,21.0,9.9356,77.1068,Hydro,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KUTTALAM GT,101.0,11.076,79.57,Gas,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+KUTTIADI,125.0,11.5484,75.8988,Hydro,1983.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KUTTIYADI Add ext,100.0,11.5484,75.8988,Hydro,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+KVK Energy Solar Project,100.0,,,Solar,2013.0,KVK Energy Ventures Ltd,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=260,Clean / Renewable
+KYMORE,50.0,24.0529,80.6144,Coal,,Acc Acc ltd,Acc Acc ltd,http://www.acclimited.com/,Fossil / Conventional
+KYREDEMKULAI,60.0,25.7848,91.7895,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+K_GUDEM,720.0,17.6219,80.6936,Coal,1972.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+K_GUDEM NEW,1800.0,17.6219,80.6936,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+K_KHEDA II,1340.0,21.2818,79.116,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Kaladonger Wind Farm,75.6,27.0931,70.9996,Wind,,Bindu Vau Urja Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1356681143.52/view,Clean / Renewable
+Kamuthi Solar Power Plant,648.0,9.3381,78.3917,Solar,,Adani Power Limited,Adani Power Limite r Er,http://www.adanipower.com,Clean / Renewable
+Karmaria Solar Power Plant,15.0,23.35,70.388,Solar,,SunBorne Energy Gujarat One Pvt,SunBorne Energy Gujarat One Private Limited,http://sunborneenergy.com,Clean / Renewable
+Karur Textile Park Wind Farm,6.0,8.3091,77.6191,Wind,,Karur Textile Park limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1297334588.3/view,Clean / Renewable
+Kathauti 1 Solar Power Plant,5.0,27.224,74.2524,Solar,,Azure Power (Rajasthan) Private Limited,Azure Power (Rajasthan) Private Limited,http://www.azurepower.com,Clean / Renewable
+Kathauti 2 Solar Power Plant,40.0,27.2089,74.2553,Solar,,Azure Power (Rajasthan) Private Limited,Azure Power (Rajasthan) Private Limited,http://www.azurepower.com,Clean / Renewable
+Katol - Citra Solar Power Plant,2.0,21.317,78.6025,Solar,,Citra Real Estate Limited,Real Estate e,http://www.mahaurja.com/PDF/PG2_GridConnSPPCommissioned.pdf,Clean / Renewable
+Katol - Sepset Solar Power Plant,2.0,21.3174,78.6001,Solar,,Sepset Construction Limited,Sepset Constructio te,http://www.mahaurja.com/PDF/PG2_GridConnSPPCommissioned.pdf,Clean / Renewable
+Khadoda Solar Power Plant,10.0,23.443,73.2014,Solar,,Gujarat Urja Vikas Nigam Limited,Gujarat Urja Vikas Nigam Limited,http://www.azurepower.com,Clean / Renewable
+Khandala Solar Power Plant,5.2,18.6051,75.0381,Solar,,Firestone Trading Private Limited,Firestone Trading Private Limited,http://www.mahaurja.com/PDF/PG2_GridConnSPPCommissioned.pdf,Clean / Renewable
+Khetusar - Northern Solar Power Plant,20.0,27.3225,71.9951,Solar,,Northern Solaire Prakash Private Limited,Solairedirect,http://www.solairedirect.com,Clean / Renewable
+Khetusar - Suryauday Solar Power Plant,10.0,27.3247,71.991,Solar,,Suryauday Solaire Prakash Private Limited,Solairedirect,http://www.solairedirect.com,Clean / Renewable
+Khilchipur Solar Power Plant,25.0,24.0682,76.589,Solar,,ACME Solar Energy,ACME Solar Energy,http://www.acme.in,Clean / Renewable
+Khirsara - Unity Solar Power Plant,5.0,23.3578,70.0548,Solar,,Unity Power Limited,Unity Power Limite r World,http://www.backboneworld.com,Clean / Renewable
+Khirsara - Welspun Solar Power Plant,15.0,23.3618,70.0536,Solar,,Welspun Urja India Limited,Urja India edEnewables,http://www.welspunrenewables.com,Clean / Renewable
+Khirwa Solar Power Plant,1.0,27.301,72.3236,Solar,,Conflux Infratech Private Limited,Infratech e M/Pdf,http://www.rrecl.com/PDF/Details%20of%Rajasthan.pdf,Clean / Renewable
+Khori Wind Farm,20.8,21.167,74.3272,Wind,,REI Agro Limited,CDM,https://cdm.unfccc.int/filestorage/L/V/Q/LVQ9ANSCJX8164E5H7PWYIB3O0RZ2U/Revised%20PDD%20Version%2006%20dated%205th%20June%202012%20-%20Clean%20mode.pdf?t=akx8b2pxZm9ufDC6M3RsDeQKejKPRFouqWsR,Clean / Renewable
+Kohinoor Wind Farm,24.0,26.6797,71.026,Wind,,Kohinoor Planet Construction Pvt. Ltd,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1302691944.71/view,Clean / Renewable
+Komal West Solar Power Plant,1.0,11.0118,79.5898,Solar,,Tata Power Solar Systems Limited (TPREL),S Limited Rsolar,http://www.tatapowersolar.com,Clean / Renewable
+Kosa Wind Farm,33.0,23.3183,68.6988,Wind,,,CDM,https://cdm.unfccc.int/filestorage/w/m/64TXH0Y1V9ZCISBKO3F758PEQNUJDR.pdf/PDD__V-2_5_19_10_2012.pdf?t=akh8b2pkZTFtfDAP0pu4sjZSao0P-GV-Qzqn,Clean / Renewable
+Kottamangalam Wind Farm,56.25,10.6558,77.2471,Wind,,,CDM,https://cdm.unfccc.int/filestorage/a/1/0JPNG5S4A821KD6IUHWBOEYRVFTL3X.pdf/ALWE%20PDD_Ver%206%20_06.03.2013_%20Clean%20.pdf?t=dlV8b2picjMyfDAQ_TbHluMZz9jMHYOK8XbU,Clean / Renewable
+Kottathara Village Wind Farm,3.0,11.0951,76.6709,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1315830379.2/view,Clean / Renewable
+Kudankulam,2000.0,8.1689,77.7126,Nuclear,,,IAEA,https://www.iaea.org/PRIS/CountryStatistics/ReactorDetails.aspx?current=853,Clean / Renewable
+LAKHERI CEMENT PLANT,25.0,25.6732,76.1901,Coal,,Acc Acc ltd,Acc Acc ltd,http://www.acclimited.com/,Fossil / Conventional
+LAKWA GT,211.955,27.0221,94.8833,Gas,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+LALITPUR TPP,1980.0,24.7971,78.6463,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+LARA,800.0,21.757,83.4573,Coal,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+LARGI,126.0,31.7196,77.212,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LEIMAKHONG DG,36.0,,,Oil,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+LIGANAMAKKI,55.0,14.1704,74.8388,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LIKIM RO,24.0,,,Hydro,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LITL Uthumalai,10.0,8.9969,77.537,Wind,,Loyal Textile Mills Limited,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1200600517.28/view,Clean / Renewable
+LNJP Bahla Basti Wind Farm,20.0,26.5114,71.4974,Wind,,LNJ Power Ventures Limited,CDM,https://cdm.unfccc.int/Projects/DB/KBS_Cert1356901378.31/view,Clean / Renewable
+LODHIVALI,40.0,18.9002,73.2032,Oil,,Tata Co ltd,Tata Co ltd,http://www.tatapower.com/,Fossil / Conventional
+LOKMANGAL SUGAR ETHANOL,31.5,17.4462,75.7161,Biomass,,Lokmangal Lokmangal group,Lokmangal Lokmangal group,http://lokmangal.com/site/agro.html,Clean / Renewable
+LOKTAK,105.0,24.587,93.6696,Hydro,1983.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER JHELUM,105.0,34.2189,74.5281,Hydro,1978.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER JURALA,240.0,16.3125,77.7773,Hydro,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER LAGYAP,12.0,,,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER METTUR,120.0,11.6425,77.7583,Hydro,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER PERIYAR,180.0,9.9624,76.957,Hydro,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LOWER SILERU,460.0,17.8608,81.6814,Hydro,1976.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+LTML Wind Energy Project in Tamil Nadu,9.7,9.087,77.6055,Wind,,Loyal Textile Mills Limited,CDM,https://cdm.unfccc.int/Projects/DB/RINA1359562234.41/view,Clean / Renewable
+LVS POWER DG,36.8,,,Oil,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Lakhewali Solar Power Plant,2.1,30.4368,74.3316,Solar,,Atma Powers Private Limited,Powers Private,http://www.peda.gov.in/main/SPVPowerProjects.html,Clean / Renewable
+Lakhmirwala Solar Power Plant,20.0,29.8509,75.4023,Solar,,Essel Clean Energy Limited,Clean Energy edOjects.Com,http://esselinfraprojects.com,Clean / Renewable
+Lallian Kalan Solar Power Plant,1.0,31.2496,75.4826,Solar,,IK Energy Private Limited,PEDA,http://www.peda.gov.in/main/SPVPowerProjects.html,Clean / Renewable
+Lalpur Wind Farm,50.4,22.1694,69.827,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1354282051.48/view,Clean / Renewable
+Landewadi Wind Farm,4.0,,,Wind,,Serum Institute of India Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1335362700.21/view,Clean / Renewable
+Lathi Solar Power Plant,1.0,27.0321,71.5322,Solar,,Lanco Solar Power Limited,Lancosola,http://www.lancogroup.com,Clean / Renewable
+Liberty Oil Satara Wind Farm,2.4,17.8613,74.0733,Wind,,Liberty Oil Mills Limited,CDM,https://cdm.unfccc.int/Projects/DB/Applus1436171071.3/view,Clean / Renewable
+M.A.P.P.,440.0,12.5571,80.1754,Nuclear,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MACHKUND,114.75,18.5323,82.4645,Hydro,1957.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MADHAVAMANTRI,4.5,12.2135,77.0225,Hydro,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MADHIKHEDA,60.0,25.5623,77.8348,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MAHADEV PRASAD STPP,540.0,22.8395,86.0613,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MAHAN TPP,1200.0,24.0077,82.4172,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MAHATMA GANDHI TPP,1320.0,28.49,76.351,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MAHATMA SUGAR,15.0,20.8558,78.5814,Biomass,,Mahatma Power ltd,Mahatma Power ltd,https://www.zaubacorp.com/company/MAHATMA-SUGAR-POWER-LIMITED/U15421MH1997PLC111855,Clean / Renewable
+MAHI BAJAJ I&II,140.0,23.5443,74.5062,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MAHUL REFINERY,22.0,19.0162,72.8963,Oil,,Bharat Corp ltd,Bharat Corp ltd,https://bharatpetroleum.com/,Fossil / Conventional
+MAIHAR CEMENT PLANT,31.4,24.2021,80.7997,Coal,,Maihar Cement ltd,Maihar Cement ltd,http://www.maiharcement.co.in/,Fossil / Conventional
+MAITHON,63.2,23.7872,86.8284,Hydro,1957.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MAITHON RB TPP,1050.0,23.8209,86.76,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MALANA,186.0,32.0041,77.2494,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MALLARPUR,9.0,15.3773,76.4591,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MANERI BHALI,394.0,30.7294,78.4238,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MANGALORE REFINERY,166.5,12.9821,74.8496,Gas,,Mangalore & petrochem,Mangalore & petrochem,https://mrpl.co.in/,Fossil / Conventional
+MANGAON CCPP,388.0,18.3879,73.3529,Gas,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MANGLAM CEMENT,25.0,24.7176,75.9522,Coal,,Manglam Cement ltd,Manglam Cement ltd,http://www.mangalamcement.com/,Fossil / Conventional
+MANI DPH,9.0,13.6763,75.0462,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MANIKDOH,6.0,19.2345,73.8144,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MANIKGARH CEMENT,50.0,19.7235,79.1761,Coal,,Manikgarh Manikgarh cement,Manikgarh Manikgarh cement,http://www.manikgarhcement.com/,Fossil / Conventional
+MANIYAR,12.0,9.3294,76.8798,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MAQSOODPUR  IPP,90.0,,,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MARATHA CEMENT PLANT,45.0,19.703,79.2206,Coal,,Ambuja Cements ltd,Ambuja Cements ltd,http://www.ambujacement.com/,Fossil / Conventional
+MARWA TPP,1000.0,22.0708,82.6022,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MATATILLA,30.6,25.1001,78.3717,Hydro,1965.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MEJA STPP,660.0,25.1447,81.9415,Coal,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MEJIA,1340.0,23.4639,87.1311,Coal,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MEJIA TPS EXT,1000.0,23.4639,87.1311,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MELAMARUTHUR (MUTHIARA),1200.0,8.9159,78.1374,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+METTUR,840.0,11.7696,77.8138,Coal,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+METTUR DAM,250.0,11.8014,77.8085,Hydro,1960.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+METTUR TPS EXT,600.0,11.7696,77.8138,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MIHAN TPP,246.0,21.0377,78.9334,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MOHAMAD PUR,9.3,,,Hydro,1949.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MOHARA,9.0,,,Hydro,1962.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MONARCHAK CCPP,101.0,23.438,91.274,Gas,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MORDI PLANT,46.0,23.5496,74.4072,Coal,,Rswm Rswm ltd,Rswm Rswm ltd,http://rswm.in/,Fossil / Conventional
+MOUDA STPS,2320.0,21.1797,79.3978,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MOYAGCHU,4.0,,,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MOYAR,36.0,11.6137,76.6919,Hydro,1952.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MRMPL Mudari Wind Farm,20.0,26.8051,70.7381,Wind,,Jodhpur Vidyut Vitran Nigam Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1278588174.29/view,Clean / Renewable
+MSPL Wind Farm,78.9,15.1579,75.7965,Wind,,MSPL,CDM,https://cdm.unfccc.int/filestorage/I/M/8/IM82KOV79XD6W1FSRY0APUBQT5HNG3/PDD%20Version%203.1?t=eXJ8b2pkY3A3fDDe6Zq2yZtRMfXDrbXuYkLx,Clean / Renewable
+MUDHOL CEMENT,50.0,16.2017,75.3005,Coal,,Jk Cement ltd,Jk Cement ltd,http://www.jkcement.com/power-plants,Fossil / Conventional
+MUKERIAN I -IV,207.0,31.9553,75.836,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MUL GRETA,15.0,20.0805,79.7148,Coal,,Greta Energy ltd,Greta Energy ltd,http://www.gretagroup.com/,Fossil / Conventional
+MUMBAI BPCL,31.2,19.016,72.8948,Gas,,Bharat Corp ltd,Bharat Corp ltd,https://bharatpetroleum.com/,Fossil / Conventional
+MUMBAI JINDAL,25.2,18.5309,72.9465,Oil,,Jsw Steel ltd,Jsw Steel ltd,http://www.jsw.in/,Fossil / Conventional
+MUMBAI ONGC,75.0,18.9988,72.8997,Gas,,Ongc Gas corp,Ongc Gas corp,http://www.ongcindia.com/,Fossil / Conventional
+MUNDRA TPP,4620.0,22.823,69.5532,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MUNDRA UMPP,4000.0,22.8158,69.5281,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MUNIRABAD,28.3,15.2666,76.3288,Hydro,1963.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+MUNOLI DISTILLERY,11.2,15.8555,75.1002,Biomass,,Shree Sugars ltd,Shree Sugars ltd,http://www.renukasugars.com/,Clean / Renewable
+MURBAD PLANT,15.0,19.261,73.3638,Coal,,Technocraft Technocraft group,Technocraft Technocraft group,http://www.technocraftgroup.com/,Fossil / Conventional
+MUZAFFARPUR,610.0,26.1953,85.3017,Coal,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+MYNTDU,126.0,25.2354,92.2279,Hydro,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+Maloshi Wind Farm,14.65,17.5727,73.9032,Wind,,,CDM,https://cdm.unfccc.int/filestorage/A/R/Q/ARQ8TKW54JBLF1U3E6OXVHCDSN9M70/PDD-CEM-0792-27-09.pdf?t=V0d8b2pibmNpfDBisKvrZGRCvGuhGr5W8zZF,Clean / Renewable
+Mandrup - Giriraj Solar Power Plant,6.6,17.4999,75.781,Solar,,Giriraj Enterprises,Maharashtra State Power Generation Co Ltd (MAHAGENCO),http://www.mahaurja.com/PDF/PG2_GridConnSPPCommissioned.pdf,Clean / Renewable
+Megha Solar Plant,50.0,,,Solar,2014.0,Megha Engineering and Infrastructure,National Renewable Energy Laboratory,http://www.nrel.gov/csp/solarpaces/project_detail.cfm/projectID=264,Clean / Renewable
+Mirpur Kalan - Alianz Eco Solar Power Plant,2.1,29.7303,75.3099,Solar,,Alianz Eco Power Private Limited,PEDA,http://www.peda.gov.in/main/SPVPowerProjects.html,Clean / Renewable
+Mirpur Kalan - Nexgen Solux Solar Power Plant,1.0,29.7311,75.308,Solar,,Nexgen Solux Private Limited,PEDA,http://www.peda.gov.in/main/SPVPowerProjects.html,Clean / Renewable
+Mithapur Solar Power Plant,17.0,22.4077,68.9925,Solar,,Tata Power Solar Systems Limited (TPREL),Tata Power Solar,http://www.tatapowersolar.com,Clean / Renewable
+Mokal Wind Farm,31.5,27.1657,70.7455,Wind,,,CDM,https://cdm.unfccc.int/filestorage/o/t/LOE8KY3952J1UZAFN6CHMPQBVD7RS0.pdf/PDD_RSMML.pdf?t=QUZ8b2pkZzRzfDAgGCgKw2iEeb78bqr1DaV0,Clean / Renewable
+Mokla Wind farm,52.5,27.1611,70.681,Wind,,,CDM,https://cdm.unfccc.int/filestorage/_/r/F932EYQBPVM7IXZ4KWRUG5HT6S0ACL.pdf/7895-PDD-26%20Oct%2012.pdf?t=aEJ8b2picjhvfDAyiJ_x---be015MnlJwvjn,Clean / Renewable
+Mulshi Solar Power Plant,3.0,18.4921,73.5081,Solar,,Tata Power Solar Systems Limited (TPREL),Tata Power Solar,http://www.tatapowersolar.com,Clean / Renewable
+Muradwala Dal Singh Solar Power Plant,21.0,29.7303,75.3099,Solar,,Solairedirect Projects India Private Limited,Solairedirect,https://www.solairedirect.com,Clean / Renewable
+N.A.P.S,440.0,28.156,78.4089,Nuclear,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NABI NAGAR TPP,750.0,24.7754,84.1588,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NAGARJUNA SAGAR,815.6,16.5678,79.3442,Hydro,1982.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NAGARJUNA SAGAR   TPD,50.0,16.626,79.4909,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NAGDA GRASIM,45.5,23.4469,75.408,Coal,,Grasim Industries ltd,Grasim Industries ltd,http://www.grasim.com/,Fossil / Conventional
+NAGOTHANE COMPLEX,78.9,18.8829,73.1862,Oil,,Reliance Reliance petrochemicals,Reliance Petrochemicals,http://www.ril.com/OurBusinesses/Petrochemicals.aspx,Fossil / Conventional
+NAGPUR GMT,10.0,21.0582,79.485,Biomass,,Gmt Pvt ltd,Gmt Pvt ltd,http://purtigroup.com/gmt-mining.html,Clean / Renewable
+NAGPUR MILL,18.9,20.8062,79.0548,Biomass,,Purti Sugar ltd,Purti Sugar ltd,http://purtigroup.com/,Clean / Renewable
+NAGPUR SPONGE IRON,65.0,20.9276,79.2455,Coal,,Topworth Metals ltd,Topworth Metals ltd,http://www.topworthgroup.com/,Fossil / Conventional
+NAMRUP GT,161.75,27.1858,95.376,Gas,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NARASINGPUR,10.0,22.9649,78.8132,Biomass,,Orient Power ltd,Orient Power ltd,http://www.orientgreenpower.com/,Clean / Renewable
+NARAYANPUR,11.6,16.2365,76.3369,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NARIMANGLAM,45.0,9.9533,76.9792,Hydro,1961.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NASIK,630.0,19.9817,73.8896,Coal,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NASIK SINNAR,270.0,19.8658,74.0835,Coal,,Rattanindia Power ltd,Rattanindia Power ltd,http://www.rattanindia.com/,Fossil / Conventional
+NASIK TPP  PH 1,1350.0,19.9817,73.8896,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NATHPA JHAKRI,1500.0,31.564,77.98,Hydro,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NAWAPARA,600.0,21.92,83.2788,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NEPANAGAR MILL,12.27,21.4504,76.4014,Coal,,National And paper,National And paper,http://www.epw.in/journal/1962/42/chair-uncategorised/national-newsprint-and-paper-mills-ltd-nepanagar-mp.html,Fossil / Conventional
+NEW UMTRU,40.0,26.0132,91.8239,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NEYVELI FST EXT,420.0,11.5887,79.4611,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NEYVELI ST I,600.0,11.5893,79.4704,Coal,1966.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NEYVELI ST II,1470.0,11.5576,79.4417,Coal,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NEYVELI TPS EXP -II,500.0,11.5534,79.4408,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NEYVELI TPS(Z),250.0,11.5401,79.4159,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NIGRI,1320.0,24.15,81.9045,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NIMBAHERA JK CEMENT,33.2,24.6428,74.6843,Coal,,Jk Cement ltd,Jk Cement ltd,http://www.moneycontrol.com/india/stockpricequote/cement-major/jkcement/JKC03,Fossil / Conventional
+NIMOO BAZGO,45.0,34.2154,77.1842,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NIRGAJANI(Ganga Canal),5.0,,,Hydro,1937.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NITIN PLANT,10.5,25.2042,74.6092,Coal,,Nitin Spinners ltd,Nitin Spinners ltd,http://www.nitinspinners.com/,Fossil / Conventional
+NIWARI TPP,45.0,,,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NIZAM SAGAR,10.0,18.2172,77.9576,Hydro,1956.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+NMDC Anehalu Wind Farm,10.5,14.098,76.3154,Wind,,NMDC,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1323884913.69/view,Clean / Renewable
+NORTH CHENNAI,630.0,13.245,80.3257,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NORTH CHENNAI EXTENSION,1200.0,13.245,80.3257,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+NSL Wind Farm,27.65,,,Wind,,Nuziveedu Seeds limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1173772302.89/view,Clean / Renewable
+NURANANG,6.0,27.5882,91.981,Hydro,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+N_SAGAR LBC,60.0,16.5697,79.3389,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+N_SAGAR RBC,90.0,16.5697,79.3389,Hydro,1985.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+Nagda Hills Wind Energy project,6.25,22.8985,76.0718,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1135356510.37/view,Clean / Renewable
+Nagercoli Wind Farm,37.6,8.1784,77.6873,Wind,,,CDM,https://cdm.unfccc.int/filestorage/5/D/0/5D0I7GCWXZ1VFNS6ROQKHTMYL8JA39/Nagercoil%20PDD%20Corrected_c.pdf?t=bkl8b2pkZGlofDAiW_GZYG7HXm3tF_Ie-IsH,Clean / Renewable
+Naini Solar Power Plant,5.8,25.3723,81.8717,Solar,,EMC Limited,EMC Limited,http://www.emcpower.com,Clean / Renewable
+Nallakonda Wind Farm,50.4,14.1651,77.5713,Wind,,Tadas Wind Energy,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1355495522.4/view,Clean / Renewable
+Nargund Wind Farm,7.2,15.7319,75.3789,Wind,,Bhoruka Power,CDM,https://cdm.unfccc.int/Projects/DB/PJR%20CDM1353582075.03/view,Clean / Renewable
+Nokh - GGEL Solar Power Plant,50.0,27.6007,72.2242,Solar,,Godawari Green Energy Limited (GGEL),Hira Group,http://hiragroup.com,Clean / Renewable
+Nokh - Precision Technik Solar Power Plant,5.0,27.5728,72.206,Solar,,Precision Technik Private Limited,Precision Technik Private Limited,http://www.rrecl.com/PDF/Details%20of%20Rajasthan.pdf,Clean / Renewable
+Nokha Daiya Solar Power Plant,5.0,28.1371,72.9661,Solar,,Alex Spectrum Radiations Private Limited,Ministry of New and Renewable Energy,http://mnre.gov.in/file-manager/UserFiles/State%20wise%20commissioning%20status%20of%20grid%20connected%20solar%20power%20projects/Rajasthan.pdf,Clean / Renewable
+NuPower Tirunelveli Wind Farm,150.0,9.0737,77.4753,Wind,,NuPower,CDM,https://cdm.unfccc.int/filestorage/3/x/NUSA0ZGPJRT6YXIMEVOB74WDHQ5KF8.pdf/Final%20PDD.pdf?t=QzV8b2picHExfDDzqlVY2T6pSjzHeaKJVjyC,Clean / Renewable
+OBRA,99.0,24.4375,82.9655,Hydro,1970.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+OBRA-A,1094.0,24.4448,82.9803,Coal,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+OMKARESHWAR,520.0,22.2418,76.1619,Hydro,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ONGC Jerat Wind Farm,102.0,26.818,71.0643,Wind,,,CDM,https://cdm.unfccc.int/filestorage/L/M/Z/LMZG56NYST19Q7IHD4EPXJRF2VB03W/PDD.pdf?t=R1p8b2picTYxfDApzXyA-gGP8NbbOgKvi68C,Clean / Renewable
+ONGC Kutch Wind Farm,51.0,23.1689,68.6975,Wind,,,CDM,https://cdm.unfccc.int/filestorage/F/X/W/FXWNHT2DU5RV3BGL7YA8ZKPI46OS9E/2856_PDD_clean.pdf?t=RGp8b2picmp5fDB2P7QGVKqmOvLt7pNBaIqW,Clean / Renewable
+P.NALLUR CCGT,330.5,11.0749,79.834,Gas,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PAGUTHAN,655.0,21.78,72.979,Gas,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PAINAMPURAM,1320.0,14.3512,80.1431,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PAITHON,12.0,19.4834,75.3696,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PALATANA CCPP,726.6,23.4987,91.4385,Gas,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PALLIVASAL,37.5,10.0314,77.0548,Hydro,1970.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PAMPORE GT,175.0,34.004,74.9175,Oil,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PANCHET,80.0,23.6815,86.7473,Hydro,1975.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PANIPAT,920.0,29.3975,76.8763,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PANNIAR,30.0,9.9731,77.0281,Hydro,1982.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PAPANASAM,32.0,8.7065,77.3627,Hydro,1946.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PARAS,500.0,20.7147,76.7948,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PARBATI-III,520.0,31.7398,77.2576,Hydro,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PARBHANI GANGAKHED,30.0,18.9057,76.7282,Biomass,,Gangakhed Energy ltd,Gangakhed Energy ltd,http://www.gangakhedicpp.com/,Clean / Renewable
+PARE,110.0,27.2387,93.8107,Hydro,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PARICHA,1140.0,25.5124,78.7588,Coal,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PARLI,1170.0,18.8685,76.5254,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PARSEN_S VALLE,30.0,11.3646,76.6045,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PATALGANGA,66.0,18.8834,73.1814,Gas,,Reliance Ltd ril),Reliance Power Ltd,http://www.ril.com/,Fossil / Conventional
+PATHADI TPS PH -I,600.0,22.2454,82.7246,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PATHRI,20.4,29.9274,78.0415,Hydro,1955.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PAWANA,10.0,18.6814,73.4948,Hydro,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PEDDAPURAM CCGT(Samalkot),220.0,17.0853,82.1283,Gas,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PENCH,160.0,21.4813,79.2086,Hydro,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PENNA AHOBELAM,20.0,14.6859,77.7147,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PERIYAR,161.0,9.6266,77.1905,Hydro,1960.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PIPAVAV CCCP,702.86,20.8986,71.4693,Gas,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+POCHAMPAD,36.0,18.9766,78.2563,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PONG,396.0,31.9667,75.9469,Hydro,1979.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PORINGALKUTTU,32.0,10.3118,76.617,Hydro,1958.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PORINGALKUTTU L,16.0,10.3118,76.617,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PRAGATI CCCP -III,1371.2,28.7962,77.0706,Gas,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PRAGATI CCGT,330.0,28.6146,77.2528,Gas,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PRIYADARSHNI JURALA,234.0,16.3328,77.7036,Hydro,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PRYAGRAJ (BARA) TPP,1980.0,25.196,81.6594,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+PULICHINTALA,120.0,16.7739,80.0525,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PUNE MILL,30.0,18.2417,74.7531,Coal,,Sinarmas Paper ltd,Sinarmas Paper ltd,http://www.sinarmas.com/en/business-units/,Fossil / Conventional
+PURULIA PSS,900.0,23.1975,86.097,Hydro,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PYKARA,59.2,11.5336,76.6011,Hydro,1943.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+PYKARA ALIMATE,150.0,11.5336,76.6011,Hydro,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+Panandhro Solar Power Plant,5.0,23.6788,68.7653,Solar,,Gujarat Mineral Development Corporation Limited (GMDC),Gujarat Mineral Development Corporation Limited (GMDC),http://www.gmdcltd.com,Clean / Renewable
+Patan Taluka Wind Farm,65.6,17.2684,73.8368,Wind,,Tratnagiri Wind Power Projects Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/SIRIM1355276782.28/view,Clean / Renewable
+Patnaik Hatti Wind Farm,15.0,21.1902,74.3795,Wind,,Patnaik Minerals Pvt. Ltd,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1306214743.43/view,Clean / Renewable
+Patnaik Jamnagar Wind Farm,35.2,22.0983,70.2729,Wind,,Patnaik Minerals Pvt. Ltd,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1288029478.94/view,Clean / Renewable
+Patodi Solar Power Plant,1.0,26.0748,72.2677,Solar,,Vivek Pharmachem (India) Limited,Rajasthan Renewable Energy Corporation Limited (RREC),http://energy.rajasthan.gov.in/content/dam/raj/energy/common/Details%20of%20commissioned%20Solar%20Projects%20.pdf,Clean / Renewable
+Phagi Solar Power Plant,1.0,26.5653,75.5622,Solar,,Rajasthan Renewable Energy Corporation Limited (RREC),Rajasthan Renewable Energy Corporation Limited (RREC),http://energy.rajasthan.gov.in/content/dam/raj/energy/common/Details%20of%20commissioned%20Solar%20Projects%20.pdf,Clean / Renewable
+Pokhran FVE Solar Power Plant,40.0,26.8022,72.0078,Solar,,Reliance Power Limited,Reliance Power Ltd,http://www.reliancepower.co.in,Clean / Renewable
+Pokhran THE Solar Power Plant,100.0,26.7874,72.0099,Solar,,Reliance Power Limited,Reliance Power Ltd,http://www.reliancepower.co.in,Clean / Renewable
+Powerica Jangi Vandjiya,21.8,23.2478,70.5948,Wind,,Powerica Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1411994965.49/view,Clean / Renewable
+Powerica Kutch Wind Farm,14.85,23.1897,70.6216,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1270819651.34/view,Clean / Renewable
+Powerica Theni Wind Farm,9.9,9.9855,77.5777,Wind,,Powerica Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1300097036.88/view,Clean / Renewable
+Powerica Tirunelveli Wind Farm,16.5,9.0198,77.4501,Wind,,Powerica Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1264590823.08/view,Clean / Renewable
+Pratapgarh Solar Power Plant,9.0,23.3682,70.7432,Solar,,Integrated Coal Mining (ICML),Coal Mi ICM,http://icmlindia.com,Clean / Renewable
+Precious Solar Power Plant,15.2,23.9151,71.9424,Solar,,Precious Energy Services Pvt Ltd,Se Pvt Rsolar,http://www.moserbaersolar.com,Clean / Renewable
+Punjawa - Sikh Wala Solar Power Plant,19.0,30.0208,74.546,Solar,,Azure Urja Private Limited,Urja Private edEr,http://www.azurepower.com,Clean / Renewable
+R.A.P.S.,1080.0,24.8747,75.6189,Nuclear,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+R.P.SAGAR,172.0,24.9174,75.5794,Hydro,1968.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RABRIYAWAS CEMENT,18.7,26.2984,74.1234,Coal,,Ambuja Cements ltd,Ambuja Cements ltd,http://www.ambujacement.com/,Fossil / Conventional
+RADHANAGRI,4.8,16.4072,73.9616,Hydro,1952.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RAGHUNATHPUR TPP PH-I,1200.0,23.622,86.661,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAICHUR,1720.0,16.3532,77.3422,Coal,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAICHUR STEEL,35.0,16.3027,77.3608,Coal,,Surana Industries ltd,Surana Industries ltd,http://www.suranaind.com/,Fossil / Conventional
+RAIGARH TPP,1000.0,21.9846,83.2331,Coal,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAIKHEDA,1370.0,21.4499,81.8525,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAJASHREE CEMENT,38.5,17.1427,77.1749,Coal,,Grasim Cement ltd,Grasim Cement ltd,http://www.grasim.com/,Fossil / Conventional
+RAJGHAT,135.0,28.6361,77.2542,Coal,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAJGHAT (MP),45.0,24.7635,78.2322,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RAJIV GANDHI  TPS HISAR,1200.0,29.356,75.869,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAJPURA DARIBA MINE,160.0,24.9643,74.1197,Coal,,Hindustan Zinc ltd,Hindustan Zinc ltd,http://www.hzlindia.com/,Fossil / Conventional
+RAJPURA TPP,1400.0,30.557,76.577,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAMANAGARAM MILL,11.0,12.7145,77.4524,Biomass,,Spr Pvt ltd,Spr Pvt ltd,http://www.mapsofindia.com/whitepages/foods-and-beverages/food-processors-and-manufacturers/sprsugars,Clean / Renewable
+RAMGANGA,198.0,29.5169,78.7574,Hydro,1976.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RAMGARH GT,270.5,27.336,70.538,Gas,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAMMAM,50.0,27.114,88.1376,Hydro,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RAMPUR,412.02,31.4,77.5927,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RANGANADI,405.0,27.3426,93.8168,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RANGIT-III,60.0,27.2949,88.2921,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RANJANI MILL,12.5,18.5354,76.245,Biomass,,Natural Alliend indust,Natural Alliend indust,http://naturalsugar.in/,Clean / Renewable
+RANJIT SAGAR,600.0,32.4404,75.7305,Hydro,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RAS CEMENT PLANT,36.0,26.263,74.1878,Coal,,Shree Cement ltd,Shree Cement ltd,http://www.shreecement.in/,Fossil / Conventional
+RATIJA TPP,100.0,22.3404,82.493,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RATNAGIRI GAS,1967.08,17.5587,73.167,Gas,2003.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RAYAL SEEMA,1650.0,14.704,78.4577,Coal,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RELIANCE ENERGY,48.0,15.3771,73.877,Gas,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RENGALI,250.0,21.2759,85.0355,Hydro,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RIHAND,3000.0,24.027,82.7915,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RIHAND_Hydro,300.0,24.1778,83.0361,Hydro,1962.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+RITHALA CCCP,94.8,28.7327,77.1016,Gas,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RMC MANGROL,6.0,25.1732,75.832,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+ROKHIA GT,63.0,23.626,91.1948,Gas,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ROPAR,840.0,31.0417,76.5847,Coal,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+ROSA TPP PH - 1,1200.0,27.818,79.936,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+RSMNL Wind Farm,22.5,,,Wind,,Rajasthan State Mines and Minerals Limited,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1201770524.09/view,Clean / Renewable
+R_GUNDEM - B,62.5,18.7695,79.4494,Coal,1970.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+R_GUNDEM STPS,2600.0,18.7572,79.456,Coal,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Rajgarh - NTPC Solar Power Plant,50.0,23.9637,76.719,Solar,,National Thermal Power Corporation (NTPC),National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Rajgarh - Ujaas Solar Power Plant,16.5,23.9796,76.7329,Solar,,Ujaas Energy Limited,Ujaas Energy Limited,http://ujaas.com,Clean / Renewable
+Raksa Solar Power Plant,2.0,25.4106,78.4805,Solar,,Astonfield Management Limited,Astonfield Management Limited,http://astonfield.com,Clean / Renewable
+Ram Tirath Jaga Solar Power Plant,10.0,29.9619,75.1631,Solar,,Welspun Solar Punjab Private Limited,Welspun Solar Punjab Private Limited,http://www.welspunrenewables.com,Clean / Renewable
+Ramagundam Solar Power Plant,10.0,18.764,79.4873,Solar,,Government of India,National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Rapar Khokhara Solar Power Plant,5.0,23.2592,70.0097,Solar,,Taxus Infrastructure and Power Projects Pvt Ltd,Taxus Infrastructure and Power Projects Pvt Ltd,http://taxusgroup.com,Clean / Renewable
+Rasulpur Solar Power Plant,1.0,27.9363,75.679,Solar,,Ganges Enterprises Private Limited,Rajasthan Renewable Energy Corporation Limited (RREC),http://energy.rajasthan.gov.in/content/dam/raj/energy/common/Details%20of%20commissioned%20Solar%20Projects%20.pdf,Clean / Renewable
+Ratedi Mondri Wind Farm,26.4,26.8026,70.7736,Wind,,Ratedi Wind Power Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/RINA1354700454.05/view,Clean / Renewable
+Ravra - IOC Solar Power Plant,5.0,27.4108,72.2164,Solar,,Indian Oil Corporation (IOC),Indian Oil Corporation (IOC),https://www.iocl.com,Clean / Renewable
+Ravra - NWEPL Solar Power Plant,5.0,27.4118,72.2127,Solar,,Northwest Energy Private Limited (NWEPL),Sterling and Wilson,http://sterlingandwilson.com/northwest-energy-pvt-ltd,Clean / Renewable
+Ravra - SEI Solar Power Plant,5.0,27.4092,72.2193,Solar,,SEI Solar Energy Private Limited,SEI Solar Energy Private Limited,http://ifcext.ifc.org/ifcext/91,Clean / Renewable
+Ravra - Welspun Solar Power Plant,50.0,27.4137,72.1577,Solar,,Welspun Solar AP Private Limited,Welspun Solar AP Private Limited,http://www.welspunrenewables.com,Clean / Renewable
+Relaxo Footwear Kui Inda Wind Farm,6.0,26.4586,72.4706,Wind,,Relaxo Footwears Limited,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1316100537.64/view,Clean / Renewable
+Roaring 40s Wind Farms (Khandke) Private Limited - Phase II,50.4,19.1474,74.8763,Wind,,Roaring 40's Wind Farms Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1263981578.63/view,Clean / Renewable
+Rojhani Solar Power Plant,30.5,23.7025,75.9246,Solar,,Ujaas Energy Limited,Ujaas Energy Limited,http://ujaas.com,Clean / Renewable
+Rucha Soya Wind Farm,35.1,23.0562,70.6004,Wind,,,CDM,https://cdm.unfccc.int/filestorage/z/4/H6BE40Q3YPZ7ULD8OWFR1AIT5V2SXM.pdf/8592%20PDD.pdf?t=Sjd8b2pkZHV0fDDHMHx5kl40-cCl4qrFlA08,Clean / Renewable
+Ruchi Soya Palsodi Wind Farm,22.5,,,Wind,,Rucha Soya Industries Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1285157251.43/view,Clean / Renewable
+S.SAROVAR CHPH,250.0,21.8376,73.7559,Hydro,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+S.SAROVAR RBPH,1200.0,21.8301,73.7501,Hydro,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SABARIGIRI,300.0,9.3098,77.0727,Hydro,1966.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SAGARDIGHI TPP,1600.0,24.3696,88.1046,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SAHAKAR SHIROMANI,18.0,17.708,75.1361,Biomass,,Sahakar Shiromani vasantrao,Sahakar Shiromani vasantrao,http://www.sitsonindia.com/pdf/EPC%20power%20projects.pdf,Clean / Renewable
+SAINJ,100.0,,,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SALAL I & II,690.0,33.142,74.8097,Hydro,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SALAYA TPP,1200.0,22.3049,69.7101,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SALORA,135.0,22.49,82.6062,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SAMALPATTI DG,105.7,12.2995,78.4038,Oil,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SAMAYANALLUR DG,106.0,9.9751,78.0445,Oil,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SAMEERWADI MILL,24.0,16.3918,75.0411,Biomass,,Godavari Mills ltd,Godavari Mills ltd,http://www.somaiya.com/,Clean / Renewable
+SANGLI KRANTI,19.7,17.1354,74.4272,Biomass,,Kranti Ssk ltd,Kranti Ssk ltd,http://food.industry-focus.net/sugar/379-kranti-ssk-to-expand-its-sugar-mill-in-kundal-village-kranti-ssk-to-expand-its-sugar-mill-in-kundal-village.html,Clean / Renewable
+SANGLI MIRAJ BIOMASS,10.0,16.9171,74.4821,Biomass,,Sinewave Pvt ltd,Sinewave Pvt ltd,https://cdm.unfccc.int/Projects/redirector?ref=4063,Clean / Renewable
+SANGLI VASANTDADA,12.5,16.881,74.5898,Biomass,,Vasantdada Ssk ltd,Vasantdada Ssk ltd,http://viainfotech.biz/Biomass/theme5/document/green_market/REC-project-list.pdf,Clean / Renewable
+SANJAY BHABA,120.0,31.2642,78.4835,Hydro,1989.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SANJAY GANDHI,1340.0,23.3026,81.0668,Coal,2000.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SANKESHWAR MILL,26.0,16.2478,74.5003,Biomass,,Shri Hiranyakeshi ssk,Shri Hiranyakeshi ssk,http://www.belgaum.nic.in/english/Heerasugarfactory.html,Clean / Renewable
+SANTALDIH,500.0,23.6013,86.4666,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SARKARPATHY,30.0,10.4558,76.8302,Hydro,1966.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SASAN UMPP,3960.0,23.9784,82.6275,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SATNA CEMENT PLANT,29.0,24.5959,80.858,Coal,,Birla Corp ltd,Birla Corp ltd,http://www.birlacorporation.com/,Fossil / Conventional
+SATPURA,1330.0,22.11,78.173,Coal,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SBT SUGAR,16.0,19.6125,74.1924,Biomass,,Sahakarmaharshi Bhausaheb thor,Sahakarmaharshi Bhausaheb thor,http://www.thoratsugar.com/,Clean / Renewable
+SEIONI TPP,600.0,22.7355,79.9123,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SEMBCORP GAYATRI,1320.0,14.351,80.1443,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SENGULAM,48.0,9.976,77.0309,Hydro,1977.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SERVALAR,20.0,8.6895,77.3048,Hydro,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SEWA-II,120.0,32.6762,75.8215,Hydro,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SEWA-III,9.0,32.6029,75.9006,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHAHPUR,6.6,,,Hydro,1997.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHANAN,110.0,31.9894,76.8072,Hydro,1954.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHARAVATHY,1035.0,14.2352,74.7673,Hydro,1969.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHARAVATHY TAIL RACE (Gerusupa),240.0,14.2352,74.7673,Hydro,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHIMSAPURA,17.2,12.3409,77.1906,Hydro,1939.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHIROL MILL,36.0,16.7493,74.5854,Biomass,,Datta Ssk ltd,Datta Ssk ltd,http://dattasugar.co.in/,Clean / Renewable
+SHIRPUR,150.0,,,Coal,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SHIVAPURA,18.0,,,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHOLAYAR,54.0,10.3046,76.7305,Hydro,1964.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHOLAYAR I&II,70.0,10.3575,76.879,Hydro,1971.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SHREE MEGA POWER,300.0,26.0743,74.3858,Coal,,Shree Cement ltd,Shree Cement ltd,http://www.shreecement.in/,Fossil / Conventional
+SHRI MALAPRABHA,22.0,15.6933,74.7162,Biomass,,Shri Malaprabha ssk,Shri Malaprabha ssk,http://www.mapsofindia.com/whitepages/foods-and-beverages/wine-and-beer/shrimassk,Clean / Renewable
+SHRI SHANKAR,20.0,17.8676,74.8405,Biomass,,Shri Ssk ltd,Shri Ssk ltd,http://viainfotech.biz/Biomass/theme5/document/green_market/REC-project-list.pdf,Clean / Renewable
+SHRIRAM RAYONS PLANT,40.0,25.1296,75.8832,Coal,,Dcm Industries ltd,Dcm Industries ltd,http://www.dcmsr.com/,Fossil / Conventional
+SIIL Jaibhim Wind Farm,33.6,21.127,74.2673,Wind,,Serum Institute of India Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1340102581.62/view,Clean / Renewable
+SIKKA REP.,500.0,22.4208,69.8276,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SIMHADRI,2000.0,17.591,83.0917,Coal,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SIMHAPURI TPP,600.0,14.2133,80.0838,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SINGARENI TPP,1200.0,18.8372,79.5748,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SINGRAULI STPS,2000.0,24.1033,82.7068,Coal,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SINGUR,15.0,18.6609,78.0876,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SIPAT STPS,2980.0,22.13,82.293,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SITAPURAM POWER LIMITED,43.0,16.8301,80.0407,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SIVASAMUNDRUM,42.0,12.3082,77.165,Hydro,1927.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SOLAPUR STPP,1320.0,31.7537,77.246,Coal,2018.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SONAI MILL,16.0,19.3804,74.8397,Biomass,,Mula Ssk ltd,Mula Ssk ltd,http://viainfotech.biz/Biomass/theme5/document/green_market/REC-project-list.pdf,Clean / Renewable
+SONE EAST CANAL,3.3,,,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SONE WEST CANAL,6.6,,,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SOUTHERN REPL.,135.0,22.5488,88.2926,Coal,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SRINAGAR,330.0,30.2313,78.7924,Hydro,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SRISAILAM,770.0,16.0869,78.9007,Hydro,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SRISAILAM LBPH,900.0,16.0929,78.9118,Hydro,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+STAKNA,4.0,33.9594,77.7142,Hydro,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+STERLITE TPP,600.0,21.8144,84.0404,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SUBERNREKHA I&II,130.0,23.457,85.555,Hydro,1978.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SUGEN CCCP,1147.5,21.3395,72.9889,Gas,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SURAT GARH,4.0,,,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SURAT LIG.,500.0,21.397,73.106,Coal,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SURATGARH,1500.0,29.179,74.0202,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SURULIYAR,35.0,9.62,77.2726,Hydro,1978.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SURYA,6.0,19.9214,73.0575,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+SVPL,63.0,22.2915,82.5257,Coal,2011.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SWASTIK KORBA,25.0,22.3005,82.7047,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+SWPPL Madhavakurichi,10.5,8.823,77.6271,Wind,,SWPPL,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1351312018.91/view,Clean / Renewable
+SWPPL Manurpalayam,21.0,10.8166,77.3199,Wind,,SWPPL,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1351312018.91/view,Clean / Renewable
+SWPPL Vadakkupanavadali,10.5,9.0782,77.591,Wind,,SWPPL,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1351312018.91/view,Clean / Renewable
+Sadeipali - ASPL Solar Power Plant,5.0,20.731,83.4538,Solar,,Aftaab Solar Private Limited (ASPL),Aftaab Solar Private Limited (ASPL),http://www.cdmindia.gov.in/project_details_view.php?id=1511,Clean / Renewable
+Sadeipali - REHPL Solar Power Plant,1.0,20.7325,83.4632,Solar,,Raajratna Energy Holdings Private Limited (REHPL),Raajratna Energy Holdings Private Limited (REHPL),http://rehpl.co.in,Clean / Renewable
+Sai Sulphonates Wind Mill,1.5,10.9262,77.3841,Wind,,Sai Sulphonates,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1318484242.75/view,Clean / Renewable
+Sakri 1A Solar Power Plant,100.0,21.0726,74.3862,Solar,,Maharashtra State Power Generation Co Ltd (MAHAGENCO),Maharashtra State Power Generation Co Ltd (MAHAGENCO),http://mahagenco.in,Clean / Renewable
+Sakri 1B Solar Power Plant,25.0,21.0864,74.3529,Solar,,Maharashtra State Power Generation Co Ltd (MAHAGENCO),Maharashtra State Power Generation Co Ltd (MAHAGENCO),http://mahagenco.in,Clean / Renewable
+Sangatpura Solar Power Plant,10.0,29.9611,75.7767,Solar,,Omega Solar Projects Private Limited,Lancosola,http://www.lancosolar.com,Clean / Renewable
+Satara Wind Farm,100.0,17.2387,73.9096,Wind,,,CDM,https://cdm.unfccc.int/filestorage/0/5/A/05AYCZFT4LWMHD216PU9SV7XO8BENR/PDD%20Version%201.2?t=U2Z8b2picWJsfDAiEl4MxIcSh1urnyFbvIy_,Clean / Renewable
+Shiloj Solar Power Plant,10.0,20.8183,71.0063,Solar,,Mono Steel (India) Ltd,Mono Steel (India) Ltd,http://www.monosteel.in,Clean / Renewable
+Shirsoli Solar Power Plant,8.5,17.4999,75.781,Solar,,Jain Solar,Jain Solar,http://www.jains.com/Solar/Renewable%20energy.htm,Clean / Renewable
+Shivasamundra Solar Power Plant,5.0,12.3003,77.1638,Solar,,Karnataka Power Corporation Limited,Karnataka Power Corporation Limited,http://karnatakapower.com,Clean / Renewable
+Shivlakha - Backbone Solar Power Plant,5.0,23.3585,70.6206,Solar,,Backbone Enterprises Limited,Backbone Enterprises Limited,http://www.backboneworld.com,Clean / Renewable
+Shivlakha - CPEC Solar Power Plant,5.0,23.383,70.6146,Solar,,S J Green Park Energy Private Limited,S J Green Park Energy Private Limited,http://www.madhavgrp.co.in/SJ_solar.html,Clean / Renewable
+Shivlakha - Konark Solar Power Plant,5.0,23.3654,70.6268,Solar,,Konark Gujarat Private Limited,Konark Gujarat Private Limited,http://www.konarkgroup.co.in,Clean / Renewable
+Shree Nashik Wind Farm,10.5,19.845,73.9074,Wind,,Shree Naman Developers Ltd.,CDM,https://cdm.unfccc.int/filestorage/D/O/R/DORZF791H8K4NWACPQ5IMTUYLG2VXE/CDM_PDD_v6.pdf?t=WGN8b2sxbDRnfDDF8h6MT3w9DKjkxFa903Mt,Clean / Renewable
+Shree Sangli Wind Farm,16.5,17.3031,74.631,Wind,,Shree Naman Developers Ltd.,CDM,https://cdm.unfccc.int/filestorage/D/O/R/DORZF791H8K4NWACPQ5IMTUYLG2VXE/CDM_PDD_v6.pdf?t=WGN8b2sxbDRnfDDF8h6MT3w9DKjkxFa903Mt,Clean / Renewable
+Shree Southern Wind Farm,2.25,17.5724,74.3386,Wind,,Shree Naman Developers Ltd.,CDM,https://cdm.unfccc.int/filestorage/D/O/R/DORZF791H8K4NWACPQ5IMTUYLG2VXE/CDM_PDD_v6.pdf?t=WGN8b2sxbDRnfDDF8h6MT3w9DKjkxFa903Mt,Clean / Renewable
+Shri Singaji MALWA TPP,2520.0,22.0971,76.5317,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Singrauli Solar Power Plant,15.0,24.1185,82.6415,Solar,,Government of India,National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Sivaganga Solar Power Plant,5.0,9.8043,78.4487,Solar,,Moser Baer Clean Energy Limited (MBCEL),Moser Baer Clean Energy Limited (MBCEL),http://www.moserbaerprojects.com,Clean / Renewable
+Sivalaperi Wind Farm,24.0,,,Wind,,Green Infra Wind Power Projects Limited,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1352192814.76/view,Clean / Renewable
+Solitaire Solar Power Plant,15.0,23.9116,71.9324,Solar,,Solitaire Energies Pvt Ltd,Moser Baer Clean Energy Limited (MBCEL),http://www.moserbaersolar.com,Clean / Renewable
+Sonu Wind Farm,8.4,27.2081,70.6958,Wind,,Centaur Mercantile Pvt. Ltd.,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1321971513.67/view,Clean / Renewable
+Sterling Agro Akal Wind Farm,3.0,,,Wind,,Sterling Agro Industries ltd.,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1333450990.34/view,Clean / Renewable
+Sterling Agro Mokla Wind Farm,6.3,,,Wind,,Sterling Agro Industries ltd.,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1333450990.34/view,Clean / Renewable
+Sterling Karnataka site,6.25,,,Wind,,Sterling Agro Industries ltd.,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1333450990.34/view,Clean / Renewable
+Sterling Madhya Pradesh site,6.0,,,Wind,,Sterling Agro Industries ltd.,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1333450990.34/view,Clean / Renewable
+Sumilon Shikarpur Wind Farm,3.6,23.2414,70.7262,Wind,,Sumilon Industries Limited,CDM,https://cdm.unfccc.int/Projects/DB/KBS_Cert1356901324.44/view,Clean / Renewable
+Sumilon Vershamedi Wind Farm,3.6,22.972,70.5443,Wind,,Sumilon Industries Limited,CDM,https://cdm.unfccc.int/Projects/DB/KBS_Cert1356901324.44/view,Clean / Renewable
+Supe Solar Power Plant,2.0,18.3198,74.3686,Solar,,Clover Solar Private Limited (CSPL),Clover Solar Private Limited (CSPL),http://www.cloversolar.com,Clean / Renewable
+Surajbari Creek Wind Farm,30.0,23.3232,70.6417,Wind,,,CDM,https://cdm.unfccc.int/filestorage/M/7/A/M7ACU21YQXKW5HF8R03TPIJZENO4B9/PDD_30MW_Gujarat_MSPL%20Limited_rev.pdf?t=NlZ8b2pkZ2FofDBI3_hXb8zCdgFEZVKDwM4F,Clean / Renewable
+T.B. DAM,36.0,15.2615,76.3379,Hydro,1960.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TADALI,600.0,20.0116,79.2036,Coal,,Dhariwal Pvt ltd,Dhariwal Pvt ltd,http://cescnewinitiatives.com/contents/view/DHARIWALINFRASTRUCTURELIMITED/T,Fossil / Conventional
+TADALI SPONGE IRON,33.0,20.0123,79.1863,Coal,,Mukesh Gupta group,Mukesh Gupta group,http://sanvijay.com/gil.html,Fossil / Conventional
+TAGO,4.5,,,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TALCHER,460.0,20.9099,85.2072,Coal,1974.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TALCHER STPS,3000.0,21.0966,85.074,Coal,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TALWANDI SABO,1980.0,29.924,75.2372,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TAMNAR TPP,2400.0,22.0987,83.4513,Coal,2014.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TANAKPUR,94.2,29.0057,80.0946,Hydro,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TANDA,440.0,26.586,82.602,Coal,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TANIR BAVI,220.0,12.9019,74.816,Gas,2001.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TARAPUR,1400.0,19.8294,72.6617,Nuclear,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TASHIDING,97.0,27.3403,88.2332,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TAWA,13.5,22.5616,77.9635,Hydro,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEESTA  I-III,67.5,26.4875,88.3155,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEESTA -V,510.0,27.2517,88.4604,Hydro,2008.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEESTA LOW DAM -IV,160.0,26.9279,88.4562,Hydro,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEESTA LOW DAM-III,132.0,27.0017,88.443,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEESTA-III,1200.0,27.5981,88.6505,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TEHRI ST -1,1000.0,30.3787,78.4795,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TENUGHAT,420.0,23.7573,85.8936,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+THAL WORKS,30.0,18.7026,72.8709,Gas,,Rashtriya & fert,Rashtriya & fert,http://www.rcfltd.com/,Fossil / Conventional
+THAMMINAPATNAM TPP,300.0,14.2133,80.0838,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+THANE PLANT,22.5,19.0875,73.0258,Oil,,Nocil Nocil rubber,Nocil Nocil rubber,http://www.nocil.com/,Fossil / Conventional
+THIROT,4.5,32.659,76.7817,Hydro,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TILLARI,60.0,15.8094,74.1588,Hydro,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TILLAYA,4.0,24.3249,85.5198,Hydro,1953.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TIRORA TPP,3300.0,21.4129,79.9671,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TITAGARH,240.0,22.7318,88.371,Coal,1983.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TORANGALLU EXT,600.0,15.1839,76.6622,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TORANGALLU IMP,260.0,15.1839,76.6622,Coal,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TORR POWER SAB.,422.0,23.0701,72.5933,Coal,1985.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TROMBAY,500.0,19.0004,72.8983,Oil,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TROMBAY GT,180.0,19.0018,72.8967,Gas,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TROMBAY WORKS,18.0,19.0366,72.8892,Gas,,Rashtriya & fert,Rashtriya & fert,http://documents.worldbank.org/curated/en/442061468041961880/pdf/multi-page.pdf,Fossil / Conventional
+TROMBAY_Coal,750.0,19.0004,72.8983,Coal,1992.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TROMBAY_Oil,150.0,19.0004,72.8983,Oil,1965.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TUIRIAL,60.0,24.3588,92.8837,Hydro,2017.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+TUNGABHADRA SUGAR,28.0,15.6609,76.8756,Biomass,,Nsl Sugars ltd,Nsl Sugars ltd,http://www.nslsugars.com/,Clean / Renewable
+TUTICORIN,1050.0,8.7635,78.1753,Coal,1984.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TUTICORIN JV,1000.0,8.7603,78.1699,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TUTICORIN- IND BARATH,300.0,8.7635,78.1753,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+TVS Kunnur Wind Farm,9.35,9.9438,77.5077,Wind,,TVS Energy limited,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1331114727.08/view,Clean / Renewable
+TVS Tirunelveli Wind Farm,14.4,8.9165,77.659,Wind,,TVS Energy Limited,CDM,https://cdm.unfccc.int/Projects/DB/BVQI1336676184.92/view,Clean / Renewable
+TVS Virali Wind Farm,25.5,17.501,74.7001,Wind,,TVS Energy Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1354626555.71/view,Clean / Renewable
+Tadas wind farm,100.0,15.1069,75.1661,Wind,,Tadas Wind Energy Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/RINA1356126148.87/view,Clean / Renewable
+Talcher Kaniha Solar Power Plant,10.0,21.0866,85.0987,Solar,,National Thermal Power Corporation (NTPC),National Thermal Power Corporation (NTPC),http://www.ntpc.co.in,Clean / Renewable
+Tamilnadu Wind Farm,74.0,,,Wind,,,CDM,https://cdm.unfccc.int/filestorage/2/F/R/2FRTLO45MK87SJZUYCDN9GWHBAEP3X/7647_PDD_-Ver_12%28PRC%29_Clean.pdf?t=MWx8b2picXlqfDDrpXwmh5zMU8K3xoiuspy8,Clean / Renewable
+Tata Power Gadag Plains Wind Farm,50.4,15.3302,75.5767,Wind,,Tata Power,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1352368180.64/view,Clean / Renewable
+Tata Wind Farm,50.4,19.1757,74.8441,Wind,,,CDM,https://cdm.unfccc.int/filestorage/i/o/Z9N7VXYJ5LIE8WRQM1SB3H4FDA6U2K.pdf/PDD%20with%20revised%20MP%20(ver%2010.0)(Clean%20mode).pdf?t=Qmt8b2picnBrfDBPz_lFTjdrigpAyplKqoQb,Clean / Renewable
+Teona Pujarian Solar Power Plant,22.0,27.4137,72.1577,Solar,,Welspun Solar Punjab Private Limited,Welspun Solar Punjab Private Limited,http://www.welspunrenewables.com,Clean / Renewable
+Theni Wind Farm,24.0,9.9621,77.3709,Wind,,Green Infra Wind Power Projects Limited,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1374760004.52/view,Clean / Renewable
+Thimmapuram Wind Farm,200.0,14.7053,77.3355,Wind,,Rayala Wind Power Company Private Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1351859167.83/view,Clean / Renewable
+Tinwari - MB Solar Power Plant,5.0,26.5182,72.8536,Solar,,Moser Baer Solar Limited (MBSL),Moser Baer Solar Limited (MBSL),http://www.moserbaersolar.com,Clean / Renewable
+Tiruppur,1.5,10.8139,77.3785,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/PJR%20CDM1355461708.47/view,Clean / Renewable
+Tiruppur 2,1.5,10.79,77.33,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/PJR%20CDM1355461708.47/view,Clean / Renewable
+Torrent Gujurat Wind Farm,49.6,22.104,69.8323,Wind,,Torrent Power Limited,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1353506542.98/view,Clean / Renewable
+U.B.D.C. ST.-I& II,91.35,32.3367,75.5819,Hydro,1981.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+U.ROGNICHU,8.0,27.2614,88.5572,Hydro,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UCHPINDA TPP,1440.0,21.8858,83.1215,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UDUPI TPP,1200.0,13.1596,74.8002,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UJJAINI,12.0,18.0723,75.1197,Hydro,1994.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UKAI LBC,5.0,21.2323,73.5917,Hydro,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UKAI_Coal,1110.0,21.2093,73.5574,Coal,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UKAI_Hydro,300.0,21.2478,73.5866,Hydro,1974.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UMIAM I II &IV,96.0,25.6593,91.9003,Hydro,1980.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UMTRU (NEW),11.2,26.0069,91.8114,Hydro,1957.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UNCHAHAR,1550.0,25.9131,81.3274,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UNO SUGEN,382.5,21.3411,72.9895,Gas,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UPL Dharapuram Wind Farm,1.7,10.838,77.5123,Wind,,UPL,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1351718801.6/view,Clean / Renewable
+UPPAR INDRAVATI,600.0,19.4269,82.8594,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UPPER KOLAB,320.0,18.8315,82.5934,Hydro,1990.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UPPER SILERU I&II,240.0,18.0313,82.0179,Hydro,1981.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UPPER SINDH I& II,105.0,34.198,75.1245,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+URAN GT,672.0,18.88,72.9715,Gas,1988.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+URAN ONGC,62.6,18.8681,72.9293,Gas,,Ongc Gas corp,Ongc Gas corp,http://www.ongcindia.com/,Fossil / Conventional
+URI,480.0,34.1442,74.1857,Hydro,1996.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+URI -II,240.0,34.0921,74.0318,Hydro,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+URUMI,3.75,11.3727,76.0584,Hydro,2004.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+UTRAN CCCP EXT,374.571,21.2285,72.8705,Gas,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+UTRAULA TPP,90.0,27.3455,82.3166,Coal,2012.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Udumalpet Wind Farm,25.7,10.6143,77.237,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1174563974.61/view,Clean / Renewable
+VAIGAI DAM,13.5,10.0537,77.5905,Hydro,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+VAITARNA,60.0,19.7674,73.502,Hydro,1976.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+VALANTHARVI GT,52.8,9.3279,78.9215,Gas,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VALLUR ntpc/ntecl,1500.0,13.2371,80.3023,Coal,2013.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VALUTHUR GT,187.2,9.3484,78.9235,Gas,2005.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VARAHI,460.0,13.6576,74.9484,Hydro,1999.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+VARDHAM BUDNI,25.8,22.7808,77.6515,Coal,,Vardham Vardham group,Vardham Vardham group,https://www.vardhman.com/,Fossil / Conventional
+VARDHAM SATLAPUR,30.75,23.0752,77.5526,Coal,,Vardham Vardham group,Vardham Vardham group,https://www.vardhman.com/,Fossil / Conventional
+VASAVADATTA CEMENT,50.7,17.1605,77.293,Coal,,Kesoram Industries ltd,Kesoram Industries ltd,https://www.kesocorp.com/,Fossil / Conventional
+VEMAGIRI CCCP,388.5,16.9238,81.8141,Gas,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VENUNAGAR SUGAR,19.8,17.7382,75.3218,Biomass,,Shri Ssk ltd,Shri Ssk ltd,http://viainfotech.biz/Biomass/theme5/document/green_market/REC-project-list.pdf,Clean / Renewable
+VIJAIPUR WORKS,75.0,24.4978,77.1513,Gas,,National Ltd nfl),National Ltd nfl),http://www.nationalfertilizers.com/,Fossil / Conventional
+VIJAYWADA,1260.0,16.5984,80.537,Coal,1987.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VIJAYWADA TPP-IV,500.0,16.5973,80.5382,Coal,2009.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VIJESWARAM GT,272.3,16.9345,81.7245,Gas,1995.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VIKRAM CEMENT,46.0,24.5753,74.8012,Coal,,Vikram Vikram cement,Vikram Vikram cement,http://www.adityabirla.com/about/Grey-cement,Fossil / Conventional
+VINDH_CHAL STPS,4760.0,24.0983,82.6719,Coal,2002.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VIR,9.0,18.121,74.0968,Hydro,1975.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+VISHNU PRAYAG,400.0,30.5669,79.5468,Hydro,2006.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+VIZAG TPP,1040.0,17.5635,83.1382,Coal,2015.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+VRL Wind Farm,42.5,,,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/SGS-UKL1225104443.35/view,Clean / Renewable
+Vaayu Ashti Wind Farm,50.4,19.108,74.9885,Wind,,Vaayu Renew,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1350385874.53/view,Clean / Renewable
+Vankuswade Wind Farm,21.0,,,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1172467864.06/view,Clean / Renewable
+Vastan Solar Power Plant,5.0,21.4239,73.1273,Solar,,Gujarat Industries Power Company Limited (GIPCL),Gujarat Industries Power Company Limited (GIPCL),http://www.gipcl.com,Clean / Renewable
+WADI CEMENT PLANT,75.0,17.0552,76.9775,Coal,,Acc Acc ltd,Acc Acc ltd,http://www.acclimited.com/,Fossil / Conventional
+WANAKBORI,1470.0,22.8725,73.3588,Coal,1986.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+WARDHA WARORA(Sai Wardha Power),540.0,20.2727,78.9792,Coal,2010.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+WARDHA WORKS,80.0,20.6964,78.6385,Coal,,Lloyds Industries ltd,Lloyds Industries ltd,http://www.lloyds.in/,Fossil / Conventional
+WARNA,16.0,17.1401,73.866,Hydro,1998.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+WY.CANAL A -D,62.4,30.3033,77.5684,Hydro,1991.0,,Central Electricity Authority,http://www.cea.nic.in/,Clean / Renewable
+Wadgam Solar Power Plant,15.0,22.3172,72.4397,Solar,,ACME Cleantech Solutions Private Limited,ACME Cleantech Solutions Private Limited,http://www.acme.in,Clean / Renewable
+Warora Solar Power Plant,25.0,20.301,79.0237,Solar,,Videocon Industries Limited,Videocon Industries Limited,http://www.gmrgroup.in/energy-gmr-gujarat-solar-power-ltd.aspx,Clean / Renewable
+Weizzmann Forex Idukki Wind Farm,3.6,9.8881,77.2216,Wind,,Weizzmann Forex Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1323254431.52/view,Clean / Renewable
+Wind power project by Riddhi Siddhi Gluco Biols Limited (RSGBL),34.65,8.8709,77.4466,Wind,,Riddhi Siddhi Gluco Biols Limited,CDM,https://cdm.unfccc.int/Projects/DB/LRQA%20Ltd1356711565.56/view,Clean / Renewable
+Wind power project in Rajasthan,42.0,27.1715,70.6877,Wind,,Mytrah Energy (India) Limited,CDM,https://cdm.unfccc.int/Projects/DB/DNV-CUK1354785555.66/view,Clean / Renewable
+YAMUNANAGAR TPP,600.0,30.1081,77.3257,Coal,2007.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+YASHWANTRAO MOHITE,16.0,17.1653,74.2456,Biomass,,Yashwantrao Krishna ssk,Yashwantrao Krishna ssk,http://viainfotech.biz/Biomass/theme5/document/green_market/REC-project-list.pdf,Clean / Renewable
+YELHANKA (DG),106.6,13.1156,77.5838,Oil,1993.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+YERMARUS TPP,1600.0,16.2949,77.3568,Coal,2016.0,,Central Electricity Authority,http://www.cea.nic.in/,Fossil / Conventional
+Yelesandra Solar Power Plant,3.0,12.8932,78.1654,Solar,,Karnataka Power Corporation Limited,Karnataka Power Corporation Limited,http://karnatakapower.com,Clean / Renewable
+Yelisirur wind power project,25.5,15.2758,75.5811,Wind,,,CDM,https://cdm.unfccc.int/Projects/DB/TUEV-RHEIN1351077305.18/view,Clean / Renewable
+ZAWAR MINES,80.0,24.35,73.7477,Coal,,Hindustan Zinc ltd,Hindustan Zinc ltd,http://www.hzlindia.com/,Fossil / Conventional
+iEnergy Theni Wind Farm,16.5,9.9344,77.4768,Wind,,iEnergy Wind Farms,CDM,https://cdm.unfccc.int/Projects/DB/RWTUV1345031355.85/view,Clean / Renewable

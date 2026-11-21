@@ -1,0 +1,6 @@
+Model,MAE (MU),RMSE (MU),MAPE (%)
+Random Forest,111.28,186.17,3.4
+Ridge Regression,114.43,190.66,3.47
+Naive (t-1),107.35,201.6,3.23
+7-Day Moving Average,264.81,334.35,8.08
+Seasonal Naive (t-7),442.75,510.73,13.54
