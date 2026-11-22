@@ -1,7 +1,7 @@
 /**
  * GridWise India - Power BI Report Visual Engine
  * Powered by Apache ECharts
- * Replicates native Microsoft Power BI visual styling, typography, axes, and palettes.
+ * Replicates native Microsoft Power BI Desktop executive visual styling.
  */
 
 const ChartsEngine = (function () {
@@ -12,20 +12,20 @@ const ChartsEngine = (function () {
   let chart5 = null; // Supply-Demand Deficit Gap (%)
   let chart6 = null; // Actual Demand vs ML Forecast
 
-  // Power BI Theme Palette
+  // Strict Power BI Palette
   const PBI = {
-    navy: '#0F172A',
+    navy: '#1A365D',
     blue: '#0284C7',
-    teal: '#0D9488',
     green: '#10B981',
     amber: '#D97706',
+    hydro: '#0D9488',
     purple: '#7C3AED',
     slate: '#475569',
     slateLight: '#94A3B8',
     red: '#EF4444',
-    border: '#E2E8F0',
+    border: '#D9E2EC',
     gridLine: '#E2E8F0',
-    font: '"Segoe UI", -apple-system, sans-serif'
+    font: '"Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif'
   };
 
   function initCharts() {
@@ -56,7 +56,6 @@ const ChartsEngine = (function () {
 
   /**
    * Visual 1: Monthly Electricity Generation Trend (BU)
-   * Power BI line / area chart style
    */
   function renderChart1(data, filters) {
     let records = data.monthly_generation;
@@ -78,11 +77,11 @@ const ChartsEngine = (function () {
         padding: [6, 10],
         textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
-          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Month: ${params[0].axisValue}</div>`;
+          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Period: ${params[0].axisValue}</div>`;
           params.forEach(p => {
             str += `<div style="display:flex; justify-content:space-between; gap:14px; line-height:1.4;">
                       <span><span style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
-                      <strong>${p.value} BU</strong>
+                      <strong>${p.value.toFixed(2)} BU</strong>
                     </div>`;
           });
           return str;
@@ -115,7 +114,7 @@ const ChartsEngine = (function () {
           smooth: true,
           showSymbol: false,
           lineStyle: { width: 2.2, color: PBI.blue },
-          areaStyle: { opacity: 0.12, color: PBI.blue },
+          areaStyle: { opacity: 0.10, color: PBI.blue },
           data: grossBU
         },
         {
@@ -131,7 +130,7 @@ const ChartsEngine = (function () {
           type: 'line',
           smooth: true,
           showSymbol: false,
-          lineStyle: { width: 1.4, color: PBI.teal, type: 'dashed' },
+          lineStyle: { width: 1.4, color: PBI.hydro, type: 'dashed' },
           data: hydroBU
         }
       ]
@@ -142,7 +141,6 @@ const ChartsEngine = (function () {
 
   /**
    * Visual 2: Fuel-Wise Generation Mix
-   * Power BI Donut Chart style
    */
   function renderChart2(data, filters) {
     let records = data.monthly_generation;
@@ -159,9 +157,9 @@ const ChartsEngine = (function () {
     const total = thermalCoal + thermalGas + hydro + solar + wind + nuclear;
 
     const pieData = [
-      { name: 'Thermal (Coal)', value: Math.round(thermalCoal), itemStyle: { color: '#475569' } },
-      { name: 'Gas & Diesel', value: Math.round(thermalGas), itemStyle: { color: '#94A3B8' } },
-      { name: 'Large Hydro', value: Math.round(hydro), itemStyle: { color: PBI.blue } },
+      { name: 'Thermal (Coal)', value: Math.round(thermalCoal), itemStyle: { color: PBI.slate } },
+      { name: 'Gas & Diesel', value: Math.round(thermalGas), itemStyle: { color: PBI.slateLight } },
+      { name: 'Large Hydro', value: Math.round(hydro), itemStyle: { color: PBI.hydro } },
       { name: 'Solar PV', value: Math.round(solar), itemStyle: { color: PBI.amber } },
       { name: 'Wind', value: Math.round(wind), itemStyle: { color: PBI.green } },
       { name: 'Nuclear', value: Math.round(nuclear), itemStyle: { color: PBI.purple } }
@@ -228,8 +226,7 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Visual 3: Installed Generation Capacity Trajectory (GW)
-   * Power BI Stacked Column Chart style
+   * Visual 3: Clean vs Conventional Installed Capacity Trajectory (GW)
    */
   function renderChart3(data, filters) {
     const years = ['2018-19', '2019-20', '2020-21', '2021-22', '2022-23', '2023-24'];
@@ -313,7 +310,7 @@ const ChartsEngine = (function () {
           name: 'Large Hydro',
           type: 'bar',
           stack: 'cap',
-          color: PBI.blue,
+          color: PBI.hydro,
           data: hydroGW
         },
         {
@@ -330,8 +327,8 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Visual 4: Top Electricity-Consuming States
-   * Power BI Clustered Horizontal Bar Chart style
+   * Visual 4: Top Indian States by Electricity Consumption
+   * Fixes state name truncation: left margin 105px
    */
   function renderChart4(data, filters) {
     const states = [...data.state_consumption];
@@ -354,14 +351,14 @@ const ChartsEngine = (function () {
           const st = top10.find(s => s.state === p.name);
           return `<div style="font-weight:700; margin-bottom:3px;">${p.name} (${st.region} Region)</div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
-                    <span>Daily Avg Consumption:</span><strong>${p.value} MU/day</strong>
+                    <span>Daily Avg Consumption:</span><strong>${p.value.toFixed(2)} MU/day</strong>
                   </div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
                     <span>Benchmark Total:</span><strong>${(st.total_mu / 1000).toFixed(1)} BU</strong>
                   </div>`;
         }
       },
-      grid: { top: 10, right: 35, bottom: 18, left: 95 },
+      grid: { top: 8, right: 40, bottom: 18, left: 105 },
       xAxis: {
         type: 'value',
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
@@ -381,7 +378,7 @@ const ChartsEngine = (function () {
           data: dailyValues.map((val, idx) => {
             const isSelected = filters.state !== 'ALL' && names[idx] === filters.state;
             return {
-              value: val,
+              value: Math.round(val * 10) / 10,
               itemStyle: {
                 color: isSelected ? PBI.amber : PBI.blue,
                 borderRadius: [0, 2, 2, 0]
@@ -405,7 +402,7 @@ const ChartsEngine = (function () {
 
   /**
    * Visual 5: State-Wise Supply-Demand Deficit Gap (%)
-   * Power BI Clustered Bar style
+   * Fixes clipping: max set to 3.0%, left margin set to 120px for long state names
    */
   function renderChart5(data, filters) {
     const records = data.state_supply;
@@ -441,14 +438,16 @@ const ChartsEngine = (function () {
                   <div style="display:flex; justify-content:space-between; gap:12px;">
                     <span>Supplied:</span><strong>${(item.energy_supplied_mu / 1000).toFixed(1)} BU</strong>
                   </div>
-                  <div style="display:flex; justify-content:space-between; gap:12px; color:${item.energy_deficit_pct > 1 ? PBI.red : PBI.teal};">
-                    <span>Deficit Gap:</span><strong>${item.energy_deficit_pct}% (${item.energy_deficit_mu.toLocaleString()} MU)</strong>
+                  <div style="display:flex; justify-content:space-between; gap:12px; color:${item.energy_deficit_pct > 1 ? PBI.red : PBI.hydro};">
+                    <span>Deficit Gap:</span><strong>${item.energy_deficit_pct.toFixed(2)}% (${item.energy_deficit_mu.toLocaleString()} MU)</strong>
                   </div>`;
         }
       },
-      grid: { top: 10, right: 35, bottom: 18, left: 105 },
+      grid: { top: 8, right: 38, bottom: 18, left: 120 },
       xAxis: {
         type: 'value',
+        max: 3.0, // Prevents clipping of deficits reaching up to 2.5%
+        interval: 0.5,
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
         axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val}%` }
       },
@@ -464,9 +463,9 @@ const ChartsEngine = (function () {
           type: 'bar',
           barMaxWidth: 13,
           data: deficitPcts.map(val => ({
-            value: val,
+            value: Number(val.toFixed(2)),
             itemStyle: {
-              color: val > 2.0 ? PBI.red : (val > 0.8 ? PBI.amber : PBI.teal),
+              color: val > 1.5 ? PBI.red : (val > 0.6 ? PBI.amber : PBI.hydro),
               borderRadius: [0, 2, 2, 0]
             }
           })),
@@ -487,7 +486,6 @@ const ChartsEngine = (function () {
 
   /**
    * Visual 6: Actual Demand vs ML Forecast
-   * Power BI Time-Series Line style
    */
   function renderChart6(data, filters) {
     const fRecords = data.demand_forecast;

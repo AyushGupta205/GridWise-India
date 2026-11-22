@@ -13,7 +13,7 @@
     <!-- 1. POWER BI REPORT HEADER -->
     <header class="pbi-header">
       <div class="pbi-header-left">
-        <div class="pbi-app-icon" title="Microsoft Power BI Report Format">📊</div>
+        <div class="pbi-app-icon" title="Microsoft Power BI Desktop Report">📊</div>
         <div class="pbi-title-block">
           <h1 class="pbi-report-title">GridWise India – Energy Performance Dashboard</h1>
           <p class="pbi-report-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA & POSOCO (GRID-INDIA)</p>
@@ -73,11 +73,11 @@
           <span class="pbi-card-tag">Clean Power</span>
         </div>
         <div class="pbi-card-callout">
-          <span class="pbi-card-value c-teal" id="kpi_val_res">13.2%</span>
+          <span class="pbi-card-value c-green" id="kpi_val_res">13.2%</span>
           <span class="pbi-card-unit">RES</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_res">
-          <strong>32.9% Clean</strong> (incl. 7.7% Large Hydro)
+          <strong>20.9% Clean Generation</strong> (incl. 7.7% Large Hydro)
         </div>
       </div>
 
@@ -92,7 +92,7 @@
           <span class="pbi-card-unit" id="kpi_unit_cap">GW</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_cap">
-          Thermal: 243.2 GW | RES: 143.6 GW | Hydro: 46.9 GW
+          Clean Cap: 43.3% (RES 32.7% + Hydro 10.6%) | FY 2023-24
         </div>
       </div>
 
@@ -199,10 +199,11 @@
         <span class="pbi-tab">📄 Page 1 of 1: Energy Performance</span>
       </div>
       <div class="pbi-footer-insights" id="executive_insight_text">
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consuming:</strong> Maharashtra (422.3 MU/d, 15.2% of national total)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Transition:</strong> Clean Power reached 32.9% of generation in FY24</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consuming:</strong> Maharashtra (431.8 MU/d, 14.2% of national total)</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Generation:</strong> 20.9% in FY24 (RES 13.2% + Large Hydro 7.7%)</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Capacity:</strong> 43.3% of installed mix (RES 32.7% + Hydro 10.6%)</span>
         <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Grid Reliability:</strong> National Deficit reduced to 0.3% in FY24 from 0.6% in FY19</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>ML Forecasting:</strong> Random Forest achieved 49.4% tail variance reduction (RMSE: 186.2 MU)</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>ML Forecasting:</strong> Random Forest RMSE 186.2 MU (49.4% tail variance reduction vs Naive 201.6 MU)</span>
       </div>
       <div class="pbi-footer-right">
         <span>Sources: CEA & POSOCO (GRID-INDIA) | Reporting Period: FY 2018-19 to FY 2023-24</span>

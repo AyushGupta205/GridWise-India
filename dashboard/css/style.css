@@ -1,31 +1,32 @@
 /* ==========================================================================
    GridWise India - Microsoft Power BI Report Canvas Stylesheet
-   Strict 16:9 One-Screen (100vh) Viewport Layout
+   Strict 16:9 One-Screen (100vh) Viewport Layout (1920 × 1080)
    Design Language: Native Microsoft Power BI Desktop Executive Report
+   Borders: #D9E2EC | Background: #F1F5F9 | Text: Segoe UI
    ========================================================================== */
 
 :root {
   --pbi-canvas-bg: #F1F5F9;
   --pbi-visual-bg: #FFFFFF;
-  --pbi-border: #E2E8F0;
+  --pbi-border: #D9E2EC;
   --pbi-border-hover: #CBD5E1;
   --pbi-text-title: #0F172A;
   --pbi-text-body: #1E293B;
   --pbi-text-muted: #64748B;
   --pbi-text-subtle: #94A3B8;
   
-  /* Power BI Theme Colors */
-  --pbi-primary: #1A365D;
+  /* Strict Power BI Palette */
+  --pbi-navy: #1A365D;
   --pbi-blue: #0284C7;
-  --pbi-teal: #0D9488;
+  --pbi-green: #10B981;
   --pbi-amber: #D97706;
+  --pbi-teal: #0D9488;
   --pbi-purple: #7C3AED;
   --pbi-slate: #475569;
   --pbi-red: #EF4444;
-  --pbi-green: #10B981;
   
   --pbi-radius: 4px;
-  --pbi-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --pbi-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
 }
 
 * {
@@ -50,8 +51,8 @@ html, body {
   flex-direction: column;
   height: 100vh;
   width: 100vw;
-  padding: 10px 14px 6px 14px;
-  gap: 8px;
+  padding: 8px 12px 6px 12px;
+  gap: 6px;
 }
 
 /* ==========================================================================
@@ -65,29 +66,29 @@ html, body {
   border: 1px solid var(--pbi-border);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
-  padding: 6px 14px;
-  height: 48px;
+  padding: 5px 12px;
+  height: 44px;
   flex-shrink: 0;
 }
 
 .pbi-header-left {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .pbi-app-icon {
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   background: #F2C811; /* Power BI Yellow */
   border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 900;
   color: #111827;
-  box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.12);
 }
 
 .pbi-title-block {
@@ -96,7 +97,7 @@ html, body {
 }
 
 .pbi-report-title {
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--pbi-text-title);
   letter-spacing: -0.2px;
@@ -116,7 +117,7 @@ html, body {
 }
 
 .pbi-badge {
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 3px;
@@ -129,7 +130,7 @@ html, body {
   font-family: inherit;
   font-size: 11px;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 4px 9px;
   border-radius: var(--pbi-radius);
   border: 1px solid var(--pbi-border);
   background: #FFFFFF;
@@ -147,9 +148,9 @@ html, body {
 }
 
 .pbi-btn-primary {
-  background: var(--pbi-primary);
+  background: var(--pbi-navy);
   color: #FFFFFF;
-  border-color: var(--pbi-primary);
+  border-color: var(--pbi-navy);
 }
 
 .pbi-btn-primary:hover {
@@ -167,8 +168,8 @@ html, body {
   border: 1px solid var(--pbi-border);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
-  padding: 4px 12px;
-  height: 38px;
+  padding: 3px 12px;
+  height: 36px;
   flex-shrink: 0;
 }
 
@@ -185,7 +186,7 @@ html, body {
 }
 
 .slicer-label {
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 600;
   color: var(--pbi-text-muted);
   text-transform: uppercase;
@@ -194,12 +195,12 @@ html, body {
 
 .slicer-dropdown {
   font-family: inherit;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 500;
-  padding: 3px 24px 3px 8px;
+  padding: 2px 22px 2px 7px;
   border-radius: 3px;
   border: 1px solid var(--pbi-border);
-  background: #FFFFFF url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2210%22%20height%3D%226%22%20viewBox%3D%220%200%2010%206%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M0%200l5%205%205-5z%22%2F%3E%3C%2Fsvg%3E") no-repeat right 8px center;
+  background: #FFFFFF url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%229%22%20height%3D%225%22%20viewBox%3D%220%200%209%205%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M0%200l4.5%204.5%204.5-4.5z%22%2F%3E%3C%2Fsvg%3E") no-repeat right 7px center;
   appearance: none;
   -webkit-appearance: none;
   color: var(--pbi-text-body);
@@ -219,11 +220,11 @@ html, body {
 }
 
 .slicer-badge {
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 600;
   background: #EFF6FF;
   color: #1E40AF;
-  padding: 2px 7px;
+  padding: 2px 6px;
   border-radius: 3px;
   border: 1px solid #BFDBFE;
 }
@@ -234,8 +235,8 @@ html, body {
 .pbi-kpi-row {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-  height: 74px;
+  gap: 6px;
+  height: 72px;
   flex-shrink: 0;
 }
 
@@ -244,7 +245,7 @@ html, body {
   border: 1px solid var(--pbi-border);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
-  padding: 7px 12px;
+  padding: 6px 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -256,16 +257,16 @@ html, body {
   font-weight: 700;
   text-transform: uppercase;
   color: var(--pbi-text-muted);
-  letter-spacing: 0.4px;
+  letter-spacing: 0.3px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
 .pbi-card-tag {
-  font-size: 9px;
+  font-size: 8.5px;
   font-weight: 600;
-  padding: 1px 5px;
+  padding: 1px 4px;
   border-radius: 2px;
   background: #F1F5F9;
   color: var(--pbi-text-muted);
@@ -280,15 +281,14 @@ html, body {
 .pbi-card-value {
   font-size: 21px;
   font-weight: 700;
-  color: var(--pbi-text-title);
   letter-spacing: -0.5px;
   line-height: 1.1;
 }
 
 .pbi-card-value.c-blue { color: var(--pbi-blue); }
-.pbi-card-value.c-teal { color: var(--pbi-teal); }
+.pbi-card-value.c-green { color: var(--pbi-green); }
 .pbi-card-value.c-amber { color: var(--pbi-amber); }
-.pbi-card-value.c-navy { color: var(--pbi-primary); }
+.pbi-card-value.c-navy { color: var(--pbi-navy); }
 
 .pbi-card-unit {
   font-size: 11px;
@@ -297,7 +297,7 @@ html, body {
 }
 
 .pbi-card-subtext {
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 500;
   color: var(--pbi-text-muted);
   display: flex;
@@ -320,9 +320,9 @@ html, body {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+  gap: 6px;
   flex: 1;
-  min-height: 0; /* Crucial for CSS Grid 100vh constraint */
+  min-height: 0;
 }
 
 .pbi-visual-container {
@@ -340,9 +340,9 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 6px 10px;
+  padding: 5px 10px;
   border-bottom: 1px solid #F1F5F9;
-  height: 28px;
+  height: 27px;
   flex-shrink: 0;
 }
 
@@ -394,7 +394,7 @@ html, body {
   padding: 3px 12px;
   height: 26px;
   flex-shrink: 0;
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--pbi-text-muted);
 }
 
@@ -406,7 +406,7 @@ html, body {
 
 .pbi-tab {
   font-weight: 600;
-  color: var(--pbi-primary);
+  color: var(--pbi-navy);
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -438,7 +438,7 @@ html, body {
 
 .pbi-footer-right {
   flex-shrink: 0;
-  font-size: 9.5px;
+  font-size: 9px;
 }
 
 /* ==========================================================================
