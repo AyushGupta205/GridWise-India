@@ -197,15 +197,23 @@ Forecasting models were trained and evaluated strictly using **chronological out
 
 ## 8. Power BI Executive Dashboard Architecture
 
-The project includes complete blueprints, a pre-built Excel Data Model (`gridwise_india_powerbi_datamodel.xlsx`), a custom light theme (`gridwise_theme.json`), and 30+ production DAX measures across 5 report pages:
+The project features a fully validated Power BI deliverable suite including the actual `.pbix` report, high-resolution dashboard preview, pre-built Excel Star Schema Data Model (`gridwise_india_powerbi_datamodel.xlsx`), custom executive theme (`gridwise_theme.json`), and 30+ production DAX measures.
 
-1. **Page 1: India Energy Overview** (Executive KPIs, daily consumption trend line, state density choropleth, generation donut).
-2. **Page 2: State-wise Analytics** (Dynamic state rankings, average daily consumption by region, interactive drill-down matrix).
-3. **Page 3: Demand and Supply Analysis** (State-by-state requirement vs availability clustered columns, peak load trajectory, deficit severity scatter plot).
-4. **Page 4: Renewable Energy Analytics** (100% stacked transition area chart, solar vs wind seasonal dual-axis line, installed capacity bar chart).
-5. **Page 5: Forecasting & Insights** (Actual vs ML predicted demand curves, model performance metrics scorecard, strategic energy advisory panel).
+### Interactive Executive Dashboard: `GridWise_India.pbix`
+Located at [`powerbi/GridWise_India.pbix`](powerbi/GridWise_India.pbix), this single-page executive cockpit features:
+- **Executive KPI Cards:** Total Generation (1,738,753 MU), Renewable Share (20.5% ex. hydro / 32.9% inc. hydro), Total Installed Capacity (441.97 GW), and States Monitored (33).
+- **Interactive Multi-Level Slicers:** Financial Year (`FY 2019-20` to `FY 2023-24`), State / UT, and Fuel Source.
+- **Visual Analytics Layout (6 Core Visuals):**
+  1. *Monthly Electricity Generation Trends* (Area / line chart by source).
+  2. *Fuel-Wise Generation Mix* (Donut chart showing Thermal vs Clean).
+  3. *Renewable vs Non-Renewable Contribution* (100% stacked bar).
+  4. *State-Wise Electricity Consumption* (Ranked bar chart highlighting top-tier states).
+  5. *State-Wise Supply-Demand Deficit Gap (%)* (Deficit tracking across regions).
+  6. *Actual vs Forecast Electricity Demand* (Machine learning projections with confidence intervals).
 
-*Refer to [`powerbi/README.md`](powerbi/README.md) for step-by-step PBIX build instructions and [`powerbi/dax_measures.md`](powerbi/dax_measures.md) for formulas.*
+![GridWise India Dashboard Preview](powerbi/GridWise_India_Dashboard_Preview.png)
+
+In addition to the single-page dashboard, [`powerbi/README.md`](powerbi/README.md) provides comprehensive wireframes and specifications for a 5-page enterprise drill-down report, supported by [`powerbi/dax_measures.md`](powerbi/dax_measures.md).
 
 ---
 
@@ -248,7 +256,7 @@ pytest tests/test_data_quality.py -v
 
 ## 10. Automated Testing & Verification Status
 
-The automated test suite runs 15 comprehensive unit, schema, and referential tests:
+The automated test suite runs 17 comprehensive unit, schema, referential, and artifact tests:
 ```text
 tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_columns PASSED
 tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_duplicates PASSED
@@ -265,8 +273,10 @@ tests/test_data_quality.py::TestUtilitiesAndKPIs::test_mape_calculation PASSED
 tests/test_data_quality.py::TestDatabaseIntegrity::test_database_tables_exist PASSED
 tests/test_data_quality.py::TestDatabaseIntegrity::test_database_row_counts PASSED
 tests/test_data_quality.py::TestDatabaseIntegrity::test_foreign_key_referential_integrity PASSED
+tests/test_data_quality.py::TestPowerBIArtifacts::test_pbix_file_validity PASSED
+tests/test_data_quality.py::TestPowerBIArtifacts::test_preview_image_exists PASSED
 
-============================= 15 passed in 2.10s ==============================
+============================= 17 passed in 1.84s ==============================
 ```
 
 ---

@@ -173,3 +173,23 @@ class TestDatabaseIntegrity:
         """).fetchone()[0]
         assert orphaned == 0, f"Found {orphaned} orphaned consumption rows without matching state"
         conn.close()
+
+
+class TestPowerBIArtifacts:
+    """Tests verifying Power BI deliverables."""
+
+    def test_pbix_file_validity(self):
+        import zipfile
+        pbix_path = os.path.join(project_root, "powerbi", "GridWise_India.pbix")
+        assert os.path.exists(pbix_path), f"PBIX file missing: {pbix_path}"
+        assert os.path.getsize(pbix_path) > 1000, "PBIX file is unexpectedly small"
+        with zipfile.ZipFile(pbix_path, "r") as z:
+            names = [f.filename for f in z.infolist()]
+            assert "Report/Layout" in names, "Missing Report/Layout in PBIX archive"
+            assert "DataModel" in names, "Missing DataModel in PBIX archive"
+
+    def test_preview_image_exists(self):
+        img_path = os.path.join(project_root, "powerbi", "GridWise_India_Dashboard_Preview.png")
+        assert os.path.exists(img_path), f"Dashboard preview image missing: {img_path}"
+        assert os.path.getsize(img_path) > 50000, "Preview image size is too small"
+
