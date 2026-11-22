@@ -1,36 +1,33 @@
 /**
- * GridWise India - Interactive Charts Engine
+ * GridWise India - Power BI Report Visual Engine
  * Powered by Apache ECharts
- * Manages rendering, themes, animations, tooltips, and dynamic filtering for all 6 visuals.
+ * Replicates native Microsoft Power BI visual styling, typography, axes, and palettes.
  */
 
 const ChartsEngine = (function () {
-  // Chart Instances
-  let chart1 = null; // Monthly Generation Trends
-  let chart2 = null; // Fuel-Wise Generation Mix
-  let chart3 = null; // Installed Capacity Trajectory
+  let chart1 = null; // Monthly Generation Trend (BU)
+  let chart2 = null; // Fuel-Wise Generation Mix (Donut)
+  let chart3 = null; // Installed Capacity Trajectory (GW)
   let chart4 = null; // Top Consuming States
-  let chart5 = null; // State-Wise Supply-Demand Deficit
+  let chart5 = null; // Supply-Demand Deficit Gap (%)
   let chart6 = null; // Actual Demand vs ML Forecast
 
-  // Palette Constants
-  const PALETTE = {
-    navy: '#1A365D',
+  // Power BI Theme Palette
+  const PBI = {
+    navy: '#0F172A',
+    blue: '#0284C7',
     teal: '#0D9488',
+    green: '#10B981',
     amber: '#D97706',
-    sky: '#0284C7',
     purple: '#7C3AED',
-    slate: '#64748B',
+    slate: '#475569',
     slateLight: '#94A3B8',
     red: '#EF4444',
-    green: '#10B981',
     border: '#E2E8F0',
-    gridLine: '#F1F5F9'
+    gridLine: '#E2E8F0',
+    font: '"Segoe UI", -apple-system, sans-serif'
   };
 
-  /**
-   * Initializes all 6 ECharts instances on their DOM nodes.
-   */
   function initCharts() {
     chart1 = echarts.init(document.getElementById('chart1_gen_trends'), null, { renderer: 'canvas' });
     chart2 = echarts.init(document.getElementById('chart2_fuel_mix'), null, { renderer: 'canvas' });
@@ -49,9 +46,6 @@ const ChartsEngine = (function () {
     }, 150));
   }
 
-  /**
-   * Debounce helper
-   */
   function debounce(func, wait) {
     let timeout;
     return function (...args) {
@@ -61,7 +55,8 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Chart 1: Monthly Electricity Generation Trends (Area/Line)
+   * Visual 1: Monthly Electricity Generation Trend (BU)
+   * Power BI line / area chart style
    */
   function renderChart1(data, filters) {
     let records = data.monthly_generation;
@@ -70,117 +65,84 @@ const ChartsEngine = (function () {
     }
 
     const dates = records.map(r => r.date.substring(0, 7)); // YYYY-MM
-    const thermal = records.map(r => r.thermal_mu);
-    const res = records.map(r => r.res_mu);
-    const hydro = records.map(r => r.hydro_mu);
-    const nuclear = records.map(r => r.nuclear_mu);
-    const total = records.map(r => r.total_gen_mu);
-
-    const series = [];
-
-    if (filters.fuelSource === 'ALL' || filters.fuelSource === 'Thermal') {
-      series.push({
-        name: 'Thermal',
-        type: 'line',
-        stack: filters.fuelSource === 'ALL' ? 'Total' : null,
-        smooth: true,
-        showSymbol: false,
-        lineStyle: { width: 1.5, color: PALETTE.slate },
-        areaStyle: { opacity: 0.25, color: PALETTE.slate },
-        data: thermal
-      });
-    }
-
-    if (filters.fuelSource === 'ALL' || filters.fuelSource === 'Hydro') {
-      series.push({
-        name: 'Hydro',
-        type: 'line',
-        stack: filters.fuelSource === 'ALL' ? 'Total' : null,
-        smooth: true,
-        showSymbol: false,
-        lineStyle: { width: 1.5, color: PALETTE.sky },
-        areaStyle: { opacity: 0.35, color: PALETTE.sky },
-        data: hydro
-      });
-    }
-
-    if (filters.fuelSource === 'ALL' || filters.fuelSource === 'Renewable Energy (RES)') {
-      series.push({
-        name: 'RES (Solar/Wind)',
-        type: 'line',
-        stack: filters.fuelSource === 'ALL' ? 'Total' : null,
-        smooth: true,
-        showSymbol: false,
-        lineStyle: { width: 2, color: PALETTE.teal },
-        areaStyle: { opacity: 0.45, color: PALETTE.teal },
-        data: res
-      });
-    }
-
-    if (filters.fuelSource === 'ALL' || filters.fuelSource === 'Nuclear') {
-      series.push({
-        name: 'Nuclear',
-        type: 'line',
-        stack: filters.fuelSource === 'ALL' ? 'Total' : null,
-        smooth: true,
-        showSymbol: false,
-        lineStyle: { width: 1.5, color: PALETTE.purple },
-        areaStyle: { opacity: 0.35, color: PALETTE.purple },
-        data: nuclear
-      });
-    }
+    const grossBU = records.map(r => Math.round((r.total_gen_mu / 1000.0) * 100) / 100);
+    const resBU = records.map(r => Math.round((r.res_mu / 1000.0) * 100) / 100);
+    const hydroBU = records.map(r => Math.round((r.hydro_mu / 1000.0) * 100) / 100);
 
     const option = {
       tooltip: {
         trigger: 'axis',
-        axisPointer: { type: 'cross', label: { backgroundColor: PALETTE.navy } },
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
-        formatter: function (params) {
-          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:3px;">Month: ${params[0].axisValue}</div>`;
-          let sum = 0;
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        formatter: params => {
+          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Month: ${params[0].axisValue}</div>`;
           params.forEach(p => {
-            str += `<div style="display:flex; justify-content:space-between; gap:12px;">
-                      <span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
-                      <strong>${p.value ? p.value.toLocaleString() : 0} MU</strong>
+            str += `<div style="display:flex; justify-content:space-between; gap:14px; line-height:1.4;">
+                      <span><span style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
+                      <strong>${p.value} BU</strong>
                     </div>`;
-            sum += (p.value || 0);
           });
-          str += `<div style="border-top:1px solid #E2E8F0; margin-top:3px; padding-top:2px; font-weight:700; display:flex; justify-content:space-between;">
-                    <span>Total Displayed:</span><span>${Math.round(sum).toLocaleString()} MU</span>
-                  </div>`;
           return str;
         }
       },
       legend: {
         top: 2,
-        right: 4,
-        itemWidth: 10,
-        itemHeight: 8,
-        textStyle: { fontSize: 10, color: '#64748B' }
+        right: 6,
+        itemWidth: 12,
+        itemHeight: 7,
+        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
       },
-      grid: { top: 26, right: 12, bottom: 20, left: 45 },
+      grid: { top: 24, right: 12, bottom: 20, left: 38 },
       xAxis: {
         type: 'category',
         boundaryGap: false,
         data: dates,
-        axisLine: { lineStyle: { color: PALETTE.border } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, interval: Math.ceil(dates.length / 8) }
+        axisLine: { lineStyle: { color: PBI.border } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, interval: Math.ceil(dates.length / 7) }
       },
       yAxis: {
         type: 'value',
-        splitLine: { lineStyle: { color: PALETTE.gridLine } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, formatter: val => `${val / 1000}k` }
+        splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val} BU` }
       },
-      series: series
+      series: [
+        {
+          name: 'Gross Generation (BU)',
+          type: 'line',
+          smooth: true,
+          showSymbol: false,
+          lineStyle: { width: 2.2, color: PBI.blue },
+          areaStyle: { opacity: 0.12, color: PBI.blue },
+          data: grossBU
+        },
+        {
+          name: 'Renewable RES (BU)',
+          type: 'line',
+          smooth: true,
+          showSymbol: false,
+          lineStyle: { width: 1.8, color: PBI.green },
+          data: resBU
+        },
+        {
+          name: 'Large Hydro (BU)',
+          type: 'line',
+          smooth: true,
+          showSymbol: false,
+          lineStyle: { width: 1.4, color: PBI.teal, type: 'dashed' },
+          data: hydroBU
+        }
+      ]
     };
 
     chart1.setOption(option, true);
   }
 
   /**
-   * Chart 2: Fuel-Wise Generation Mix (Donut)
+   * Visual 2: Fuel-Wise Generation Mix
+   * Power BI Donut Chart style
    */
   function renderChart2(data, filters) {
     let records = data.monthly_generation;
@@ -190,37 +152,35 @@ const ChartsEngine = (function () {
 
     const thermalCoal = records.reduce((acc, r) => acc + r.thermal_coal_mu, 0);
     const thermalGas = records.reduce((acc, r) => acc + r.thermal_gas_mu, 0);
-    const thermalLignite = records.reduce((acc, r) => acc + r.thermal_lignite_diesel_mu, 0);
     const hydro = records.reduce((acc, r) => acc + r.hydro_mu, 0);
     const solar = records.reduce((acc, r) => acc + r.solar_mu, 0);
     const wind = records.reduce((acc, r) => acc + r.wind_mu, 0);
-    const otherRes = records.reduce((acc, r) => acc + r.other_res_mu, 0);
     const nuclear = records.reduce((acc, r) => acc + r.nuclear_mu, 0);
-
-    const total = thermalCoal + thermalGas + thermalLignite + hydro + solar + wind + otherRes + nuclear;
+    const total = thermalCoal + thermalGas + hydro + solar + wind + nuclear;
 
     const pieData = [
       { name: 'Thermal (Coal)', value: Math.round(thermalCoal), itemStyle: { color: '#475569' } },
-      { name: 'Thermal (Gas)', value: Math.round(thermalGas), itemStyle: { color: '#64748B' } },
-      { name: 'Solar', value: Math.round(solar), itemStyle: { color: PALETTE.amber } },
-      { name: 'Wind', value: Math.round(wind), itemStyle: { color: PALETTE.teal } },
-      { name: 'Hydro (Large)', value: Math.round(hydro), itemStyle: { color: PALETTE.sky } },
-      { name: 'Nuclear', value: Math.round(nuclear), itemStyle: { color: PALETTE.purple } },
-      { name: 'Bio / Other RES', value: Math.round(otherRes), itemStyle: { color: '#059669' } }
+      { name: 'Gas & Diesel', value: Math.round(thermalGas), itemStyle: { color: '#94A3B8' } },
+      { name: 'Large Hydro', value: Math.round(hydro), itemStyle: { color: PBI.blue } },
+      { name: 'Solar PV', value: Math.round(solar), itemStyle: { color: PBI.amber } },
+      { name: 'Wind', value: Math.round(wind), itemStyle: { color: PBI.green } },
+      { name: 'Nuclear', value: Math.round(nuclear), itemStyle: { color: PBI.purple } }
     ];
 
     const option = {
       tooltip: {
         trigger: 'item',
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => `
           <div style="font-weight:700; margin-bottom:3px;">${params.name}</div>
-          <div style="display:flex; justify-content:space-between; gap:10px;">
-            <span>Generation:</span><strong>${params.value.toLocaleString()} MU</strong>
+          <div style="display:flex; justify-content:space-between; gap:12px;">
+            <span>Generation:</span><strong>${(params.value / 1000).toFixed(2)} BU</strong>
           </div>
-          <div style="display:flex; justify-content:space-between; gap:10px;">
+          <div style="display:flex; justify-content:space-between; gap:12px;">
             <span>Share:</span><strong>${params.percent.toFixed(1)}%</strong>
           </div>`
       },
@@ -230,7 +190,7 @@ const ChartsEngine = (function () {
         top: 'middle',
         itemWidth: 8,
         itemHeight: 8,
-        textStyle: { fontSize: 9.5, color: '#64748B' },
+        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font },
         formatter: name => {
           const item = pieData.find(d => d.name === name);
           const pct = total > 0 ? ((item.value / total) * 100).toFixed(1) : '0';
@@ -242,21 +202,20 @@ const ChartsEngine = (function () {
           name: 'Generation Mix',
           type: 'pie',
           radius: ['45%', '72%'],
-          center: ['36%', '50%'],
+          center: ['34%', '50%'],
           avoidLabelOverlap: false,
           itemStyle: {
-            borderRadius: 3,
+            borderRadius: 2,
             borderColor: '#FFFFFF',
             borderWidth: 1.5
           },
-          label: {
-            show: false
-          },
+          label: { show: false },
           emphasis: {
             label: {
               show: true,
-              fontSize: 11,
+              fontSize: 10.5,
               fontWeight: 'bold',
+              fontFamily: PBI.font,
               formatter: '{b}\n{d}%'
             }
           },
@@ -269,13 +228,14 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Chart 3: Installed Generation Capacity Trajectory (Stacked Bar)
+   * Visual 3: Installed Generation Capacity Trajectory (GW)
+   * Power BI Stacked Column Chart style
    */
   function renderChart3(data, filters) {
     const years = ['2018-19', '2019-20', '2020-21', '2021-22', '2022-23', '2023-24'];
     const capRecords = data.installed_capacity;
 
-    const conventionalGW = [];
+    const convGW = [];
     const resGW = [];
     const hydroGW = [];
 
@@ -291,7 +251,7 @@ const ChartsEngine = (function () {
         .filter(r => r.fuel_source === 'Hydro')
         .reduce((sum, r) => sum + r.capacity_gw, 0);
 
-      conventionalGW.push(Math.round(conv * 10) / 10);
+      convGW.push(Math.round(conv * 10) / 10);
       resGW.push(Math.round(res * 10) / 10);
       hydroGW.push(Math.round(hydro * 10) / 10);
     });
@@ -300,15 +260,17 @@ const ChartsEngine = (function () {
       tooltip: {
         trigger: 'axis',
         axisPointer: { type: 'shadow' },
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
-          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:3px;">FY: ${params[0].axisValue}</div>`;
+          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">FY: ${params[0].axisValue}</div>`;
           let total = 0;
           params.forEach(p => {
             str += `<div style="display:flex; justify-content:space-between; gap:12px;">
-                      <span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
+                      <span><span style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
                       <strong>${p.value.toFixed(1)} GW</strong>
                     </div>`;
             total += p.value;
@@ -321,44 +283,44 @@ const ChartsEngine = (function () {
       },
       legend: {
         top: 2,
-        right: 4,
+        right: 6,
         itemWidth: 10,
-        itemHeight: 8,
-        textStyle: { fontSize: 10, color: '#64748B' }
+        itemHeight: 7,
+        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
       },
-      grid: { top: 26, right: 12, bottom: 20, left: 38 },
+      grid: { top: 24, right: 12, bottom: 20, left: 38 },
       xAxis: {
         type: 'category',
         data: years,
-        axisLine: { lineStyle: { color: PALETTE.border } },
-        axisLabel: { color: '#64748B', fontSize: 9.5 }
+        axisLine: { lineStyle: { color: PBI.border } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font }
       },
       yAxis: {
         type: 'value',
-        splitLine: { lineStyle: { color: PALETTE.gridLine } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, formatter: val => `${val} GW` }
+        splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val} GW` }
       },
       series: [
         {
           name: 'Thermal & Nuclear',
           type: 'bar',
-          stack: 'capacity',
-          color: PALETTE.slate,
-          barMaxWidth: 24,
-          data: conventionalGW
+          stack: 'cap',
+          barMaxWidth: 20,
+          color: PBI.slate,
+          data: convGW
         },
         {
           name: 'Large Hydro',
           type: 'bar',
-          stack: 'capacity',
-          color: PALETTE.sky,
+          stack: 'cap',
+          color: PBI.blue,
           data: hydroGW
         },
         {
           name: 'Renewable (RES)',
           type: 'bar',
-          stack: 'capacity',
-          color: PALETTE.teal,
+          stack: 'cap',
+          color: PBI.green,
           data: resGW
         }
       ]
@@ -368,13 +330,12 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Chart 4: Top Electricity-Consuming States (Ranked Horizontal Bar)
+   * Visual 4: Top Electricity-Consuming States
+   * Power BI Clustered Horizontal Bar Chart style
    */
   function renderChart4(data, filters) {
-    let states = [...data.state_consumption];
-    
-    // Top 10
-    const top10 = states.slice(0, 10).reverse(); // Reverse for horizontal bar from top down
+    const states = [...data.state_consumption];
+    const top10 = states.slice(0, 10).reverse(); // top down
 
     const names = top10.map(s => s.state);
     const dailyValues = top10.map(s => s.mean_daily_mu);
@@ -383,45 +344,47 @@ const ChartsEngine = (function () {
       tooltip: {
         trigger: 'axis',
         axisPointer: { type: 'shadow' },
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
           const p = params[0];
           const st = top10.find(s => s.state === p.name);
-          return `<div style="font-weight:700; margin-bottom:3px;">${p.name} (${st.region})</div>
+          return `<div style="font-weight:700; margin-bottom:3px;">${p.name} (${st.region} Region)</div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
                     <span>Daily Avg Consumption:</span><strong>${p.value} MU/day</strong>
                   </div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
-                    <span>Total Benchmark MU:</span><strong>${st.total_mu.toLocaleString()} MU</strong>
+                    <span>Benchmark Total:</span><strong>${(st.total_mu / 1000).toFixed(1)} BU</strong>
                   </div>`;
         }
       },
-      grid: { top: 12, right: 35, bottom: 20, left: 95 },
+      grid: { top: 10, right: 35, bottom: 18, left: 95 },
       xAxis: {
         type: 'value',
-        splitLine: { lineStyle: { color: PALETTE.gridLine } },
-        axisLabel: { color: '#64748B', fontSize: 9.5 }
+        splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font }
       },
       yAxis: {
         type: 'category',
         data: names,
-        axisLine: { lineStyle: { color: PALETTE.border } },
-        axisLabel: { color: '#1E293B', fontSize: 9.5, fontWeight: 500 }
+        axisLine: { lineStyle: { color: PBI.border } },
+        axisLabel: { color: PBI.navy, fontSize: 9, fontFamily: PBI.font, fontWeight: 500 }
       },
       series: [
         {
           name: 'Daily Consumption',
           type: 'bar',
-          barMaxWidth: 14,
+          barMaxWidth: 13,
           data: dailyValues.map((val, idx) => {
             const isSelected = filters.state !== 'ALL' && names[idx] === filters.state;
             return {
               value: val,
               itemStyle: {
-                color: isSelected ? PALETTE.amber : (idx >= 7 ? PALETTE.navy : PALETTE.sky),
-                borderRadius: [0, 3, 3, 0]
+                color: isSelected ? PBI.amber : PBI.blue,
+                borderRadius: [0, 2, 2, 0]
               }
             };
           }),
@@ -429,8 +392,9 @@ const ChartsEngine = (function () {
             show: true,
             position: 'right',
             formatter: '{c}',
-            fontSize: 9,
-            color: '#64748B'
+            fontSize: 8.5,
+            fontFamily: PBI.font,
+            color: PBI.slate
           }
         }
       ]
@@ -440,21 +404,18 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Chart 5: State-Wise Supply-Demand Deficit Gap (Ranked Horizontal Bar)
+   * Visual 5: State-Wise Supply-Demand Deficit Gap (%)
+   * Power BI Clustered Bar style
    */
   function renderChart5(data, filters) {
-    let records = data.state_supply;
+    const records = data.state_supply;
     const targetFY = filters.fiscalYear !== 'ALL' ? filters.fiscalYear : '2023-24';
     let yrRecords = records.filter(r => r.fiscal_year === targetFY);
 
-    // If state filtered
     if (filters.state !== 'ALL') {
       const match = yrRecords.find(r => r.state === filters.state);
-      if (match) {
-        yrRecords = [match];
-      }
+      if (match) yrRecords = [match];
     } else {
-      // Sort by highest deficit percentage and take top 10
       yrRecords = yrRecords.sort((a, b) => b.energy_deficit_pct - a.energy_deficit_pct).slice(0, 10).reverse();
     }
 
@@ -465,54 +426,57 @@ const ChartsEngine = (function () {
       tooltip: {
         trigger: 'axis',
         axisPointer: { type: 'shadow' },
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
           const p = params[0];
           const item = yrRecords.find(r => r.state === p.name);
-          return `<div style="font-weight:700; margin-bottom:3px;">${p.name} (${targetFY})</div>
+          return `<div style="font-weight:700; margin-bottom:3px;">${p.name} (FY ${targetFY})</div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
-                    <span>Requirement:</span><strong>${item.energy_requirement_mu.toLocaleString()} MU</strong>
+                    <span>Requirement:</span><strong>${(item.energy_requirement_mu / 1000).toFixed(1)} BU</strong>
                   </div>
                   <div style="display:flex; justify-content:space-between; gap:12px;">
-                    <span>Supplied:</span><strong>${item.energy_supplied_mu.toLocaleString()} MU</strong>
+                    <span>Supplied:</span><strong>${(item.energy_supplied_mu / 1000).toFixed(1)} BU</strong>
                   </div>
-                  <div style="display:flex; justify-content:space-between; gap:12px; color:${item.energy_deficit_pct > 1 ? PALETTE.red : PALETTE.teal};">
+                  <div style="display:flex; justify-content:space-between; gap:12px; color:${item.energy_deficit_pct > 1 ? PBI.red : PBI.teal};">
                     <span>Deficit Gap:</span><strong>${item.energy_deficit_pct}% (${item.energy_deficit_mu.toLocaleString()} MU)</strong>
                   </div>`;
         }
       },
-      grid: { top: 12, right: 35, bottom: 20, left: 105 },
+      grid: { top: 10, right: 35, bottom: 18, left: 105 },
       xAxis: {
         type: 'value',
-        splitLine: { lineStyle: { color: PALETTE.gridLine } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, formatter: val => `${val}%` }
+        splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val}%` }
       },
       yAxis: {
         type: 'category',
         data: states,
-        axisLine: { lineStyle: { color: PALETTE.border } },
-        axisLabel: { color: '#1E293B', fontSize: 9.5, fontWeight: 500 }
+        axisLine: { lineStyle: { color: PBI.border } },
+        axisLabel: { color: PBI.navy, fontSize: 9, fontFamily: PBI.font, fontWeight: 500 }
       },
       series: [
         {
           name: 'Energy Deficit (%)',
           type: 'bar',
-          barMaxWidth: 14,
+          barMaxWidth: 13,
           data: deficitPcts.map(val => ({
             value: val,
             itemStyle: {
-              color: val > 2.0 ? PALETTE.red : (val > 0.8 ? PALETTE.amber : PALETTE.teal),
-              borderRadius: [0, 3, 3, 0]
+              color: val > 2.0 ? PBI.red : (val > 0.8 ? PBI.amber : PBI.teal),
+              borderRadius: [0, 2, 2, 0]
             }
           })),
           label: {
             show: true,
             position: 'right',
             formatter: '{c}%',
-            fontSize: 9,
-            color: '#64748B'
+            fontSize: 8.5,
+            fontFamily: PBI.font,
+            color: PBI.slate
           }
         }
       ]
@@ -522,7 +486,8 @@ const ChartsEngine = (function () {
   }
 
   /**
-   * Chart 6: Actual Demand vs ML Forecast (Evaluation Series + CI)
+   * Visual 6: Actual Demand vs ML Forecast
+   * Power BI Time-Series Line style
    */
   function renderChart6(data, filters) {
     const fRecords = data.demand_forecast;
@@ -531,21 +496,20 @@ const ChartsEngine = (function () {
     const rfForecast = fRecords.map(r => r.rf_forecast);
     const ridgeForecast = fRecords.map(r => r.ridge_forecast);
     const naive = fRecords.map(r => r.naive_baseline);
-    const ciUpper = fRecords.map(r => r.ci_upper);
-    const ciLower = fRecords.map(r => r.ci_lower);
 
     const option = {
       tooltip: {
         trigger: 'axis',
-        backgroundColor: 'rgba(255, 255, 255, 0.95)',
-        borderColor: PALETTE.border,
-        textStyle: { color: '#1E293B', fontSize: 11 },
+        backgroundColor: '#FFFFFF',
+        borderColor: PBI.border,
+        borderWidth: 1,
+        padding: [6, 10],
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
-          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:3px;">Date: ${params[0].axisValue}</div>`;
+          let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Date: ${params[0].axisValue}</div>`;
           params.forEach(p => {
-            if (p.seriesName.includes('CI')) return;
-            str += `<div style="display:flex; justify-content:space-between; gap:12px;">
-                      <span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
+            str += `<div style="display:flex; justify-content:space-between; gap:12px; line-height:1.4;">
+                      <span><span style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
                       <strong>${Math.round(p.value).toLocaleString()} MU</strong>
                     </div>`;
           });
@@ -554,51 +518,51 @@ const ChartsEngine = (function () {
       },
       legend: {
         top: 2,
-        right: 4,
-        itemWidth: 10,
-        itemHeight: 8,
-        textStyle: { fontSize: 9.5, color: '#64748B' }
+        right: 6,
+        itemWidth: 12,
+        itemHeight: 7,
+        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
       },
-      grid: { top: 26, right: 12, bottom: 20, left: 45 },
+      grid: { top: 24, right: 12, bottom: 20, left: 38 },
       xAxis: {
         type: 'category',
         data: dates,
-        axisLine: { lineStyle: { color: PALETTE.border } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, interval: Math.ceil(dates.length / 6) }
+        axisLine: { lineStyle: { color: PBI.border } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, interval: Math.ceil(dates.length / 6) }
       },
       yAxis: {
         type: 'value',
         min: 'dataMin',
-        splitLine: { lineStyle: { color: PALETTE.gridLine } },
-        axisLabel: { color: '#64748B', fontSize: 9.5, formatter: val => `${val / 1000}k` }
+        splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
+        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val / 1000}k` }
       },
       series: [
         {
           name: 'Actual Demand',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 2, color: PALETTE.navy },
+          lineStyle: { width: 2.0, color: PBI.navy },
           data: actual
         },
         {
           name: 'Random Forest (MAPE: 3.4%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.8, color: PALETTE.green, type: 'dashed' },
+          lineStyle: { width: 1.8, color: PBI.green, type: 'dashed' },
           data: rfForecast
         },
         {
           name: 'Ridge (MAPE: 3.5%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.2, color: PALETTE.sky, type: 'dotted' },
+          lineStyle: { width: 1.2, color: PBI.blue, type: 'dotted' },
           data: ridgeForecast
         },
         {
           name: 'Naive (MAPE: 3.2%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.0, color: PALETTE.slateLight, type: 'dashed' },
+          lineStyle: { width: 1.0, color: PBI.slateLight, type: 'dashed' },
           data: naive
         }
       ]
@@ -607,9 +571,6 @@ const ChartsEngine = (function () {
     chart6.setOption(option, true);
   }
 
-  /**
-   * Master render method
-   */
   function renderAll(data, filters) {
     renderChart1(data, filters);
     renderChart2(data, filters);
