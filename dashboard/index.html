@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRIDWISE INDIA – Energy Performance Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <div class="dashboard-container">
+
+    <!-- 1. HEADER SECTION -->
+    <header class="header-bar">
+      <div class="brand-wrapper">
+        <div class="logo-badge">⚡ GRIDWISE</div>
+        <div class="brand-titles">
+          <h1 class="brand-title">GRIDWISE INDIA – Energy Performance Dashboard</h1>
+          <p class="brand-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA & POSOCO (GRID-INDIA)</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Verified Official Data (FY19–FY24)</span>
+        </div>
+        <button id="btn_export_csv" class="btn-header" title="Download Filtered Data as CSV">
+          <span>📥 Export CSV</span>
+        </button>
+        <button id="btn_reset_filters" class="btn-header btn-primary" title="Reset all filters to default">
+          <span>🔄 Reset Filters</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. FILTER BAR -->
+    <nav class="filter-bar">
+      <div class="filters-group">
+        <span class="filter-label">Filters:</span>
+        <div class="filter-item">
+          <span>Fiscal Year:</span>
+          <select id="select_fiscal_year" class="filter-select"></select>
+        </div>
+        <div class="filter-item">
+          <span>State / UT:</span>
+          <select id="select_state" class="filter-select"></select>
+        </div>
+        <div class="filter-item">
+          <span>Fuel Source:</span>
+          <select id="select_fuel_source" class="filter-select"></select>
+        </div>
+      </div>
+      <div class="active-filter-badges" id="active_filter_badges"></div>
+    </nav>
+
+    <!-- 3. KPI SCORECARD (4 CARDS) -->
+    <section class="kpi-grid">
+      <!-- KPI 1: Total Generation -->
+      <div class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-title">Total Electricity Generation</span>
+          <span class="kpi-pill">FY24 Gross</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi_val_gen">1,739.09</span>
+          <span class="kpi-unit" id="kpi_unit_gen">BU</span>
+        </div>
+        <div class="kpi-footer" id="kpi_sub_gen">
+          <span class="kpi-highlight-green">+7.58% YoY</span> vs FY 2022-23 (CEA Benchmark)
+        </div>
+      </div>
+
+      <!-- KPI 2: Renewable Share -->
+      <div class="kpi-card kpi-res">
+        <div class="kpi-top">
+          <span class="kpi-title">Renewable Energy Share (RES)</span>
+          <span class="kpi-pill">Clean Power</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi_val_res">13.2%</span>
+          <span class="kpi-unit">RES</span>
+        </div>
+        <div class="kpi-footer" id="kpi_sub_res">
+          <strong>32.9% Clean</strong> (incl. 7.7% Large Hydro)
+        </div>
+      </div>
+
+      <!-- KPI 3: Installed Capacity -->
+      <div class="kpi-card kpi-cap">
+        <div class="kpi-top">
+          <span class="kpi-title">Total Installed Capacity</span>
+          <span class="kpi-pill">March 2024</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi_val_cap">441.97</span>
+          <span class="kpi-unit" id="kpi_unit_cap">GW</span>
+        </div>
+        <div class="kpi-footer" id="kpi_sub_cap">
+          Thermal: 243.2 GW | RES: 143.6 GW | Hydro: 46.9 GW
+        </div>
+      </div>
+
+      <!-- KPI 4: States Covered -->
+      <div class="kpi-card kpi-states">
+        <div class="kpi-top">
+          <span class="kpi-title">Grid Coverage</span>
+          <span class="kpi-pill">National</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpi_val_states">33</span>
+          <span class="kpi-unit">States & UTs</span>
+        </div>
+        <div class="kpi-footer" id="kpi_sub_states">
+          5 Regional Grids | 100% Electrification Monitored
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MAIN CHARTS GRID (3 COLUMNS × 2 ROWS) -->
+    <main class="charts-grid">
+      <!-- Chart 1: Monthly Generation Trends -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">Monthly Electricity Generation Trends</span>
+            <span class="chart-tag">FY20–FY24</span>
+          </div>
+          <span class="chart-tag">MU</span>
+        </div>
+        <div class="chart-body" id="chart1_gen_trends"></div>
+      </div>
+
+      <!-- Chart 2: Fuel-Wise Generation Mix -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">Fuel-Wise Generation Mix</span>
+            <span class="chart-tag">Donut</span>
+          </div>
+          <span class="chart-tag">% & MU</span>
+        </div>
+        <div class="chart-body" id="chart2_fuel_mix"></div>
+      </div>
+
+      <!-- Chart 3: Installed Generation Capacity Trajectory -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">Installed Generation Capacity Trajectory</span>
+            <span class="chart-tag">FY19–FY24</span>
+          </div>
+          <span class="chart-tag">GW</span>
+        </div>
+        <div class="chart-body" id="chart3_capacity_traj"></div>
+      </div>
+
+      <!-- Chart 4: Top Electricity-Consuming States -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">Top Electricity-Consuming States</span>
+            <span class="chart-tag">Top 10 Ranked</span>
+          </div>
+          <span class="chart-tag">MU/day avg</span>
+        </div>
+        <div class="chart-body" id="chart4_top_states"></div>
+      </div>
+
+      <!-- Chart 5: State-Wise Supply-Demand Gap -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">State-Wise Supply-Demand Deficit Gap</span>
+            <span class="chart-tag">Shortage Severity</span>
+          </div>
+          <span class="chart-tag">Deficit %</span>
+        </div>
+        <div class="chart-body" id="chart5_supply_gap"></div>
+      </div>
+
+      <!-- Chart 6: Actual Demand vs ML Forecast -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <span class="chart-title">Actual Demand vs Machine Learning Forecast</span>
+            <span class="chart-tag">Out-of-Sample Test</span>
+          </div>
+          <span class="chart-tag">MAPE: 3.4%</span>
+        </div>
+        <div class="chart-body" id="chart6_demand_forecast"></div>
+      </div>
+    </main>
+
+    <!-- 5. EXECUTIVE INSIGHTS TICKER / FOOTER -->
+    <footer class="insights-bar">
+      <div class="insight-label">⚡ Executive Insights:</div>
+      <div class="insight-ticker" id="executive_insight_text">
+        <span class="ticker-item"><span class="ticker-bullet">•</span> <strong>Highest Consuming:</strong> Maharashtra (422.3 MU/d, 15.2% of national total)</span>
+        <span class="ticker-item"><span class="ticker-bullet">•</span> <strong>Renewable Transition:</strong> Clean Power (RES + Hydro) reached 32.9% of generation in FY24</span>
+        <span class="ticker-item"><span class="ticker-bullet">•</span> <strong>Grid Reliability:</strong> National Deficit reduced to 0.3% in FY24 from 0.6% in FY19</span>
+        <span class="ticker-item"><span class="ticker-bullet">•</span> <strong>ML Forecasting:</strong> Random Forest achieved 49.4% tail error variance reduction (RMSE: 186.2 MU)</span>
+      </div>
+      <div class="footer-source">
+        <span>Sources: CEA & POSOCO (GRID-INDIA) | GridWise Analytics</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Local Script Dependencies -->
+  <script src="js/echarts.min.js"></script>
+  <script src="data/gridwise_data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

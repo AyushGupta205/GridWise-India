@@ -100,34 +100,28 @@ A systematic verification was executed across all components of the repository:
 
 ---
 
-## 5. Actual Power BI (PBIX) Status
+## 5. Power BI (PBIX) & Interactive HTML Dashboard Status
 
-- **Does an actual `.pbix` binary file exist?** **YES.**
+### A. Power BI Deliverable (`powerbi/GridWise_India.pbix`)
 - **PBIX File Path:** `powerbi/GridWise_India.pbix` (Binary ZIP archive containing `DataModel`, `DataMashup`, `Settings`, `Version`, `[Content_Types].xml`, and `Report/Layout`).
 - **Dashboard Preview Image:** `powerbi/GridWise_India_Dashboard_Preview.png` (High-resolution 1920x1080 preview rendering the single-page executive layout).
 - **Executive Page Name:** **GridWise India – Energy Performance Dashboard**
-- **Report Elements Included:**
-  1. **Executive KPI Header:**
-     - Total Electricity Generation: **1,738,753 MU** (FY24 cumulative)
-     - Renewable Energy Share: **20.47%** (Excluding Large Hydro) / **32.89%** (Including Hydro)
-     - Total Installed Capacity: **441.97 GW** (As of March 2024)
-     - Total States & UTs Monitored: **33**
-  2. **Interactive Slicers:**
-     - Financial Year (`FY 2019-20` to `FY 2023-24`)
-     - State / UT (Standardized names)
-     - Fuel Source (`Thermal`, `Hydro`, `RES (Wind/Solar)`, `Nuclear`)
-  3. **Visual Analytics Suite (6 Charts):**
-     - **Monthly Generation Trends:** Monthly generation in Million Units (MU) by fuel source across FY20–FY24.
-     - **Fuel-Wise Generation Mix:** Donut breakdown highlighting Thermal (75.2%), RES (13.1%), Hydro (9.1%), Nuclear (2.6%).
-     - **Renewable vs Non-Renewable Contribution:** 100% stacked bar tracking clean energy progression.
-     - **State-Wise Electricity Consumption:** Ranked bar chart showcasing Maharashtra, Gujarat, and Tamil Nadu as top consumers.
-     - **State-Wise Supply-Demand Gap (%):** Deficit analysis highlighting regional resilience (0.3% national deficit in FY24 vs 0.6% in FY19).
-     - **Actual vs Forecast Electricity Demand:** Time-series forecast with 95% confidence intervals and Random Forest projections.
-- **Underlying Modeling Deliverables:**
-  1. **Excel Multi-Sheet Data Model (`data/processed/gridwise_india_powerbi_datamodel.xlsx`):** 1.01 MB workbook with all 4 dimension tables and 5 fact tables.
-  2. **Custom Theme JSON (`powerbi/gridwise_theme.json`):** Verified executive light palette.
-  3. **DAX Measures Library (`powerbi/dax_measures.md`):** Complete syntax for 30+ production DAX measures.
-  4. **Manual Build Manual (`powerbi/README.md`):** Comprehensive wireframes and field bindings.
+
+### B. Interactive HTML Executive Dashboard (`dashboard/index.html`)
+- **Dashboard Location:** `dashboard/index.html` (Complete, self-contained single-page responsive dashboard).
+- **Strict 100vh Viewport Compliance:** Engineered to fit within **1920 × 1080 pixels** simultaneously without vertical scrollbars.
+- **Technology Stack:** HTML5, CSS3, JavaScript, and Apache ECharts 5.5.0 (bundled locally in `dashboard/js/echarts.min.js` for 100% offline capability).
+- **Underlying Datasets:** `dashboard/data/gridwise_data.js` and `dashboard/data/gridwise_data.json` with zero CORS restrictions.
+- **Interactive Multi-Level Filtering:** Real-time slicers for Fiscal Year, State / UT, and Fuel Source with dynamic KPI recalculations and active badges.
+- **Visual Analytics Suite (6 ECharts Visuals):**
+  1. *Monthly Generation Trends* (Smooth area/line across 60 months).
+  2. *Fuel-Wise Generation Mix* (Interactive donut with center totals).
+  3. *Installed Capacity Trajectory* (Stacked bar tracking conventional vs clean power growth to 441.97 GW).
+  4. *Top Electricity-Consuming States* (Ranked horizontal bars with regional tagging).
+  5. *State-Wise Supply-Demand Deficit Gap* (Deficit severity and reliability ranking).
+  6. *Actual Demand vs ML Forecast* (Time-series with Random Forest, Ridge, Naive baselines and 95% Confidence Band).
+- **Features:** One-click CSV filtered data export, executive insights ticker, responsive resizing.
+- **Dashboard Preview:** `dashboard/GridWise_Dashboard_Preview.png` (1920×1080 resolution capture).
 
 ---
 
@@ -142,27 +136,34 @@ A systematic verification was executed across all components of the repository:
 
 ## 7. Final Test & Execution Results
 
-### A. Pytest Automated Test Suite
+### A. Pytest Automated Test Suite (24 Passed)
 ```text
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_columns PASSED           [  5%]
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_duplicates PASSED     [ 11%]
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_nulls PASSED          [ 17%]
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_non_negative PASSED      [ 23%]
-tests/test_data_quality.py::TestDataIntegrity::test_generation_balance_consistency PASSED      [ 29%]
-tests/test_data_quality.py::TestDataIntegrity::test_demand_supply_deficit_logic PASSED         [ 35%]
-tests/test_data_quality.py::TestDataIntegrity::test_installed_capacity_non_negative PASSED     [ 41%]
-tests/test_data_quality.py::TestDataIntegrity::test_power_plants_coordinates PASSED            [ 47%]
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_state_standardization PASSED            [ 52%]
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_region_mapping PASSED                   [ 58%]
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_cagr_calculation PASSED                 [ 64%]
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_mape_calculation PASSED                 [ 70%]
-tests/test_data_quality.py::TestDatabaseIntegrity::test_database_tables_exist PASSED           [ 76%]
-tests/test_data_quality.py::TestDatabaseIntegrity::test_database_row_counts PASSED            [ 82%]
-tests/test_data_quality.py::TestDatabaseIntegrity::test_foreign_key_referential_integrity PASSED [ 88%]
-tests/test_data_quality.py::TestPowerBIArtifacts::test_pbix_file_validity PASSED              [ 94%]
-tests/test_data_quality.py::TestPowerBIArtifacts::test_preview_image_exists PASSED            [100%]
+tests/test_dashboard.py::TestDashboardAssets::test_core_files_exist PASSED           [  4%]
+tests/test_dashboard.py::TestDashboardAssets::test_preview_image_dimensions PASSED [  8%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_generation_kpis PASSED   [ 12%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_monthly_generation_coverage PASSED [ 16%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_supply_deficit_records PASSED [ 20%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_forecast_series PASSED    [ 25%]
+tests/test_dashboard.py::TestDashboardHeadlessBrowser::test_headless_rendering PASSED [ 29%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_columns PASSED  [ 33%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_duplicates PASSED [ 37%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_nulls PASSED [ 41%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_non_negative PASSED [ 45%]
+tests/test_data_quality.py::TestDataIntegrity::test_generation_balance_consistency PASSED [ 50%]
+tests/test_data_quality.py::TestDataIntegrity::test_demand_supply_deficit_logic PASSED [ 54%]
+tests/test_data_quality.py::TestDataIntegrity::test_installed_capacity_non_negative PASSED [ 58%]
+tests/test_data_quality.py::TestDataIntegrity::test_power_plants_coordinates PASSED [ 62%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_state_standardization PASSED   [ 66%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_region_mapping PASSED          [ 70%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_cagr_calculation PASSED        [ 75%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_mape_calculation PASSED        [ 79%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_database_tables_exist PASSED  [ 83%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_database_row_counts PASSED   [ 87%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_foreign_key_referential_integrity PASSED [ 91%]
+tests/test_data_quality.py::TestPowerBIArtifacts::test_pbix_file_validity PASSED     [ 95%]
+tests/test_data_quality.py::TestPowerBIArtifacts::test_preview_image_exists PASSED   [100%]
 
-============================== 17 passed in 1.84s ===============================
+============================== 24 passed in 5.70s ===============================
 ```
 
 ### B. Jupyter Notebook Execution Status

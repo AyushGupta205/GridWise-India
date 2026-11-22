@@ -195,25 +195,30 @@ Forecasting models were trained and evaluated strictly using **chronological out
 
 ---
 
-## 8. Power BI Executive Dashboard Architecture
+## 8. Executive Dashboard Architecture (Power BI & Interactive HTML)
 
-The project features a fully validated Power BI deliverable suite including the actual `.pbix` report, high-resolution dashboard preview, pre-built Excel Star Schema Data Model (`gridwise_india_powerbi_datamodel.xlsx`), custom executive theme (`gridwise_theme.json`), and 30+ production DAX measures.
+GridWise India provides two production-grade executive dashboard modalities: a native Microsoft Power BI report and a standalone, zero-dependency browser-based interactive HTML dashboard.
 
-### Interactive Executive Dashboard: `GridWise_India.pbix`
-Located at [`powerbi/GridWise_India.pbix`](powerbi/GridWise_India.pbix), this single-page executive cockpit features:
-- **Executive KPI Cards:** Total Generation (1,738,753 MU), Renewable Share (20.5% ex. hydro / 32.9% inc. hydro), Total Installed Capacity (441.97 GW), and States Monitored (33).
-- **Interactive Multi-Level Slicers:** Financial Year (`FY 2019-20` to `FY 2023-24`), State / UT, and Fuel Source.
-- **Visual Analytics Layout (6 Core Visuals):**
-  1. *Monthly Electricity Generation Trends* (Area / line chart by source).
-  2. *Fuel-Wise Generation Mix* (Donut chart showing Thermal vs Clean).
-  3. *Renewable vs Non-Renewable Contribution* (100% stacked bar).
-  4. *State-Wise Electricity Consumption* (Ranked bar chart highlighting top-tier states).
-  5. *State-Wise Supply-Demand Deficit Gap (%)* (Deficit tracking across regions).
-  6. *Actual vs Forecast Electricity Demand* (Machine learning projections with confidence intervals).
+### A. Interactive HTML Executive Dashboard: `dashboard/index.html`
+Located at [`dashboard/index.html`](dashboard/index.html), this modern single-page dashboard is engineered with HTML5, CSS3, JavaScript, and Apache ECharts 5.5.0:
+- **Strict One-Screen Viewport Layout (100vh):** Formatted to fit within **1920 × 1080 pixels** without any vertical scrollbars.
+- **100% Offline Capable & Zero CORS Restrictions:** Includes local ECharts library and native dataset binding (`dashboard/data/gridwise_data.js`).
+- **Dynamic Multi-Level Filtering:** Real-time slicers for Financial Year (FY20–FY24), State / UT (33 jurisdictions), and Fuel Source with live KPI recalculations.
+- **Visual Analytics Suite (6 Main Visuals):**
+  1. *Monthly Generation Trends* (60-month multi-series area chart).
+  2. *Fuel-Wise Generation Mix* (Interactive donut chart with central summary).
+  3. *Installed Capacity Trajectory* (Stacked column chart tracing growth to 441.97 GW).
+  4. *Top Electricity-Consuming States* (Ranked horizontal bars with regional tagging).
+  5. *State-Wise Supply-Demand Deficit Gap* (Deficit severity and reliability ranking).
+  6. *Actual Demand vs ML Forecast* (Time-series with Random Forest, Ridge, Naive baselines and 95% Confidence Band).
+- **Features:** One-click CSV export of filtered data, executive insights ticker, responsive resizing.
 
-![GridWise India Dashboard Preview](powerbi/GridWise_India_Dashboard_Preview.png)
+![GridWise India HTML Dashboard Preview](dashboard/GridWise_Dashboard_Preview.png)
 
-In addition to the single-page dashboard, [`powerbi/README.md`](powerbi/README.md) provides comprehensive wireframes and specifications for a 5-page enterprise drill-down report, supported by [`powerbi/dax_measures.md`](powerbi/dax_measures.md).
+### B. Microsoft Power BI Executive Dashboard: `powerbi/GridWise_India.pbix`
+Located at [`powerbi/GridWise_India.pbix`](powerbi/GridWise_India.pbix), supported by the pre-built Star Schema Data Model ([`gridwise_india_powerbi_datamodel.xlsx`](data/processed/gridwise_india_powerbi_datamodel.xlsx)), custom theme ([`gridwise_theme.json`](powerbi/gridwise_theme.json)), 30+ DAX measures ([`dax_measures.md`](powerbi/dax_measures.md)), and build documentation ([`powerbi/README.md`](powerbi/README.md)).
+
+![GridWise India Power BI Dashboard Preview](powerbi/GridWise_India_Dashboard_Preview.png)
 
 ---
 
@@ -256,27 +261,34 @@ pytest tests/test_data_quality.py -v
 
 ## 10. Automated Testing & Verification Status
 
-The automated test suite runs 17 comprehensive unit, schema, referential, and artifact tests:
+The automated test suite runs 24 comprehensive unit, schema, referential, artifact, and headless browser tests:
 ```text
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_columns PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_duplicates PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_nulls PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_non_negative PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_generation_balance_consistency PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_demand_supply_deficit_logic PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_installed_capacity_non_negative PASSED
-tests/test_data_quality.py::TestDataIntegrity::test_power_plants_coordinates PASSED
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_state_standardization PASSED
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_region_mapping PASSED
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_cagr_calculation PASSED
-tests/test_data_quality.py::TestUtilitiesAndKPIs::test_mape_calculation PASSED
-tests/test_data_quality.py::TestDatabaseIntegrity::test_database_tables_exist PASSED
-tests/test_data_quality.py::TestDatabaseIntegrity::test_database_row_counts PASSED
-tests/test_data_quality.py::TestDatabaseIntegrity::test_foreign_key_referential_integrity PASSED
-tests/test_data_quality.py::TestPowerBIArtifacts::test_pbix_file_validity PASSED
-tests/test_data_quality.py::TestPowerBIArtifacts::test_preview_image_exists PASSED
+tests/test_dashboard.py::TestDashboardAssets::test_core_files_exist PASSED           [  4%]
+tests/test_dashboard.py::TestDashboardAssets::test_preview_image_dimensions PASSED [  8%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_generation_kpis PASSED   [ 12%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_monthly_generation_coverage PASSED [ 16%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_supply_deficit_records PASSED [ 20%]
+tests/test_dashboard.py::TestDashboardDataIntegrity::test_forecast_series PASSED    [ 25%]
+tests/test_dashboard.py::TestDashboardHeadlessBrowser::test_headless_rendering PASSED [ 29%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_columns PASSED  [ 33%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_duplicates PASSED [ 37%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_no_nulls PASSED [ 41%]
+tests/test_data_quality.py::TestDataIntegrity::test_daily_consumption_non_negative PASSED [ 45%]
+tests/test_data_quality.py::TestDataIntegrity::test_generation_balance_consistency PASSED [ 50%]
+tests/test_data_quality.py::TestDataIntegrity::test_demand_supply_deficit_logic PASSED [ 54%]
+tests/test_data_quality.py::TestDataIntegrity::test_installed_capacity_non_negative PASSED [ 58%]
+tests/test_data_quality.py::TestDataIntegrity::test_power_plants_coordinates PASSED [ 62%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_state_standardization PASSED   [ 66%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_region_mapping PASSED          [ 70%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_cagr_calculation PASSED        [ 75%]
+tests/test_data_quality.py::TestUtilitiesAndKPIs::test_mape_calculation PASSED        [ 79%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_database_tables_exist PASSED  [ 83%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_database_row_counts PASSED   [ 87%]
+tests/test_data_quality.py::TestDatabaseIntegrity::test_foreign_key_referential_integrity PASSED [ 91%]
+tests/test_data_quality.py::TestPowerBIArtifacts::test_pbix_file_validity PASSED     [ 95%]
+tests/test_data_quality.py::TestPowerBIArtifacts::test_preview_image_exists PASSED   [100%]
 
-============================= 17 passed in 1.84s ==============================
+============================= 24 passed in 5.70s ==============================
 ```
 
 ---
