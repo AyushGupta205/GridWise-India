@@ -148,13 +148,13 @@ html, body {
 
 .brand-gw {
   font-weight: 800;
-  color: var(--pbi-navy);
+  color: #000000;
   letter-spacing: -0.3px;
 }
 
 .brand-in {
-  font-weight: 700;
-  color: var(--pbi-green);
+  font-weight: 800;
+  color: #000000;
   letter-spacing: -0.2px;
 }
 
