@@ -432,39 +432,52 @@ html, body {
 }
 
 /* ==========================================================================
-   5. Power BI Page Footer / Status Bar
+   5. Power BI Page Footer / Status Bar - Single Horizontal Line
    ========================================================================== */
 .pbi-footer {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   background: var(--pbi-visual-bg);
   border: 1px solid var(--pbi-border);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
-  padding: 4px 14px;
-  height: 40px;
+  padding: 0 12px;
+  height: 26px;
   flex-shrink: 0;
-  gap: 2px;
+  width: 100%;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
 }
 
-.pbi-footer-highlights {
-  display: flex;
+.pbi-footer-line {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 16px;
-  width: 100%;
+  gap: 12px;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  font-size: 9.5px;
+  line-height: 1;
+}
+
+.pbi-footer-insights {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   white-space: nowrap;
   flex-wrap: nowrap;
 }
 
 .pbi-highlight-item {
   display: inline-flex;
-  align-items: baseline;
-  gap: 5px;
-  font-size: 10px;
+  align-items: center;
+  gap: 4px;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .pbi-highlight-label {
@@ -480,18 +493,9 @@ html, body {
 .pbi-highlight-pipe {
   color: var(--pbi-text-subtle);
   font-weight: 300;
-  font-size: 11px;
+  font-size: 10px;
   user-select: none;
-}
-
-.pbi-footer-source {
-  font-size: 8.5px;
-  font-weight: 500;
-  color: var(--pbi-text-subtle);
-  text-align: center;
-  letter-spacing: 0.2px;
-  line-height: 1.2;
-  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
