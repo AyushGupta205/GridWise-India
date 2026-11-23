@@ -2,31 +2,38 @@
    GridWise India - Microsoft Power BI Report Canvas Stylesheet
    Strict 16:9 One-Screen (100vh) Viewport Layout (1920 × 1080)
    Design Language: Native Microsoft Power BI Desktop Executive Report
-   Borders: #D9E2EC | Background: #F1F5F9 | Text: Segoe UI
+   Borders: #E2E8F0 | Background: #F4F6F9 | Text: Segoe UI
    ========================================================================== */
 
 :root {
-  --pbi-canvas-bg: #F1F5F9;
+  /* Microsoft Power BI Enterprise Light Theme */
+  --pbi-canvas-bg: #F4F6F9;
   --pbi-visual-bg: #FFFFFF;
-  --pbi-border: #D9E2EC;
+  --pbi-border: #E2E8F0;
   --pbi-border-hover: #CBD5E1;
+  --pbi-border-subtle: #F1F5F9;
+  
+  /* Typography Hierarchy */
   --pbi-text-title: #0F172A;
   --pbi-text-body: #1E293B;
+  --pbi-text-secondary: #475569;
   --pbi-text-muted: #64748B;
   --pbi-text-subtle: #94A3B8;
   
-  /* Strict Power BI Palette */
-  --pbi-navy: #1A365D;
+  /* Power BI Enterprise Palette */
+  --pbi-navy: #0F2A4A;
   --pbi-blue: #0284C7;
-  --pbi-green: #10B981;
+  --pbi-green: #0D9488;
   --pbi-amber: #D97706;
+  --pbi-yellow: #EAB308;
   --pbi-teal: #0D9488;
-  --pbi-purple: #7C3AED;
-  --pbi-slate: #475569;
-  --pbi-red: #EF4444;
+  --pbi-purple: #6366F1;
+  --pbi-slate: #334155;
+  --pbi-red: #E11D48;
   
   --pbi-radius: 4px;
-  --pbi-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  --pbi-shadow: 0 1px 3px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --pbi-shadow-hover: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
 }
 
 * {
@@ -56,7 +63,7 @@ html, body {
 }
 
 /* ==========================================================================
-   1. Power BI Report Header Bar
+   1. Power BI Report Header Bar & Enterprise Branding
    ========================================================================== */
 .pbi-header {
   display: flex;
@@ -66,7 +73,7 @@ html, body {
   border: 1px solid var(--pbi-border);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
-  padding: 5px 12px;
+  padding: 5px 14px;
   height: 44px;
   flex-shrink: 0;
 }
@@ -74,21 +81,25 @@ html, body {
 .pbi-header-left {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
-.pbi-app-icon {
-  width: 24px;
-  height: 24px;
-  background: #F2C811; /* Power BI Yellow */
-  border-radius: 3px;
+.gw-logo-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
-  font-weight: 900;
-  color: #111827;
-  box-shadow: 0 1px 2px rgba(0,0,0,0.12);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+  background: var(--pbi-navy);
+  flex-shrink: 0;
+}
+
+.gw-logo-svg {
+  width: 28px;
+  height: 28px;
+  display: block;
 }
 
 .pbi-title-block {
@@ -97,11 +108,36 @@ html, body {
 }
 
 .pbi-report-title {
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 700;
   color: var(--pbi-text-title);
   letter-spacing: -0.2px;
   line-height: 1.2;
+  display: flex;
+  align-items: center;
+}
+
+.brand-gw {
+  font-weight: 800;
+  color: var(--pbi-navy);
+  letter-spacing: -0.3px;
+}
+
+.brand-in {
+  font-weight: 700;
+  color: var(--pbi-green);
+  letter-spacing: -0.2px;
+}
+
+.title-sep {
+  color: var(--pbi-text-subtle);
+  font-weight: 300;
+  margin: 0 6px;
+}
+
+.title-text {
+  font-weight: 600;
+  color: var(--pbi-text-body);
 }
 
 .pbi-report-subtitle {
@@ -116,21 +152,11 @@ html, body {
   gap: 8px;
 }
 
-.pbi-badge {
-  font-size: 9.5px;
-  font-weight: 600;
-  padding: 3px 8px;
-  border-radius: 3px;
-  background: #F8FAFC;
-  color: var(--pbi-text-muted);
-  border: 1px solid var(--pbi-border);
-}
-
 .pbi-btn {
   font-family: inherit;
   font-size: 11px;
   font-weight: 600;
-  padding: 4px 9px;
+  padding: 4px 10px;
   border-radius: var(--pbi-radius);
   border: 1px solid var(--pbi-border);
   background: #FFFFFF;
@@ -154,7 +180,7 @@ html, body {
 }
 
 .pbi-btn-primary:hover {
-  background: #102A45;
+  background: #1A365D;
 }
 
 /* ==========================================================================
@@ -186,9 +212,9 @@ html, body {
 }
 
 .slicer-label {
-  font-size: 10px;
-  font-weight: 600;
-  color: var(--pbi-text-muted);
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--pbi-navy);
   text-transform: uppercase;
   letter-spacing: 0.3px;
 }
@@ -206,11 +232,16 @@ html, body {
   color: var(--pbi-text-body);
   outline: none;
   cursor: pointer;
+  transition: border-color 0.15s ease;
 }
 
 .slicer-dropdown:focus {
   border-color: var(--pbi-blue);
   box-shadow: 0 0 0 1px var(--pbi-blue);
+}
+
+.slicer-dropdown:hover {
+  border-color: var(--pbi-border-hover);
 }
 
 .slicer-indicators {
@@ -222,11 +253,11 @@ html, body {
 .slicer-badge {
   font-size: 9.5px;
   font-weight: 600;
-  background: #EFF6FF;
-  color: #1E40AF;
-  padding: 2px 6px;
+  background: #F0F9FF;
+  color: #0369A1;
+  padding: 2px 7px;
   border-radius: 3px;
-  border: 1px solid #BFDBFE;
+  border: 1px solid #BAE6FD;
 }
 
 /* ==========================================================================
@@ -243,6 +274,7 @@ html, body {
 .pbi-card {
   background: var(--pbi-visual-bg);
   border: 1px solid var(--pbi-border);
+  border-left: 3.5px solid var(--pbi-blue);
   border-radius: var(--pbi-radius);
   box-shadow: var(--pbi-shadow);
   padding: 6px 12px;
@@ -250,13 +282,24 @@ html, body {
   flex-direction: column;
   justify-content: space-between;
   position: relative;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pbi-card:nth-child(1) { border-left-color: var(--pbi-blue); }
+.pbi-card:nth-child(2) { border-left-color: var(--pbi-green); }
+.pbi-card:nth-child(3) { border-left-color: var(--pbi-amber); }
+.pbi-card:nth-child(4) { border-left-color: var(--pbi-navy); }
+
+.pbi-card:hover {
+  border-color: var(--pbi-border-hover);
+  box-shadow: var(--pbi-shadow-hover);
 }
 
 .pbi-card-category {
   font-size: 9.5px;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--pbi-text-muted);
+  color: var(--pbi-text-secondary);
   letter-spacing: 0.3px;
   display: flex;
   justify-content: space-between;
@@ -266,10 +309,11 @@ html, body {
 .pbi-card-tag {
   font-size: 8.5px;
   font-weight: 600;
-  padding: 1px 4px;
+  padding: 1px 5px;
   border-radius: 2px;
-  background: #F1F5F9;
+  background: #F8FAFC;
   color: var(--pbi-text-muted);
+  border: 1px solid var(--pbi-border);
 }
 
 .pbi-card-callout {
@@ -279,7 +323,7 @@ html, body {
 }
 
 .pbi-card-value {
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.5px;
   line-height: 1.1;
@@ -334,22 +378,29 @@ html, body {
   flex-direction: column;
   min-height: 0;
   overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pbi-visual-container:hover {
+  border-color: var(--pbi-border-hover);
+  box-shadow: var(--pbi-shadow-hover);
 }
 
 .pbi-visual-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 5px 10px;
-  border-bottom: 1px solid #F1F5F9;
+  padding: 5px 12px;
+  border-bottom: 1px solid var(--pbi-border-subtle);
   height: 27px;
   flex-shrink: 0;
+  background: #FFFFFF;
 }
 
 .pbi-visual-title {
   font-size: 11px;
   font-weight: 700;
-  color: var(--pbi-text-title);
+  color: var(--pbi-navy);
   letter-spacing: -0.1px;
 }
 
@@ -365,12 +416,12 @@ html, body {
   cursor: pointer;
   padding: 1px 4px;
   border-radius: 2px;
-  transition: color 0.15s ease;
+  transition: color 0.15s ease, background 0.15s ease;
 }
 
 .pbi-tool-btn:hover {
-  color: var(--pbi-text-body);
-  background: #F1F5F9;
+  color: var(--pbi-navy);
+  background: var(--pbi-border-subtle);
 }
 
 .pbi-visual-body {

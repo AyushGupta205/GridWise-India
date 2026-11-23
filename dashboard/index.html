@@ -5,17 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GridWise India – Energy Performance Dashboard</title>
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F2A4A'/%3E%3Cpath d='M7 16H25M16 7V25M9.5 9.5L22.5 22.5M22.5 9.5L9.5 22.5' stroke='%231E3A8A' stroke-width='1.2' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='16' r='1.8' fill='%230284C7'/%3E%3Ccircle cx='25' cy='16' r='1.8' fill='%230284C7'/%3E%3Ccircle cx='16' cy='7' r='1.8' fill='%230284C7'/%3E%3Ccircle cx='16' cy='25' r='1.8' fill='%230284C7'/%3E%3Cpath d='M17.5 9L11.5 17H16.5L14.5 23L20.5 15H15.5L17.5 9Z' fill='%23F59E0B' stroke='%230F2A4A' stroke-width='0.8' stroke-linejoin='round'/%3E%3C/svg%3E">
 </head>
 <body>
   <div class="report-canvas">
 
-    <!-- 1. POWER BI REPORT HEADER -->
+    <!-- 1. POWER BI REPORT HEADER & BRANDING -->
     <header class="pbi-header">
       <div class="pbi-header-left">
-        <div class="pbi-app-icon" title="Microsoft Power BI Desktop Report">📊</div>
+        <div class="gw-logo-badge" title="GridWise India Energy Analytics">
+          <svg class="gw-logo-svg" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GridWise India Logo">
+            <rect width="32" height="32" rx="6" fill="#0F2A4A"/>
+            <path d="M7 16H25M16 7V25M9.5 9.5L22.5 22.5M22.5 9.5L9.5 22.5" stroke="#1E3A8A" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="7" cy="16" r="1.8" fill="#0284C7"/>
+            <circle cx="25" cy="16" r="1.8" fill="#0284C7"/>
+            <circle cx="16" cy="7" r="1.8" fill="#0284C7"/>
+            <circle cx="16" cy="25" r="1.8" fill="#0284C7"/>
+            <path d="M17.5 9L11.5 17H16.5L14.5 23L20.5 15H15.5L17.5 9Z" fill="#F59E0B" stroke="#0F2A4A" stroke-width="0.8" stroke-linejoin="round"/>
+          </svg>
+        </div>
         <div class="pbi-title-block">
-          <h1 class="pbi-report-title">GridWise India – Energy Performance Dashboard</h1>
+          <h1 class="pbi-report-title">
+            <span class="brand-gw">GridWise</span> <span class="brand-in">India</span> <span class="title-sep">–</span> <span class="title-text">Energy Performance Dashboard</span>
+          </h1>
           <p class="pbi-report-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA</p>
         </div>
       </div>

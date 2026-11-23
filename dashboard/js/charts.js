@@ -12,19 +12,20 @@ const ChartsEngine = (function () {
   let chart5 = null; // Supply-Demand Deficit Gap (%)
   let chart6 = null; // Actual Demand vs ML Forecast
 
-  // Strict Power BI Palette
+  // Strict Power BI Enterprise Palette
   const PBI = {
-    navy: '#1A365D',
+    navy: '#0F2A4A',
     blue: '#0284C7',
-    green: '#10B981',
+    green: '#0D9488',
     amber: '#D97706',
-    hydro: '#0D9488',
-    purple: '#7C3AED',
-    slate: '#475569',
+    yellow: '#EAB308',
+    hydro: '#0284C7',
+    purple: '#6366F1',
+    slate: '#334155',
     slateLight: '#94A3B8',
-    red: '#EF4444',
-    border: '#D9E2EC',
-    gridLine: '#E2E8F0',
+    red: '#E11D48',
+    border: '#E2E8F0',
+    gridLine: '#F1F5F9',
     font: '"Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif'
   };
 
@@ -160,7 +161,7 @@ const ChartsEngine = (function () {
       { name: 'Thermal (Coal)', value: Math.round(thermalCoal), itemStyle: { color: PBI.slate } },
       { name: 'Gas & Diesel', value: Math.round(thermalGas), itemStyle: { color: PBI.slateLight } },
       { name: 'Large Hydro', value: Math.round(hydro), itemStyle: { color: PBI.hydro } },
-      { name: 'Solar PV', value: Math.round(solar), itemStyle: { color: PBI.amber } },
+      { name: 'Solar PV', value: Math.round(solar), itemStyle: { color: PBI.yellow } },
       { name: 'Wind', value: Math.round(wind), itemStyle: { color: PBI.green } },
       { name: 'Nuclear', value: Math.round(nuclear), itemStyle: { color: PBI.purple } }
     ];
