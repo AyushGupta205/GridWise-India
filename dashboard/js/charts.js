@@ -288,6 +288,8 @@ const ChartsEngine = (function () {
       hydroGW.push(Math.round(hydro * 10) / 10);
     });
 
+    const totalGW = years.map((_, i) => Math.round((convGW[i] + hydroGW[i] + resGW[i]) * 10) / 10);
+
     const option = {
       tooltip: {
         trigger: 'axis',
@@ -296,6 +298,8 @@ const ChartsEngine = (function () {
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 8,
         textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">FY: ${params[0].axisValue}</div>`;
@@ -320,17 +324,28 @@ const ChartsEngine = (function () {
         itemHeight: 7,
         textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
       },
-      grid: { top: 24, right: 12, bottom: 20, left: 38 },
+      grid: { top: 26, right: 14, bottom: 20, left: 48 },
       xAxis: {
         type: 'category',
         data: years,
         axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font }
+        axisLabel: { color: PBI.navy, fontSize: 9, fontWeight: '600', fontFamily: PBI.font }
       },
       yAxis: {
         type: 'value',
+        min: 0,
+        max: 500,
+        interval: 100,
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val} GW` }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: {
+          color: PBI.navy,
+          fontSize: 9.5,
+          fontWeight: '600',
+          fontFamily: PBI.font,
+          formatter: val => `${val} GW`
+        }
       },
       series: [
         {
@@ -339,7 +354,7 @@ const ChartsEngine = (function () {
           stack: 'cap',
           barMaxWidth: 22,
           itemStyle: {
-            color: '#475569'
+            color: '#334155'
           },
           data: convGW
         },
@@ -360,7 +375,17 @@ const ChartsEngine = (function () {
             color: '#0D9488',
             borderRadius: [3, 3, 0, 0]
           },
-          data: resGW
+          data: resGW,
+          label: {
+            show: true,
+            position: 'top',
+            distance: 4,
+            formatter: params => `${totalGW[params.dataIndex]}`,
+            fontSize: 8.5,
+            fontWeight: '700',
+            fontFamily: PBI.font,
+            color: PBI.navy
+          }
         }
       ]
     };
