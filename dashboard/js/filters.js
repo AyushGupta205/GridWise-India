@@ -185,7 +185,7 @@ const FiltersManager = (function () {
       document.getElementById('kpi_val_states').textContent = state.state;
       document.getElementById('kpi_sub_states').textContent = match 
         ? `Region: ${match.region} | ${match.mean_daily_mu.toFixed(1)} MU/day` 
-        : 'Selected Jurisdiction';
+        : 'Selected State';
     }
   }
 
@@ -202,7 +202,7 @@ const FiltersManager = (function () {
       const sup = dataset.state_supply.find(s => s.state === state.state && s.fiscal_year === (state.fiscalYear !== 'ALL' ? state.fiscalYear : '2023-24'));
       ticker.innerHTML = `
         <span class="pbi-highlight-item pbi-insight-item">
-          <span class="pbi-highlight-label">Selected Jurisdiction:</span>
+          <span class="pbi-highlight-label">Selected State:</span>
           <span class="pbi-highlight-val">${state.state} (${st ? st.region : 'Region'})</span>
         </span>
         <span class="pbi-highlight-pipe">|</span>
