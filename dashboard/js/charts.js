@@ -500,7 +500,10 @@ const ChartsEngine = (function () {
       const match = yrRecords.find(r => r.state === filters.state);
       if (match) yrRecords = [match];
     } else {
-      yrRecords = yrRecords.sort((a, b) => b.energy_deficit_pct - a.energy_deficit_pct).slice(0, 10).reverse();
+      yrRecords = yrRecords
+        .sort((a, b) => (b.energy_deficit_pct - a.energy_deficit_pct) || (b.energy_deficit_mu - a.energy_deficit_mu))
+        .slice(0, 10)
+        .reverse();
     }
 
     const states = yrRecords.map(r => r.state);
