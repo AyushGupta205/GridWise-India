@@ -76,6 +76,8 @@ const ChartsEngine = (function () {
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 8,
         textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Period: ${params[0].axisValue}</div>`;
@@ -112,26 +114,37 @@ const ChartsEngine = (function () {
         {
           name: 'Gross Generation (BU)',
           type: 'line',
-          smooth: true,
+          smooth: 0.35,
           showSymbol: false,
-          lineStyle: { width: 2.2, color: PBI.blue },
-          areaStyle: { opacity: 0.10, color: PBI.blue },
+          lineStyle: { width: 2.4, color: PBI.blue },
+          areaStyle: {
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+              { offset: 0, color: 'rgba(2, 132, 199, 0.25)' },
+              { offset: 1, color: 'rgba(2, 132, 199, 0.01)' }
+            ])
+          },
           data: grossBU
         },
         {
           name: 'Renewable RES (BU)',
           type: 'line',
-          smooth: true,
+          smooth: 0.35,
           showSymbol: false,
-          lineStyle: { width: 1.8, color: PBI.green },
+          lineStyle: { width: 2.0, color: PBI.green },
+          areaStyle: {
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+              { offset: 0, color: 'rgba(13, 148, 136, 0.18)' },
+              { offset: 1, color: 'rgba(13, 148, 136, 0.01)' }
+            ])
+          },
           data: resBU
         },
         {
           name: 'Large Hydro (BU)',
           type: 'line',
-          smooth: true,
+          smooth: 0.35,
           showSymbol: false,
-          lineStyle: { width: 1.4, color: PBI.hydro, type: 'dashed' },
+          lineStyle: { width: 1.6, color: '#0369A1', type: 'dashed' },
           data: hydroBU
         }
       ]
@@ -166,13 +179,35 @@ const ChartsEngine = (function () {
       { name: 'Nuclear', value: Math.round(nuclear), itemStyle: { color: PBI.purple } }
     ];
 
+    const totalBU = (total / 1000.0).toFixed(1);
+
     const option = {
+      title: {
+        text: `${Math.round(total / 1000).toLocaleString()} BU`,
+        subtext: filters.fiscalYear !== 'ALL' ? `FY ${filters.fiscalYear}` : 'Cumulative',
+        left: '34%',
+        top: '40%',
+        textAlign: 'center',
+        textStyle: {
+          fontSize: 13,
+          fontWeight: '700',
+          color: PBI.navy,
+          fontFamily: PBI.font
+        },
+        subtextStyle: {
+          fontSize: 8.5,
+          color: PBI.slateLight,
+          fontFamily: PBI.font
+        }
+      },
       tooltip: {
         trigger: 'item',
         backgroundColor: '#FFFFFF',
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 8,
         textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => `
           <div style="font-weight:700; margin-bottom:3px;">${params.name}</div>
@@ -200,22 +235,21 @@ const ChartsEngine = (function () {
         {
           name: 'Generation Mix',
           type: 'pie',
-          radius: ['45%', '72%'],
+          radius: ['48%', '74%'],
           center: ['34%', '50%'],
           avoidLabelOverlap: false,
+          padAngle: 1.5,
           itemStyle: {
-            borderRadius: 2,
+            borderRadius: 4,
             borderColor: '#FFFFFF',
-            borderWidth: 1.5
+            borderWidth: 2
           },
           label: { show: false },
           emphasis: {
+            scale: true,
+            scaleSize: 5,
             label: {
-              show: true,
-              fontSize: 10.5,
-              fontWeight: 'bold',
-              fontFamily: PBI.font,
-              formatter: '{b}\n{d}%'
+              show: false
             }
           },
           data: pieData
@@ -303,22 +337,29 @@ const ChartsEngine = (function () {
           name: 'Thermal & Nuclear',
           type: 'bar',
           stack: 'cap',
-          barMaxWidth: 20,
-          color: PBI.slate,
+          barMaxWidth: 22,
+          itemStyle: {
+            color: '#475569'
+          },
           data: convGW
         },
         {
           name: 'Large Hydro',
           type: 'bar',
           stack: 'cap',
-          color: PBI.hydro,
+          itemStyle: {
+            color: '#0284C7'
+          },
           data: hydroGW
         },
         {
           name: 'Renewable (RES)',
           type: 'bar',
           stack: 'cap',
-          color: PBI.green,
+          itemStyle: {
+            color: '#0D9488',
+            borderRadius: [3, 3, 0, 0]
+          },
           data: resGW
         }
       ]
@@ -381,8 +422,16 @@ const ChartsEngine = (function () {
             return {
               value: Math.round(val * 10) / 10,
               itemStyle: {
-                color: isSelected ? PBI.amber : PBI.blue,
-                borderRadius: [0, 2, 2, 0]
+                color: isSelected
+                  ? new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+                      { offset: 0, color: '#D97706' },
+                      { offset: 1, color: '#FBBF24' }
+                    ])
+                  : new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+                      { offset: 0, color: '#0284C7' },
+                      { offset: 1, color: '#38BDF8' }
+                    ]),
+                borderRadius: [0, 4, 4, 0]
               }
             };
           }),
@@ -391,8 +440,9 @@ const ChartsEngine = (function () {
             position: 'right',
             formatter: '{c}',
             fontSize: 8.5,
+            fontWeight: '600',
             fontFamily: PBI.font,
-            color: PBI.slate
+            color: PBI.navy
           }
         }
       ]
@@ -463,20 +513,40 @@ const ChartsEngine = (function () {
           name: 'Energy Deficit (%)',
           type: 'bar',
           barMaxWidth: 13,
-          data: deficitPcts.map(val => ({
-            value: Number(val.toFixed(2)),
-            itemStyle: {
-              color: val > 1.5 ? PBI.red : (val > 0.6 ? PBI.amber : PBI.hydro),
-              borderRadius: [0, 2, 2, 0]
+          data: deficitPcts.map(val => {
+            let grad;
+            if (val > 1.5) {
+              grad = new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+                { offset: 0, color: '#EF4444' },
+                { offset: 1, color: '#F87171' }
+              ]);
+            } else if (val > 0.6) {
+              grad = new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+                { offset: 0, color: '#F59E0B' },
+                { offset: 1, color: '#FCD34D' }
+              ]);
+            } else {
+              grad = new echarts.graphic.LinearGradient(0, 0, 1, 0, [
+                { offset: 0, color: '#0D9488' },
+                { offset: 1, color: '#2DD4BF' }
+              ]);
             }
-          })),
+            return {
+              value: Number(val.toFixed(2)),
+              itemStyle: {
+                color: grad,
+                borderRadius: [0, 4, 4, 0]
+              }
+            };
+          }),
           label: {
             show: true,
             position: 'right',
             formatter: '{c}%',
             fontSize: 8.5,
+            fontWeight: '600',
             fontFamily: PBI.font,
-            color: PBI.slate
+            color: PBI.navy
           }
         }
       ]
@@ -496,6 +566,9 @@ const ChartsEngine = (function () {
     const ridgeForecast = fRecords.map(r => r.ridge_forecast);
     const naive = fRecords.map(r => r.naive_baseline);
 
+    const ciLower = fRecords.map(r => r.ci_lower);
+    const ciDiff = fRecords.map(r => Math.round((r.ci_upper - r.ci_lower) * 10) / 10);
+
     const option = {
       tooltip: {
         trigger: 'axis',
@@ -503,10 +576,13 @@ const ChartsEngine = (function () {
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 8,
         textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Date: ${params[0].axisValue}</div>`;
           params.forEach(p => {
+            if (p.seriesName === 'CI Base' || p.seriesName === '95% Confidence Band') return;
             str += `<div style="display:flex; justify-content:space-between; gap:12px; line-height:1.4;">
                       <span><span style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${p.color};margin-right:5px;"></span>${p.seriesName}</span>
                       <strong>${Math.round(p.value).toLocaleString()} MU</strong>
@@ -537,31 +613,48 @@ const ChartsEngine = (function () {
       },
       series: [
         {
+          name: 'CI Base',
+          type: 'line',
+          data: ciLower,
+          lineStyle: { opacity: 0 },
+          stack: 'ci-band',
+          symbol: 'none'
+        },
+        {
+          name: '95% Confidence Band',
+          type: 'line',
+          data: ciDiff,
+          lineStyle: { opacity: 0 },
+          areaStyle: { color: 'rgba(2, 132, 199, 0.10)' },
+          stack: 'ci-band',
+          symbol: 'none'
+        },
+        {
           name: 'Actual Demand',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 2.0, color: PBI.navy },
+          lineStyle: { width: 2.2, color: PBI.navy },
           data: actual
         },
         {
           name: 'Random Forest (MAPE: 3.4%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.8, color: PBI.green, type: 'dashed' },
+          lineStyle: { width: 2.0, color: PBI.blue },
           data: rfForecast
         },
         {
           name: 'Ridge (MAPE: 3.5%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.2, color: PBI.blue, type: 'dotted' },
+          lineStyle: { width: 1.5, color: PBI.green, type: 'dashed' },
           data: ridgeForecast
         },
         {
           name: 'Naive (MAPE: 3.2%)',
           type: 'line',
           showSymbol: false,
-          lineStyle: { width: 1.0, color: PBI.slateLight, type: 'dashed' },
+          lineStyle: { width: 1.2, color: PBI.slateLight, type: 'dotted' },
           data: naive
         }
       ]

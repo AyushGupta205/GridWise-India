@@ -14,20 +14,38 @@
     <header class="pbi-header">
       <div class="pbi-header-left">
         <div class="gw-logo-badge" title="GridWise India Energy Analytics">
-          <svg class="gw-logo-svg" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GridWise India Logo">
-            <rect width="32" height="32" rx="6" fill="#0F2A4A"/>
-            <path d="M7 16H25M16 7V25M9.5 9.5L22.5 22.5M22.5 9.5L9.5 22.5" stroke="#1E3A8A" stroke-width="1.2" stroke-linecap="round"/>
-            <circle cx="7" cy="16" r="1.8" fill="#0284C7"/>
-            <circle cx="25" cy="16" r="1.8" fill="#0284C7"/>
-            <circle cx="16" cy="7" r="1.8" fill="#0284C7"/>
-            <circle cx="16" cy="25" r="1.8" fill="#0284C7"/>
-            <path d="M17.5 9L11.5 17H16.5L14.5 23L20.5 15H15.5L17.5 9Z" fill="#F59E0B" stroke="#0F2A4A" stroke-width="0.8" stroke-linejoin="round"/>
+          <svg class="gw-logo-svg" width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GridWise India Logo">
+            <defs>
+              <linearGradient id="gwLogoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0F2A4A"/>
+                <stop offset="100%" stop-color="#1E3A8A"/>
+              </linearGradient>
+              <linearGradient id="boltGrad" x1="12" y1="8" x2="20" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FDE047"/>
+                <stop offset="50%" stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#D97706"/>
+              </linearGradient>
+            </defs>
+            <rect width="32" height="32" rx="7" fill="url(#gwLogoGrad)" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.5"/>
+            <!-- Synchronous Transmission Grid Topology -->
+            <path d="M6 16H26M16 6V26M9 9L23 23M23 9L9 23" stroke="#38BDF8" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.35"/>
+            <!-- Regional Interconnect Substation Nodes -->
+            <circle cx="6" cy="16" r="2" fill="#38BDF8"/>
+            <circle cx="26" cy="16" r="2" fill="#38BDF8"/>
+            <circle cx="16" cy="6" r="2" fill="#38BDF8"/>
+            <circle cx="16" cy="26" r="2" fill="#38BDF8"/>
+            <circle cx="16" cy="16" r="4.5" fill="#0F2A4A" stroke="#F59E0B" stroke-width="1"/>
+            <!-- Dynamic Electric Surge Vector -->
+            <path d="M17.5 9L11.5 17H16.5L14.5 23L20.5 15H15.5L17.5 9Z" fill="url(#boltGrad)"/>
           </svg>
         </div>
         <div class="pbi-title-block">
-          <h1 class="pbi-report-title">
-            <span class="brand-gw">GridWise</span> <span class="brand-in">India</span> <span class="title-sep">–</span> <span class="title-text">Energy Performance Dashboard</span>
-          </h1>
+          <div class="pbi-title-row">
+            <h1 class="pbi-report-title">
+              <span class="brand-gw">GridWise</span> <span class="brand-in">India</span> <span class="title-sep">–</span> <span class="title-text">Energy Performance Dashboard</span>
+            </h1>
+            <span class="pbi-live-badge"><span class="live-dot"></span>NATIONAL GRID ACTIVE</span>
+          </div>
           <p class="pbi-report-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA</p>
         </div>
       </div>
@@ -45,15 +63,15 @@
     <nav class="pbi-slicer-bar">
       <div class="slicer-group">
         <div class="slicer-item">
-          <span class="slicer-label">Financial Year</span>
+          <span class="slicer-label">📅 Financial Year</span>
           <select id="select_fiscal_year" class="slicer-dropdown"></select>
         </div>
         <div class="slicer-item">
-          <span class="slicer-label">State / UT</span>
+          <span class="slicer-label">📍 State / UT</span>
           <select id="select_state" class="slicer-dropdown"></select>
         </div>
         <div class="slicer-item">
-          <span class="slicer-label">Fuel Source</span>
+          <span class="slicer-label">⚡ Fuel Source</span>
           <select id="select_fuel_source" class="slicer-dropdown"></select>
         </div>
       </div>
@@ -63,9 +81,9 @@
     <!-- 3. POWER BI KPI CARD ROW (4 CARDS) -->
     <section class="pbi-kpi-row">
       <!-- KPI 1: Total Generation -->
-      <div class="pbi-card">
+      <div class="pbi-card pbi-card-blue">
         <div class="pbi-card-category">
-          <span>Total Electricity Generation</span>
+          <span class="pbi-cat-title"><span class="kpi-icon">⚡</span> Total Generation</span>
           <span class="pbi-card-tag">FY 2023-24</span>
         </div>
         <div class="pbi-card-callout">
@@ -78,9 +96,9 @@
       </div>
 
       <!-- KPI 2: Renewable Share -->
-      <div class="pbi-card">
+      <div class="pbi-card pbi-card-green">
         <div class="pbi-card-category">
-          <span>Renewable Energy Share</span>
+          <span class="pbi-cat-title"><span class="kpi-icon">🌱</span> Renewable Share</span>
           <span class="pbi-card-tag">Clean Power</span>
         </div>
         <div class="pbi-card-callout">
@@ -93,9 +111,9 @@
       </div>
 
       <!-- KPI 3: Installed Capacity -->
-      <div class="pbi-card">
+      <div class="pbi-card pbi-card-amber">
         <div class="pbi-card-category">
-          <span>Total Installed Capacity</span>
+          <span class="pbi-cat-title"><span class="kpi-icon">🏭</span> Total Capacity</span>
           <span class="pbi-card-tag">March 2024</span>
         </div>
         <div class="pbi-card-callout">
@@ -108,9 +126,9 @@
       </div>
 
       <!-- KPI 4: States Covered -->
-      <div class="pbi-card">
+      <div class="pbi-card pbi-card-navy">
         <div class="pbi-card-category">
-          <span>States & Union Territories</span>
+          <span class="pbi-cat-title"><span class="kpi-icon">🗺️</span> Jurisdictions</span>
           <span class="pbi-card-tag">National</span>
         </div>
         <div class="pbi-card-callout">
