@@ -7,9 +7,9 @@
 
 :root {
   /* Microsoft Power BI Enterprise Light Theme */
-  --pbi-canvas-bg: #EEF2F6;
+  --pbi-canvas-bg: #F1F5F9;
   --pbi-visual-bg: #FFFFFF;
-  --pbi-border: #E2E8F0;
+  --pbi-border: #DDE3EA;
   --pbi-border-hover: #CBD5E1;
   --pbi-border-subtle: #F1F5F9;
   
