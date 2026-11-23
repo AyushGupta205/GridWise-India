@@ -90,7 +90,9 @@ const FiltersManager = (function () {
       triggerUpdate();
     });
 
-    btnExport.addEventListener('click', exportFilteredDataCSV);
+    if (btnExport) {
+      btnExport.addEventListener('click', exportFilteredDataCSV);
+    }
   }
 
   function triggerUpdate() {
