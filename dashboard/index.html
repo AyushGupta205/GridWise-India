@@ -15,12 +15,11 @@
       <div class="pbi-header-left">
         <div class="pbi-app-icon" title="Microsoft Power BI Desktop Report">📊</div>
         <div class="pbi-title-block">
-          <h1 class="pbi-report-title">GridWise India – Energy Performance Dashboard</h1>
-          <p class="pbi-report-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA & POSOCO (GRID-INDIA)</p>
+          <h1 class="pbi-report-title">GRIDWISE INDIA – Energy Performance Dashboard</h1>
+          <p class="pbi-report-subtitle">Electricity Consumption, Demand Forecasting & Energy Performance Analytics | CEA & POSOCO</p>
         </div>
       </div>
       <div class="pbi-header-right">
-        <span class="pbi-badge">Official Power Sector Intelligence</span>
         <button id="btn_export_csv" class="pbi-btn" title="Export Filtered Visual Data to CSV">
           <span>📥 Export Data</span>
         </button>
@@ -49,27 +48,27 @@
       <div class="slicer-indicators" id="active_filter_badges"></div>
     </nav>
 
-    <!-- 3. POWER BI KPI CARD ROW -->
+    <!-- 3. POWER BI KPI CARD ROW (4 CARDS) -->
     <section class="pbi-kpi-row">
       <!-- KPI 1: Total Generation -->
       <div class="pbi-card">
         <div class="pbi-card-category">
           <span>Total Electricity Generation</span>
-          <span class="pbi-card-tag">FY24 Gross</span>
+          <span class="pbi-card-tag">FY 2023-24</span>
         </div>
         <div class="pbi-card-callout">
           <span class="pbi-card-value c-blue" id="kpi_val_gen">1,739.09</span>
           <span class="pbi-card-unit" id="kpi_unit_gen">BU</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_gen">
-          <span class="trend-pos">+7.58% YoY</span> vs FY 2022-23 (CEA Benchmark)
+          <span class="trend-pos">+7.58% YoY Growth</span>
         </div>
       </div>
 
       <!-- KPI 2: Renewable Share -->
       <div class="pbi-card">
         <div class="pbi-card-category">
-          <span>Renewable Energy Share (RES)</span>
+          <span>Renewable Energy Share</span>
           <span class="pbi-card-tag">Clean Power</span>
         </div>
         <div class="pbi-card-callout">
@@ -77,7 +76,7 @@
           <span class="pbi-card-unit">RES</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_res">
-          <strong>20.9% Clean Generation</strong> (incl. 7.7% Large Hydro)
+          <strong>20.9% Clean Generation</strong> (incl. Large Hydro)
         </div>
       </div>
 
@@ -92,7 +91,7 @@
           <span class="pbi-card-unit" id="kpi_unit_cap">GW</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_cap">
-          Clean Cap: 43.3% (RES 32.7% + Hydro 10.6%) | FY 2023-24
+          43.3% Clean Capacity
         </div>
       </div>
 
@@ -107,17 +106,17 @@
           <span class="pbi-card-unit">States & UTs</span>
         </div>
         <div class="pbi-card-subtext" id="kpi_sub_states">
-          5 Regional Grids | 100% Electrification Monitored
+          5 Regional Grids
         </div>
       </div>
     </section>
 
     <!-- 4. POWER BI VISUAL CONTAINERS (3 COLUMNS × 2 ROWS) -->
     <main class="pbi-visual-grid">
-      <!-- Visual 1: Monthly Generation Trends -->
+      <!-- Visual 1: Monthly Generation Trend (BU) -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">Monthly Electricity Generation Trend (BU)</span>
+          <span class="pbi-visual-title">Monthly Generation Trend (BU)</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -130,7 +129,7 @@
       <!-- Visual 2: Fuel-Wise Generation Mix -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">Fuel-Wise Generation Mix (Coal, Hydro, Solar, Wind, Gas, Nuclear)</span>
+          <span class="pbi-visual-title">Fuel-Wise Generation Mix</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -140,10 +139,10 @@
         <div class="pbi-visual-body" id="chart2_fuel_mix"></div>
       </div>
 
-      <!-- Visual 3: Installed Generation Capacity Trajectory -->
+      <!-- Visual 3: Installed Capacity Mix (GW) -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">Clean / Renewable vs Conventional Capacity Trajectory (GW)</span>
+          <span class="pbi-visual-title">Installed Capacity Mix (GW)</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -153,10 +152,10 @@
         <div class="pbi-visual-body" id="chart3_capacity_traj"></div>
       </div>
 
-      <!-- Visual 4: Top Electricity-Consuming States -->
+      <!-- Visual 4: Top 10 States by Consumption (MU/day) -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">Top Indian States by Electricity Consumption (Daily Avg MU)</span>
+          <span class="pbi-visual-title">Top 10 States by Consumption (MU/day)</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -166,10 +165,10 @@
         <div class="pbi-visual-body" id="chart4_top_states"></div>
       </div>
 
-      <!-- Visual 5: State-Wise Supply-Demand Gap -->
+      <!-- Visual 5: State-Wise Energy Deficit (%) -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">State-Wise Power Supply Deficit Gap (%) & Peak Severity</span>
+          <span class="pbi-visual-title">State-Wise Energy Deficit (%)</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -179,10 +178,10 @@
         <div class="pbi-visual-body" id="chart5_supply_gap"></div>
       </div>
 
-      <!-- Visual 6: Actual Demand vs ML Forecast -->
+      <!-- Visual 6: Actual vs Forecast Demand (MU) -->
       <div class="pbi-visual-container">
         <div class="pbi-visual-header">
-          <span class="pbi-visual-title">Actual Demand vs Machine Learning Forecast (Out-of-Sample Holdout)</span>
+          <span class="pbi-visual-title">Actual vs Forecast Demand (MU)</span>
           <div class="pbi-visual-tools">
             <span class="pbi-tool-btn" title="Filter indicator">⛿</span>
             <span class="pbi-tool-btn" title="Focus mode">⤢</span>
@@ -199,14 +198,12 @@
         <span class="pbi-tab">📄 Page 1 of 1: Energy Performance</span>
       </div>
       <div class="pbi-footer-insights" id="executive_insight_text">
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consuming:</strong> Maharashtra (431.8 MU/d, 14.2% of national total)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Generation:</strong> 20.9% in FY24 (RES 13.2% + Large Hydro 7.7%)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Capacity:</strong> 43.3% of installed mix (RES 32.7% + Hydro 10.6%)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Grid Reliability:</strong> National Deficit reduced to 0.3% in FY24 from 0.6% in FY19</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>ML Forecasting:</strong> Random Forest RMSE 186.2 MU (49.4% tail variance reduction vs Naive 201.6 MU)</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consumption:</strong> Maharashtra – 431.8 MU/day</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Generation Growth:</strong> +7.58% YoY</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Forecast Performance:</strong> Random Forest RMSE – 186.2 MU</span>
       </div>
       <div class="pbi-footer-right">
-        <span>Sources: CEA & POSOCO (GRID-INDIA) | Reporting Period: FY 2018-19 to FY 2023-24</span>
+        <span>Sources: CEA & POSOCO | Reporting Period: FY2018-19 to FY2023-24</span>
       </div>
     </footer>
 

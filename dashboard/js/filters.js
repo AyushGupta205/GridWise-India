@@ -29,8 +29,8 @@ const FiltersManager = (function () {
     const selState = document.getElementById('select_state');
     const selFuel = document.getElementById('select_fuel_source');
 
-    // Fiscal Years
-    selFY.innerHTML = '<option value="ALL">All Financial Years (FY20–FY24)</option>';
+    // Concise Default Labels
+    selFY.innerHTML = '<option value="ALL">All Years</option>';
     dataset.metadata.fiscal_years.forEach(fy => {
       const opt = document.createElement('option');
       opt.value = fy;
@@ -39,8 +39,7 @@ const FiltersManager = (function () {
       selFY.appendChild(opt);
     });
 
-    // States
-    selState.innerHTML = '<option value="ALL">All States & UTs (33)</option>';
+    selState.innerHTML = '<option value="ALL">All States & UTs</option>';
     dataset.metadata.states.forEach(st => {
       const opt = document.createElement('option');
       opt.value = st;
@@ -48,8 +47,7 @@ const FiltersManager = (function () {
       selState.appendChild(opt);
     });
 
-    // Fuel Sources
-    selFuel.innerHTML = '<option value="ALL">All Fuel Sources</option>';
+    selFuel.innerHTML = '<option value="ALL">All Fuels</option>';
     dataset.metadata.fuel_sources.forEach(fuel => {
       const opt = document.createElement('option');
       opt.value = fuel;
@@ -110,7 +108,7 @@ const FiltersManager = (function () {
 
     const fyBadge = document.createElement('span');
     fyBadge.className = 'slicer-badge';
-    fyBadge.textContent = state.fiscalYear === 'ALL' ? 'FY: All (FY20–FY24)' : `FY: ${state.fiscalYear}`;
+    fyBadge.textContent = state.fiscalYear === 'ALL' ? 'FY: All Years' : `FY: ${state.fiscalYear}`;
     badgesContainer.appendChild(fyBadge);
 
     if (state.state !== 'ALL') {
@@ -167,33 +165,33 @@ const FiltersManager = (function () {
     // DOM Updates
     document.getElementById('kpi_val_gen').textContent = totalGenBU >= 1000 ? totalGenBU.toFixed(2) : totalGenBU.toFixed(1);
     document.getElementById('kpi_unit_gen').textContent = 'BU';
-    document.getElementById('kpi_sub_gen').textContent = state.fiscalYear === '2023-24' 
-      ? '+7.58% YoY Growth vs FY23' 
-      : `Cumulative generation for ${state.fiscalYear === 'ALL' ? '5-year period' : state.fiscalYear}`;
+    document.getElementById('kpi_sub_gen').innerHTML = state.fiscalYear === '2023-24' 
+      ? '<span class="trend-pos">+7.58% YoY Growth</span>' 
+      : (state.fiscalYear === 'ALL' ? 'Cumulative (FY20–FY24)' : `Cumulative FY ${state.fiscalYear}`);
 
     document.getElementById('kpi_val_res').textContent = `${resSharePct.toFixed(1)}%`;
     document.getElementById('kpi_sub_res').innerHTML = `<strong>${cleanSharePct.toFixed(1)}% Clean Generation</strong> (incl. ${hydroSharePct.toFixed(1)}% Large Hydro)`;
 
     document.getElementById('kpi_val_cap').textContent = totalCapGW.toFixed(2);
     document.getElementById('kpi_unit_cap').textContent = 'GW';
-    document.getElementById('kpi_sub_cap').textContent = `Clean Cap: 43.3% (RES 32.7% + Hydro 10.6%) | FY ${targetFY}`;
+    document.getElementById('kpi_sub_cap').textContent = '43.3% Clean Capacity';
 
     // State count / selection
     if (state.state === 'ALL') {
       document.getElementById('kpi_val_states').textContent = '33';
-      document.getElementById('kpi_sub_states').textContent = '5 Regional Grids | 100% Electrification Monitored';
+      document.getElementById('kpi_sub_states').textContent = '5 Regional Grids';
     } else {
       const match = dataset.state_consumption.find(s => s.state === state.state);
       document.getElementById('kpi_val_states').textContent = state.state;
       document.getElementById('kpi_sub_states').textContent = match 
-        ? `Region: ${match.region} | Avg: ${match.mean_daily_mu.toFixed(1)} MU/d (${(match.total_mu/1000).toFixed(1)} BU)` 
+        ? `Region: ${match.region} | ${match.mean_daily_mu.toFixed(1)} MU/day` 
         : 'Selected Jurisdiction';
     }
   }
 
   /**
    * Updates executive insight ticker based on filters.
-   * Numerically audited against cleaned datasets.
+   * Concise Power BI-style footer items.
    */
   function updateInsightTicker() {
     const ticker = document.getElementById('executive_insight_text');
@@ -204,16 +202,14 @@ const FiltersManager = (function () {
       const sup = dataset.state_supply.find(s => s.state === state.state && s.fiscal_year === (state.fiscalYear !== 'ALL' ? state.fiscalYear : '2023-24'));
       ticker.innerHTML = `
         <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Selected Jurisdiction:</strong> ${state.state} (${st ? st.region : 'Region'})</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Daily Benchmark:</strong> ${st ? st.mean_daily_mu.toFixed(2) : 'N/A'} MU/day avg</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Supply Position:</strong> ${sup ? sup.energy_deficit_pct.toFixed(2) + '% deficit (' + sup.energy_deficit_mu.toLocaleString() + ' MU)' : 'Balanced Supply'}</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Benchmark Consumption:</strong> ${st ? st.mean_daily_mu.toFixed(1) : 'N/A'} MU/day</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Supply Position:</strong> ${sup ? sup.energy_deficit_pct.toFixed(2) + '% deficit' : 'Balanced'}</span>
       `;
     } else {
       ticker.innerHTML = `
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consuming:</strong> Maharashtra (431.8 MU/d, 14.2% of national total)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Generation:</strong> 20.9% in FY24 (RES 13.2% + Large Hydro 7.7%)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Clean Capacity:</strong> 43.3% of installed mix (RES 32.7% + Hydro 10.6%)</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Grid Reliability:</strong> National Deficit reduced to 0.3% in FY24 from 0.6% in FY19</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>ML Forecasting:</strong> Random Forest RMSE 186.2 MU (49.4% tail variance reduction vs Naive 201.6 MU)</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consumption:</strong> Maharashtra – 431.8 MU/day</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Generation Growth:</strong> +7.58% YoY</span>
+        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Forecast Performance:</strong> Random Forest RMSE – 186.2 MU</span>
       `;
     }
   }
