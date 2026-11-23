@@ -21,11 +21,11 @@ const ChartsEngine = (function () {
     yellow: '#EAB308',
     hydro: '#0284C7',
     purple: '#6366F1',
-    slate: '#334155',
-    slateLight: '#94A3B8',
+    slate: '#1E293B',
+    slateLight: '#64748B',
     red: '#E11D48',
-    border: '#E2E8F0',
-    gridLine: '#F1F5F9',
+    border: '#CBD5E1',
+    gridLine: '#E2E8F0',
     font: '"Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif'
   };
 
@@ -77,8 +77,8 @@ const ChartsEngine = (function () {
         borderWidth: 1,
         padding: [6, 10],
         shadowColor: 'rgba(15, 23, 42, 0.08)',
-        shadowBlur: 8,
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        shadowBlur: 10,
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Period: ${params[0].axisValue}</div>`;
           params.forEach(p => {
@@ -94,21 +94,24 @@ const ChartsEngine = (function () {
         top: 2,
         right: 6,
         itemWidth: 12,
-        itemHeight: 7,
-        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
+        itemHeight: 8,
+        textStyle: { fontSize: 10, fontWeight: '600', color: PBI.navy, fontFamily: PBI.font }
       },
-      grid: { top: 24, right: 12, bottom: 20, left: 38 },
+      grid: { top: 25, right: 14, bottom: 20, left: 46 },
       xAxis: {
         type: 'category',
         boundaryGap: false,
         data: dates,
-        axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, interval: Math.ceil(dates.length / 7) }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, interval: Math.ceil(dates.length / 7) }
       },
       yAxis: {
         type: 'value',
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val} BU` }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, formatter: val => `${val} BU` }
       },
       series: [
         {
@@ -189,14 +192,15 @@ const ChartsEngine = (function () {
         top: '40%',
         textAlign: 'center',
         textStyle: {
-          fontSize: 13,
-          fontWeight: '700',
+          fontSize: 14,
+          fontWeight: '800',
           color: PBI.navy,
           fontFamily: PBI.font
         },
         subtextStyle: {
-          fontSize: 8.5,
-          color: PBI.slateLight,
+          fontSize: 9.5,
+          fontWeight: '700',
+          color: '#475569',
           fontFamily: PBI.font
         }
       },
@@ -207,8 +211,8 @@ const ChartsEngine = (function () {
         borderWidth: 1,
         padding: [6, 10],
         shadowColor: 'rgba(15, 23, 42, 0.08)',
-        shadowBlur: 8,
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        shadowBlur: 10,
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => `
           <div style="font-weight:700; margin-bottom:3px;">${params.name}</div>
           <div style="display:flex; justify-content:space-between; gap:12px;">
@@ -222,9 +226,9 @@ const ChartsEngine = (function () {
         orient: 'vertical',
         right: 4,
         top: 'middle',
-        itemWidth: 8,
-        itemHeight: 8,
-        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font },
+        itemWidth: 10,
+        itemHeight: 10,
+        textStyle: { fontSize: 10, fontWeight: '600', color: PBI.navy, fontFamily: PBI.font },
         formatter: name => {
           const item = pieData.find(d => d.name === name);
           const pct = total > 0 ? ((item.value / total) * 100).toFixed(1) : '0';
@@ -300,7 +304,7 @@ const ChartsEngine = (function () {
         padding: [6, 10],
         shadowColor: 'rgba(15, 23, 42, 0.08)',
         shadowBlur: 8,
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">FY: ${params[0].axisValue}</div>`;
           let total = 0;
@@ -321,15 +325,16 @@ const ChartsEngine = (function () {
         top: 2,
         right: 6,
         itemWidth: 10,
-        itemHeight: 7,
-        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
+        itemHeight: 8,
+        textStyle: { fontSize: 10, fontWeight: '600', color: PBI.navy, fontFamily: PBI.font }
       },
       grid: { top: 26, right: 14, bottom: 20, left: 48 },
       xAxis: {
         type: 'category',
         data: years,
         axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.navy, fontSize: 9, fontWeight: '600', fontFamily: PBI.font }
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font }
       },
       yAxis: {
         type: 'value',
@@ -381,7 +386,7 @@ const ChartsEngine = (function () {
             position: 'top',
             distance: 4,
             formatter: params => `${totalGW[params.dataIndex]}`,
-            fontSize: 8.5,
+            fontSize: 9.5,
             fontWeight: '700',
             fontFamily: PBI.font,
             color: PBI.navy
@@ -412,7 +417,9 @@ const ChartsEngine = (function () {
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 10,
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => {
           const p = params[0];
           const st = top10.find(s => s.state === p.name);
@@ -425,17 +432,20 @@ const ChartsEngine = (function () {
                   </div>`;
         }
       },
-      grid: { top: 8, right: 40, bottom: 18, left: 105 },
+      grid: { top: 8, right: 46, bottom: 20, left: 105 },
       xAxis: {
         type: 'value',
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, formatter: val => `${val} MU` }
       },
       yAxis: {
         type: 'category',
         data: names,
-        axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.navy, fontSize: 9, fontFamily: PBI.font, fontWeight: 500 }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontFamily: PBI.font, fontWeight: '600' }
       },
       series: [
         {
@@ -463,9 +473,10 @@ const ChartsEngine = (function () {
           label: {
             show: true,
             position: 'right',
+            distance: 5,
             formatter: '{c}',
-            fontSize: 8.5,
-            fontWeight: '600',
+            fontSize: 9.5,
+            fontWeight: '700',
             fontFamily: PBI.font,
             color: PBI.navy
           }
@@ -503,7 +514,9 @@ const ChartsEngine = (function () {
         borderColor: PBI.border,
         borderWidth: 1,
         padding: [6, 10],
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        shadowColor: 'rgba(15, 23, 42, 0.08)',
+        shadowBlur: 10,
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => {
           const p = params[0];
           const item = yrRecords.find(r => r.state === p.name);
@@ -519,19 +532,22 @@ const ChartsEngine = (function () {
                   </div>`;
         }
       },
-      grid: { top: 8, right: 38, bottom: 18, left: 120 },
+      grid: { top: 8, right: 46, bottom: 20, left: 120 },
       xAxis: {
         type: 'value',
         max: 3.0, // Prevents clipping of deficits reaching up to 2.5%
         interval: 0.5,
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val}%` }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, formatter: val => `${val}%` }
       },
       yAxis: {
         type: 'category',
         data: states,
-        axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.navy, fontSize: 9, fontFamily: PBI.font, fontWeight: 500 }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontFamily: PBI.font, fontWeight: '600' }
       },
       series: [
         {
@@ -567,9 +583,10 @@ const ChartsEngine = (function () {
           label: {
             show: true,
             position: 'right',
+            distance: 5,
             formatter: '{c}%',
-            fontSize: 8.5,
-            fontWeight: '600',
+            fontSize: 9.5,
+            fontWeight: '700',
             fontFamily: PBI.font,
             color: PBI.navy
           }
@@ -602,8 +619,8 @@ const ChartsEngine = (function () {
         borderWidth: 1,
         padding: [6, 10],
         shadowColor: 'rgba(15, 23, 42, 0.08)',
-        shadowBlur: 8,
-        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 10.5 },
+        shadowBlur: 10,
+        textStyle: { color: PBI.navy, fontFamily: PBI.font, fontSize: 11 },
         formatter: params => {
           let str = `<div style="font-weight:700; border-bottom:1px solid #E2E8F0; padding-bottom:3px; margin-bottom:4px;">Date: ${params[0].axisValue}</div>`;
           params.forEach(p => {
@@ -620,21 +637,24 @@ const ChartsEngine = (function () {
         top: 2,
         right: 6,
         itemWidth: 12,
-        itemHeight: 7,
-        textStyle: { fontSize: 9.5, color: PBI.slate, fontFamily: PBI.font }
+        itemHeight: 8,
+        textStyle: { fontSize: 10, fontWeight: '600', color: PBI.navy, fontFamily: PBI.font }
       },
-      grid: { top: 24, right: 12, bottom: 20, left: 38 },
+      grid: { top: 25, right: 14, bottom: 20, left: 48 },
       xAxis: {
         type: 'category',
         data: dates,
-        axisLine: { lineStyle: { color: PBI.border } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, interval: Math.ceil(dates.length / 6) }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, interval: Math.ceil(dates.length / 6) }
       },
       yAxis: {
         type: 'value',
         min: 'dataMin',
         splitLine: { lineStyle: { type: 'dashed', color: PBI.gridLine } },
-        axisLabel: { color: PBI.slate, fontSize: 9, fontFamily: PBI.font, formatter: val => `${val / 1000}k` }
+        axisLine: { show: true, lineStyle: { color: PBI.border } },
+        axisTick: { show: true },
+        axisLabel: { color: PBI.navy, fontSize: 9.5, fontWeight: '600', fontFamily: PBI.font, formatter: val => `${val / 1000}k MU` }
       },
       series: [
         {

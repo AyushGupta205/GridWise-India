@@ -437,8 +437,8 @@ html, body {
 }
 
 .pbi-visual-title {
-  font-size: 11px;
-  font-weight: 700;
+  font-size: 11.5px;
+  font-weight: 750;
   color: var(--pbi-navy);
   letter-spacing: -0.1px;
   display: inline-flex;
