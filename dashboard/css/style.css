@@ -7,10 +7,10 @@
 
 :root {
   /* Microsoft Power BI Enterprise Light Theme */
-  --pbi-canvas-bg: #F1F5F9;
+  --pbi-canvas-bg: #E6EEF5;
   --pbi-visual-bg: #FFFFFF;
-  --pbi-border: #DDE3EA;
-  --pbi-border-hover: #CBD5E1;
+  --pbi-border: #CFDCE8;
+  --pbi-border-hover: #94A3B8;
   --pbi-border-subtle: #F1F5F9;
   
   /* Typography Hierarchy */
@@ -32,8 +32,8 @@
   --pbi-red: #E11D48;
   
   --pbi-radius: 5px;
-  --pbi-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 3px 8px rgba(15, 23, 42, 0.02);
-  --pbi-shadow-hover: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --pbi-shadow: 0 1.5px 5px rgba(15, 28, 48, 0.07), 0 0.5px 2px rgba(15, 28, 48, 0.04);
+  --pbi-shadow-hover: 0 4px 14px rgba(15, 28, 48, 0.12);
 }
 
 * {
@@ -48,6 +48,7 @@ html, body {
   overflow: hidden;
   font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
   background-color: var(--pbi-canvas-bg);
+  background-image: linear-gradient(145deg, #EFF4F9 0%, #DEE8F1 100%);
   color: var(--pbi-text-body);
   -webkit-font-smoothing: antialiased;
 }
