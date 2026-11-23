@@ -201,15 +201,39 @@ const FiltersManager = (function () {
       const st = dataset.state_consumption.find(s => s.state === state.state);
       const sup = dataset.state_supply.find(s => s.state === state.state && s.fiscal_year === (state.fiscalYear !== 'ALL' ? state.fiscalYear : '2023-24'));
       ticker.innerHTML = `
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Selected Jurisdiction:</strong> ${state.state} (${st ? st.region : 'Region'})</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Benchmark Consumption:</strong> ${st ? st.mean_daily_mu.toFixed(1) : 'N/A'} MU/day</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Supply Position:</strong> ${sup ? sup.energy_deficit_pct.toFixed(2) + '% deficit' : 'Balanced'}</span>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Selected Jurisdiction:</span>
+          <span class="pbi-highlight-val">${state.state} (${st ? st.region : 'Region'})</span>
+        </div>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Benchmark Consumption:</span>
+          <span class="pbi-highlight-val">${st ? st.mean_daily_mu.toFixed(1) : 'N/A'} MU/day</span>
+        </div>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Supply Position:</span>
+          <span class="pbi-highlight-val">${sup ? sup.energy_deficit_pct.toFixed(2) + '% deficit' : 'Balanced'}</span>
+        </div>
       `;
     } else {
       ticker.innerHTML = `
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Highest Consumption:</strong> Maharashtra – 431.8 MU/day</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Generation Growth:</strong> +7.58% YoY</span>
-        <span class="pbi-insight-item"><span class="pbi-bullet">•</span> <strong>Forecast Performance:</strong> Random Forest RMSE – 186.2 MU</span>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Highest Consumption:</span>
+          <span class="pbi-highlight-val">Maharashtra – 431.8 MU/day</span>
+        </div>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Generation Growth:</span>
+          <span class="pbi-highlight-val">+7.58% YoY</span>
+        </div>
+        <div class="pbi-highlight-col pbi-insight-item">
+          <span class="pbi-bullet">•</span>
+          <span class="pbi-highlight-label">Forecast Performance:</span>
+          <span class="pbi-highlight-val">Random Forest RMSE – 186.2 MU</span>
+        </div>
       `;
     }
   }
