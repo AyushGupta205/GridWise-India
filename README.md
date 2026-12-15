@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14%2B-336791?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Power BI](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=flat&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Tests](https://img.shields.io/badge/pytest-15%2F15%20passed-success)](tests/test_data_quality.py)
+[![Tests](https://img.shields.io/badge/pytest-24%2F24%20passed-success)](tests/test_data_quality.py)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An enterprise-grade, end-to-end data analytics and business intelligence solution analyzing India's national and state-level electricity consumption, generation mix transition, demand-supply positions, and predictive demand forecasting using official statutory datasets from the **Central Electricity Authority (CEA)**, **Power System Operation Corporation (POSOCO / GRID-INDIA)**, and the **Ministry of Power**.
@@ -29,7 +29,7 @@ India operates the world's third-largest synchronized power grid. With rapid ind
 - **Machine Learning & Modeling:** Scikit-Learn 1.7 (Ridge Regression, Random Forest), Statsmodels
 - **Data Visualization:** Matplotlib 3.10, Seaborn 0.13
 - **Business Intelligence:** Microsoft Power BI Desktop, DAX (Data Analysis Expressions)
-- **Quality Assurance & Testing:** Pytest 8.4 (15 automated data integrity and regression tests)
+- **Quality Assurance & Testing:** Pytest 8.4 (24 automated data integrity, schema, dashboard, and headless browser UI tests)
 - **Version Control:** Git, GitHub
 
 ---
@@ -42,7 +42,7 @@ All observations are sourced strictly from official Indian government institutio
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **DS-001** | State Daily Electricity Consumption | POSOCO / GRID-INDIA | 33 States/UTs (2019–2020) | Daily (16,434 obs) | Million Units (MU) |
 | **DS-002** | National Power Generation by Source | Central Electricity Authority (CEA) | National Grid (FY20–FY24) | Monthly (60 obs, 8 fuels) | Million Units (MU) & BU |
-| **DS-003** | State Power Supply Position & Peak | Central Electricity Authority (CEA) | 34 States/UTs (FY19–FY24) | Annual/Monthly (198 obs) | MU & MW |
+| **DS-003** | State Power Supply Position & Peak | Central Electricity Authority (CEA) | 33 States/UTs (FY19–FY24) | Annual/Monthly (198 obs) | MU & MW |
 | **DS-004** | Installed Capacity by Source & Sector | Central Electricity Authority (CEA) | National & Sectors (2019–2024)| Annual Snapshot | Megawatts (MW) |
 | **DS-005** | Major Power Generating Stations | WRI & Central Electricity Authority | 906 Power Plants across India | Geocoded Registry | Megawatts (MW) |
 
@@ -52,43 +52,58 @@ All observations are sourced strictly from official Indian government institutio
 
 ## 4. Project Architecture & Star Schema
 
-```
-GridWiseIndia/
+```text
+GridWise-India/
+├── .env.example                    # Database environment configuration template
+├── .gitignore                      # Git ignore rules
+├── LICENSE                         # MIT License (2026)
+├── README.md                       # Project overview, KPIs, and execution guide
+├── requirements.txt                # Python package dependencies
+├── dashboard/                      # Offline-capable interactive HTML executive dashboard
+│   ├── index.html                  # Single-page 16:9 Power BI-style web cockpit
+│   ├── README.md                   # Dashboard setup and usage documentation
+│   ├── GridWise_Dashboard_Preview.png # 1920x1080 dashboard screenshot
+│   ├── css/style.css               # Executive light-theme layout & styling
+│   ├── data/                       # Pre-aggregated JSON & offline JS payloads
+│   └── js/                         # ECharts 5.5.0 bundle, chart configs, slicers & filters
 ├── data/
-│   ├── raw/                 # Original, untouched statutory datasets
-│   ├── processed/           # Cleaned CSVs & SQLite relational warehouse
-│   └── external/            # Reference geospatial & classification files
-├── notebooks/               # Fully documented Jupyter Notebooks (01 to 05)
-├── sql/                     # PostgreSQL / ANSI SQL analytical suite (37 queries)
-│   ├── schema.sql           # DDL: Star schema, tables, indices, views
-│   ├── data_validation.sql  # Integrity and constraint validation queries
-│   ├── exploratory_analysis.sql # Consumption, generation, and capacity EDA
-│   ├── advanced_analysis.sql    # CTEs, Window functions, LAG/LEAD, moving avgs
-│   └── kpi_queries.sql      # Mathematical implementation of 14 Business KPIs
-├── src/                     # Modular Python pipeline scripts
-│   ├── data_collector.py    # Raw dataset assembly and provenance validation
-│   ├── data_cleaner.py      # Cleansing, standardization, and feature extraction
-│   ├── data_loader.py       # Data loader & automated database ingestion
-│   ├── data_validator.py    # Automated schema and boundary validation engine
-│   ├── visualizer.py        # Publication-grade chart generation
-│   ├── forecasting_engine.py# Statistical hypothesis testing & ML forecasting
-│   └── utilities.py         # Shared mathematical and mapping helpers
-├── reports/
-│   ├── figures/             # 9 high-resolution analytical charts
-│   ├── insights/            # Executive business reports & forecasting tables
-│   └── data_quality_report.md
-├── powerbi/
-│   ├── README.md            # Complete 5-page dashboard build manual
-│   ├── dax_measures.md      # Library of 30+ production DAX formulas
-│   └── gridwise_theme.json  # Power BI custom executive light theme
-├── tests/
-│   └── test_data_quality.py # 15 automated pytest validation checks
+│   ├── raw/                        # Original statutory CSV datasets & source register
+│   └── processed/                  # Cleaned CSVs, SQLite star-schema DB & Power BI Excel model
 ├── docs/
-│   ├── methodology.md       # Mathematical & architectural framework
-│   ├── data_dictionary.md   # Complete schema and column catalog
-│   └── business_requirements.md
-├── requirements.txt         # Pinned Python package dependencies
-└── README.md
+│   ├── business_requirements.md    # Business objectives and analytical scope
+│   ├── data_dictionary.md          # Complete schema and column catalog
+│   └── methodology.md              # Mathematical & modeling methodology
+├── notebooks/                      # Jupyter Notebooks (01_data_collection to 05_demand_forecasting)
+├── powerbi/
+│   ├── GridWise_India.pbix         # Programmatic Power BI archive (theme, layout, metadata)
+│   ├── GridWise_India_Dashboard_Preview.png # 1080p Power BI dashboard preview
+│   ├── README.md                   # Complete 5-page Power BI Desktop build manual
+│   ├── dax_measures.md             # Library of 30+ DAX formulas
+│   └── gridwise_theme.json         # Power BI custom executive light theme
+├── reports/
+│   ├── data_quality_report.md      # Automated data validation summary
+│   ├── figures/                    # 9 publication-grade analytical PNG figures
+│   └── insights/                   # Executive business & ML forecasting reports
+├── sql/                            # PostgreSQL / ANSI SQL analytical suite (37 queries)
+│   ├── schema.sql                  # DDL: 4 dim tables, 5 fact tables, indices, 3 views
+│   ├── data_validation.sql         # Integrity and constraint validation queries
+│   ├── exploratory_analysis.sql    # Consumption, generation, and capacity EDA
+│   ├── advanced_analysis.sql       # CTEs, window functions, LAG/LEAD, moving averages
+│   └── kpi_queries.sql             # SQL definitions of 14 business KPIs
+├── src/                            # Modular Python ETL, modeling, and dashboard builders
+│   ├── audit_suite.py              # End-to-end data, model, and notebook audit runner
+│   ├── dashboard_builder.py        # Builds dashboard JSON/JS payloads and ML forecast data
+│   ├── data_cleaner.py             # Cleansing, standardization, and feature extraction
+│   ├── data_collector.py           # Raw dataset assembly and provenance validation
+│   ├── data_loader.py              # Data loader & SQLite/PostgreSQL warehouse ingestion
+│   ├── data_validator.py           # Automated schema and boundary validation engine
+│   ├── forecasting_engine.py       # Statistical hypothesis testing & ML demand forecasting
+│   ├── pbix_builder.py             # Generates Power BI PBIX archive and preview PNG
+│   ├── utilities.py                # Shared state mapping, CAGR, and MAPE helpers
+│   └── visualizer.py               # Publication-grade chart generation (figures 01–08)
+└── tests/
+    ├── test_dashboard.py           # 7 dashboard asset, KPI JSON, and headless Edge tests
+    └── test_data_quality.py        # 17 data integrity, DB schema, and Power BI artifact tests
 ```
 
 ### Relational Schema Diagram:
@@ -129,22 +144,22 @@ GridWiseIndia/
 
 The project mathematically defines and tracks 14 core power sector KPIs:
 
-| KPI # | Metric Name | Mathematical Definition | FY 2023–24 Baseline | Primary Unit |
+| KPI # | Metric Name | Mathematical Definition | Audited Dataset Baseline | Primary Unit |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | Total Electricity Consumption | $\sum \text{consumption\_mu}$ | ~3,404 MU/day avg | Million Units (MU) |
-| **2** | Total Electricity Generation | $\sum \text{gen\_total\_generation\_mu}$ | **1,739.09 BU** | Billion Units (BU) |
-| **3** | Total Energy Requirement | $\sum \text{energy\_requirement\_mu}$ | **1,627.50 BU** | Billion Units (BU) |
-| **4** | Total Energy Available | $\sum \text{energy\_supplied\_mu}$ | **1,623.35 BU** | Billion Units (BU) |
-| **5** | Energy Deficit | $\sum \max(0, \text{Req} - \text{Supplied})$ | **4,150.30 MU** | Million Units (MU) |
-| **6** | Energy Surplus | $\sum \max(0, \text{Supplied} - \text{Req})$ | 0.00 MU (net) | Million Units (MU) |
-| **7** | Peak Electricity Demand | $\max(\text{peak\_demand\_mw})$ | **243,271 MW (243.3 GW)**| Megawatts (MW) |
-| **8** | Renewable Energy Share (RES) | $(\text{RES Gen} / \text{Total Gen}) \times 100$ | **12.99%** (23.5% w/ Hydro) | Percentage (%) |
-| **9** | Solar Generation Share | $(\text{Solar Gen} / \text{Total Gen}) \times 100$| **6.67%** (115.98 BU) | Percentage (%) |
-| **10**| Wind Generation Share | $(\text{Wind Gen} / \text{Total Gen}) \times 100$ | **4.79%** (83.38 BU) | Percentage (%) |
-| **11**| YoY Consumption Growth | $(C_t - C_{t-1}) / C_{t-1} \times 100$ | **+7.85%** | Percentage (%) |
-| **12**| State Consumption Ranking | $\text{RANK}() \text{ OVER (ORDER BY } \text{MU DESC)}$| #1 Maharashtra | Ordinal Rank |
-| **13**| Generation Growth Rate | $(G_t - G_{t-1}) / G_{t-1} \times 100$ | **+7.06%** | Percentage (%) |
-| **14**| Demand-Supply Gap Pct | $(\text{Deficit} / \text{Requirement}) \times 100$ | **0.25%** (Near Zero) | Percentage (%) |
+| **1** | Total Electricity Consumption | $\sum \text{consumption\_mu}$ | **3,403.21 MU/day avg** (2019–2020) | Million Units (MU) |
+| **2** | Total Electricity Generation | $\sum \text{gen\_total\_generation\_mu}$ | **1,739.09 BU** (FY 2023–24) | Billion Units (BU) |
+| **3** | Total Energy Requirement | $\sum \text{energy\_requirement\_mu}$ | **1,675.07 BU** (FY 2023–24) | Billion Units (BU) |
+| **4** | Total Energy Available | $\sum \text{energy\_supplied\_mu}$ | **1,669.41 BU** (FY 2023–24) | Billion Units (BU) |
+| **5** | Energy Deficit | $\sum \max(0, \text{Req} - \text{Supplied})$ | **5,660.74 MU** (FY 2023–24) | Million Units (MU) |
+| **6** | Energy Surplus | $\sum \max(0, \text{Supplied} - \text{Req})$ | **0.00 MU** (net, FY 2023–24) | Million Units (MU) |
+| **7** | Peak Electricity Demand | $\max(\text{peak\_demand\_mw})$ | **34,173 MW** max state peak (243.3 GW national) | Megawatts (MW) |
+| **8** | Renewable Energy Share (RES) | $(\text{RES Gen} / \text{Total Gen}) \times 100$ | **13.17%** (20.88% w/ Hydro; 23.63% w/ Nuclear) | Percentage (%) |
+| **9** | Solar Generation Share | $(\text{Solar Gen} / \text{Total Gen}) \times 100$| **6.67%** (115.98 BU, FY 2023–24) | Percentage (%) |
+| **10**| Wind Generation Share | $(\text{Wind Gen} / \text{Total Gen}) \times 100$ | **4.79%** (83.38 BU, FY 2023–24) | Percentage (%) |
+| **11**| YoY Demand / Consumption Growth | $(C_t - C_{t-1}) / C_{t-1} \times 100$ | **+10.59%** FY24 Req (+1.00% 2020 daily avg) | Percentage (%) |
+| **12**| State Consumption Ranking | $\text{RANK}() \text{ OVER (ORDER BY } \text{MU DESC)}$| **#1 Maharashtra** (431.77 MU/day avg) | Ordinal Rank |
+| **13**| Generation Growth Rate | $(G_t - G_{t-1}) / G_{t-1} \times 100$ | **+7.59%** (FY 2023–24 vs FY 2022–23) | Percentage (%) |
+| **14**| Demand-Supply Gap Pct | $(\text{Deficit} / \text{Requirement}) \times 100$ | **0.34%** (Near Zero, FY 2023–24) | Percentage (%) |
 
 ---
 
@@ -203,7 +218,7 @@ GridWise India provides two production-grade executive dashboard modalities: a n
 Located at [`dashboard/index.html`](dashboard/index.html), this modern single-page dashboard is engineered with HTML5, CSS3, JavaScript, and Apache ECharts 5.5.0:
 - **Strict One-Screen Viewport Layout (100vh):** Formatted to fit within **1920 × 1080 pixels** without any vertical scrollbars.
 - **100% Offline Capable & Zero CORS Restrictions:** Includes local ECharts library and native dataset binding (`dashboard/data/gridwise_data.js`).
-- **Dynamic Multi-Level Filtering:** Real-time slicers for Financial Year (FY20–FY24), State / UT (33 jurisdictions), and Fuel Source with live KPI recalculations.
+- **Dynamic Multi-Level Filtering:** Real-time slicers for Financial Year (FY20–FY24), State / UT (33 states & union territories), and Fuel Source with live KPI recalculations.
 - **Visual Analytics Suite (6 Main Visuals):**
   1. *Monthly Generation Trends* (60-month multi-series area chart).
   2. *Fuel-Wise Generation Mix* (Interactive donut chart with central summary).
@@ -211,7 +226,7 @@ Located at [`dashboard/index.html`](dashboard/index.html), this modern single-pa
   4. *Top Electricity-Consuming States* (Ranked horizontal bars with regional tagging).
   5. *State-Wise Supply-Demand Deficit Gap* (Deficit severity and reliability ranking).
   6. *Actual Demand vs ML Forecast* (Time-series with Random Forest, Ridge, Naive baselines and 95% Confidence Band).
-- **Features:** One-click CSV export of filtered data, executive insights ticker, responsive resizing.
+- **Features:** Live executive insights ticker, interactive chart hover tooltips, one-click slicer reset, and responsive resizing.
 
 ![GridWise India HTML Dashboard Preview](dashboard/GridWise_Dashboard_Preview.png)
 
@@ -232,8 +247,8 @@ Located at [`powerbi/GridWise_India.pbix`](powerbi/GridWise_India.pbix), support
 ### Setup & Run Pipeline
 ```bash
 # 1. Clone repository
-git clone https://github.com/your-username/GridWiseIndia.git
-cd GridWiseIndia
+git clone https://github.com/AyushGupta205/GridWise-India.git
+cd GridWise-India
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -253,8 +268,12 @@ python src/visualizer.py
 # 7. Execute statistical tests and ML demand forecasting
 python src/forecasting_engine.py
 
-# 8. Run automated validation test suite
-pytest tests/test_data_quality.py -v
+# 8. Rebuild dashboard JSON/JS payloads and Power BI artifacts
+python src/dashboard_builder.py
+python src/pbix_builder.py
+
+# 9. Run automated validation test suite (all 24 tests)
+pytest tests/ -v
 ```
 
 ---

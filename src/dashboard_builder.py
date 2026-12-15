@@ -6,7 +6,7 @@ from sklearn.linear_model import Ridge
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
-project_root = r"D:\GridWiseIndia"
+project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 # 1. Monthly generation
 df_gen = pd.read_csv(os.path.join(project_root, "data", "raw", "cea_monthly_generation_by_source.csv"))

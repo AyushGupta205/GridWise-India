@@ -45,3 +45,9 @@ htmlcov/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Internal development & audit logs (excluded from GitHub upload)
+FINAL_AUDIT_REPORT.md
+dashboard/UI_REFINEMENT_REPORT.md
+dashboard/FINAL_UI_REVIEW.md
+dashboard/DATA_VALIDATION_REPORT.md

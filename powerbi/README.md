@@ -201,12 +201,12 @@ The dashboard is powered by a high-performance dimensional star schema.
 
 ## 4. How to Build the Dashboard in Power BI Desktop
 
-1. **Launch Power BI Desktop** (available locally on this system).
+1. **Launch Power BI Desktop**.
 2. Click **Get Data -> Excel workbook**.
-3. Select `d:\GridWiseIndia\data\processed\gridwise_india_powerbi_datamodel.xlsx`.
+3. From the repository root, select `data/processed/gridwise_india_powerbi_datamodel.xlsx`.
 4. Select all sheets (`dim_region`, `dim_state`, `dim_date`, `fact_consumption`, `fact_generation`, `fact_demand_supply`, `fact_capacity`, `fact_power_plants`). Click **Load**.
 5. Switch to **Model View** and verify the star-schema relationships matching the diagram in Section 2.
-6. Click **View -> Themes -> Browse for themes**, select `d:\GridWiseIndia\powerbi\gridwise_theme.json`.
+6. Click **View -> Themes -> Browse for themes**, and select `powerbi/gridwise_theme.json` from the repository root.
 7. Create a new measure table `_Measures` and paste the DAX formulas from `powerbi/dax_measures.md`.
 8. Assemble the 5 report pages matching the visual coordinates and field mappings detailed above.
-9. Save the project as `GridWise_India_Analytics.pbix`.
+9. Save the project as `powerbi/GridWise_India.pbix`.

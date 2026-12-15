@@ -56,10 +56,7 @@ dashboard/
 ## 4. Execution Instructions
 
 ### Option A: Direct Browser Launch (Recommended)
-Double-click [`dashboard/index.html`](index.html) or open in your browser:
-```text
-file:///D:/GridWiseIndia/dashboard/index.html
-```
+Open [`dashboard/index.html`](index.html) directly in any browser (for example, by double-clicking it from your local repository clone) — all assets and datasets load locally without CORS restrictions.
 
 ### Option B: Local Python HTTP Server
 Run from the project root:
